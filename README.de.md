@@ -10,9 +10,9 @@ Die Zeitachse zeigt 16 der 48 historischen Ansichten aus Blender. Der Blickwinke
 
 <a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-de-mobile.webp"><img src="docs/img/timeline-de.webp" width="1440" alt="Bauchronik 313–2026. Sechzehn Ansichten in gleichem Maßstab entlang einer senkrechten Zeitachse. Alle 48 Stationen öffnen."></picture></a>
 
-**Wo stand die Mauer?** Blick nach Westen aus dem Hochchor. 1322 trennt eine Mauer den Chor von der Baustelle. 1449 trägt sie Gemälde. 1863 ist der Blick durch das Langhaus frei.
+**Wo stand die Mauer?** Blicken Sie aus der Mitte des Hochchors nach Westen und hinauf. 1322 trennt eine Mauer den Chor von der Baustelle. 1449 trägt sie Gemälde. 1863 ist der Blick durch das Langhaus frei.
 
-[**1322 · Mauer**](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/6/78)　 /　 [**1449 · Malerei**](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/6/78)　 /　 [**1863 · Durchblick**](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/6/78)
+[**1322 · Mauer**](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/52/77)　 /　 [**1449 · Malerei**](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/52/77)　 /　 [**1863 · Durchblick**](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/52/77)
 
 ## Modelle und Pläne
 

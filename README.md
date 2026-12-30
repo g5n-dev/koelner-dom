@@ -10,9 +10,9 @@
 
 <a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-zh-mobile.webp"><img src="docs/img/timeline-zh.webp" width="1440" alt="313 至 2026 年的科隆大教堂。纵向时间轴以同一机位、同一比例呈现 16 个关键时点。点图阅读全部 48 个节点。"></picture></a>
 
-**沿同一视线，找那道消失的墙。** 在高唱诗班中央向西看。1322 年，隔墙把礼仪空间和工地分开。1449 年，墙上有了壁画。到 1863 年，目光已经可以穿过中殿。
+**沿同一视线，找那道消失的墙。** 站在高唱诗班中央，向西抬头。1322 年，隔墙把礼仪空间和工地分开。到 1449 年，墙顶已绘有壁画。1863 年隔墙拆除，目光终于可以穿过中殿。
 
-[**1322 · 隔墙**](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/6/78)　 /　 [**1449 · 壁画**](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/6/78)　 /　 [**1863 · 贯通**](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/6/78)
+[**1322 · 隔墙**](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/52/77)　 /　 [**1449 · 壁画**](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/52/77)　 /　 [**1863 · 贯通**](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/52/77)
 
 ## 打开模型与图纸
 

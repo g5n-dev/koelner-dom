@@ -10,9 +10,9 @@ These 16 views come from a sequence of 48 historical studies made in Blender wit
 
 <a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-en-mobile.webp"><img src="docs/img/timeline-en.webp" width="1440" alt="Vertical timeline of Cologne Cathedral, 313–2026. Sixteen views at one scale. Open the complete chronology of 48 entries."></picture></a>
 
-**Find the missing wall.** Look west from the high choir. In 1322 a wall separates worshippers from the building site. By 1449 it carries paintings. In 1863 you can see right down the nave.
+**Find the missing wall.** Look up towards the west from the centre of the high choir. In 1322 a wall separates worshippers from the building site. By 1449 it carries paintings. In 1863 you can see right down the nave.
 
-[**1322 · Partition**](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/6/78)　 /　 [**1449 · Paintings**](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/6/78)　 /　 [**1863 · Open nave**](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/6/78)
+[**1322 · Partition**](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/52/77)　 /　 [**1449 · Paintings**](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/52/77)　 /　 [**1863 · Open nave**](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/52/77)
 
 ## Model and drawings
 
