@@ -1,0 +1,64 @@
+{
+  "blender": "5.2.1 LTS",
+  "blocks": {
+    "actions": [
+      9917,
+      "ab5313299b2a401e7033d13d6f1b05eadc7576d48dfa103e5b413091f59c9983"
+    ],
+    "assignment": [
+      523,
+      "ffa8f0328eb61385128c14124d6cd569e85b247c4e5c3cd3a30ff6ae65d4bd0b"
+    ],
+    "faces": [
+      523,
+      "b631e8bd2bdc237bc8fea89e006ac3e510dc0e1c5cfc5eee0b23cd838a07f7ea"
+    ],
+    "images": [
+      8,
+      "ff87895a71314aceeb00b4d9679441bb6d631645a9e10733ce85ff08e686de75"
+    ],
+    "materials": [
+      199,
+      "9b195d0c9b354388cc24905ac97ea1e94cc2ffe8e972c08ad2bc1976447730b3"
+    ],
+    "objects": [
+      18239,
+      "e2d690db0104108a9a87dd85ffcd2571ea82274feaf64fff67148db1d151e5e2"
+    ],
+    "positions": [
+      523,
+      "b3ec1b60599a54bbc8a91af1ecc6affaa43ab7f7cafb26b0b37502cc03603049"
+    ],
+    "scenes": [
+      17,
+      "6b22c50faa465c70a08f42347cc3d931eb1520cb8760e171534d88a2786e078c"
+    ],
+    "sections": [
+      351,
+      "f8976cc695ea4a8c6b6bbbe125821f86de9a1a8ce8841b358c33e08c509a7b2a"
+    ],
+    "texts": [
+      14,
+      "6332af17ad0bfa234220d43e4363842f28d3fef60715c778008e129af5a3ceb4"
+    ],
+    "transforms": [
+      18239,
+      "8410e751db267b5a07f79d16edbb4c75b365976bdf2b2eeb26e04ceab97a04e0"
+    ],
+    "uv": [
+      523,
+      "0ca4747d310f8f6cf5146d4d46196eab4d12e893e44b31aebd8067bc48f7679a"
+    ],
+    "worlds": [
+      10,
+      "a31c6848d460ff7f3f8a98e173ae8e52e9f1e51cb9d7dbfeedf5804ea9c2c741"
+    ]
+  },
+  "counts": {
+    "channels": 20611,
+    "imagePixels": 12293648,
+    "keyframes": 146321,
+    "polygons": 11108026,
+    "vertices": 12758931
+  }
+}

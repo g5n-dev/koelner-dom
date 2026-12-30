@@ -1,0 +1,31 @@
+科隆大教堂　/　南塔木吊机
+
+场景 00 保留全貌。场景 01 成组联动特写机位，移开前侧斜撑与护罩，便于观察。
+在时间线上按空格播放。1 至 1009 帧之间为 42 秒。若导出 42 秒整的影片，请以第 1008 帧结束。
+同一个构件在两个场景中共享网格和动画。修改前如需保留原版，请另存副本。
+
+这座木吊机长期矗立在科隆大教堂南塔。四根约 9.70 米的橡木构成斜放的底框。
+中间立一根长逾 15 米的橡木竖轴，铁件包住下端，顶上的护罩跟随转动。
+三根木料组成固定吊臂。石料离地后，另用绳索向工位牵引。
+
+如何驱动吊机，拆除时留下的记录并不完整。这里采用双踏轮共用横轴的解释方案。
+卷筒、轮径、绕绳方法、吊钳、牵引装置、工作平台、衣饰和工匠动作均为演示设计。
+朝向固定。塔顶墙段剖开并缩短，只展示最后一段石料移动。绳索作近似不可伸长处理，
+石料相对吊点按带阻尼的短摆运动。没有模拟承载力、木材变形、风载或失效模式。
+图形只用于解释历史与动画，不能用于真实吊装。
+
+相关镜头
+《营建史》 H20。主工程 01 历史场景第 1345 帧。原片展示工地远景。
+另见主工程 1816 年旧吊臂拆除、1819 年新臂、1842 年象征性起吊和 1868 年拆除。
+
+查证
+科隆总教区，Vor 150 Jahren verschwand ein Kölner Wahrzeichen
+https://www.erzbistum-koeln.de/news/Vor-150-Jahren-verschwand-ein-Koelner-Wahrzeichen-der-Baukran-auf-dem-Dom/
+DOMRADIO，Kölner Domkran kehrt auf den Roncalliplatz zurück
+https://www.domradio.de/artikel/koelner-domkran-kehrt-auf-den-roncalliplatz-zurueck
+科隆大教堂，科隆营造工坊专题展，1868 年拆除前影像说明
+https://www.koelner-dom.de/aktuelles/ausstellung-im-domforum-wiederbegruendung-der-koelner-dombauhuette-2
+
+从外部源码复建时，保留 crane 目录完整。启动新的 Blender 5.2 后台进程。
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P crane/build.py -- --out build/Kran.blend
+

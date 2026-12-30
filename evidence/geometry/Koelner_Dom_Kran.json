@@ -1,0 +1,55 @@
+{
+  "blender": "5.2.1 LTS",
+  "blocks": {
+    "actions": [
+      82,
+      "a9dfa03d6112cc92b7906df729bf25c29a5e9c4ba7dfbf1a00d8f4baa5ddeadb"
+    ],
+    "assignment": [
+      104,
+      "fe8365a11613f263272c406b88cb4f91ed8fd4f817440b55cb9dd162f499fdb5"
+    ],
+    "faces": [
+      104,
+      "35a4c5cc6d8081a70d50439b29c9d339f6c76e0e0f3e27933b28cd6abffcce48"
+    ],
+    "materials": [
+      44,
+      "33343d9ad2483e87f6d0572dcea9970b1a614510fd854b4decf13514280eb3de"
+    ],
+    "objects": [
+      122,
+      "54ea734bc9860913a634b22ebd20bcf886867ad63e3ae45f2968b488db010854"
+    ],
+    "positions": [
+      104,
+      "3036fc7a7486e347fdeed23fc48a396c316bd86d4f844b924ec5cdb33e8518e8"
+    ],
+    "scenes": [
+      2,
+      "8d2a6b0e50bf4f874b6ba29b5fc270c9ba45117e350d69a40e6b19bc8f2d1ebf"
+    ],
+    "texts": [
+      8,
+      "6199ab72eef15699f3cd70a8d04e71a911d5fdb6a6e028c197225171756d0194"
+    ],
+    "transforms": [
+      122,
+      "3c084eb2cd18cb824d093838d41840899e648b7eba2ad19c58b11dd95efe364b"
+    ],
+    "uv": [
+      104,
+      "835bdf050e053216c0039a9d3076ad31fd97bc5b84b1e59c84d507fcfca5d0c2"
+    ],
+    "worlds": [
+      1,
+      "497e38a32b0f2909edf81a6311df1ee8af4b590402d7a0958fefda998cb1fde7"
+    ]
+  },
+  "counts": {
+    "channels": 434,
+    "keyframes": 376506,
+    "polygons": 176491,
+    "vertices": 200194
+  }
+}

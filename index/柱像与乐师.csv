@@ -1,0 +1,15 @@
+﻿柱像序号,中文名,德文名,人物识别线索,乐器或塔刹（模型）,位置,14陈列物体与网格名,原位X（米）,原位Y（米）,原位Z（米）,顶点数,面数,顶点组数,材质槽数,14全组帧,14主像帧,14神态帧,14华盖或乐师帧,16全组帧,16主像帧,16华盖或乐师帧,教堂图录
+00,达陡,Judas Thaddäus,结节木杖,肖姆管,南列,F00  ·  达陡  Judas Thaddäus,94.4,-5.998,0.0,310463,299729,10,37,1,25,49,73,1,25,49,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-judas-thaddaeus
+01,玛弟亚,Matthias,斧与书,吉特恩琴,南列,F01  ·  玛弟亚  Matthias,101.72,-5.998,0.0,305791,295278,10,38,97,121,145,169,73,97,121,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-matthias
+02,西门,Simon,锯与书,弓弦菲德尔琴,南列,F02  ·  西门  Simon,109.04,-5.998,0.0,310280,299168,10,40,193,217,241,265,145,169,193,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-simon
+03,巴多罗买,Bartholomäus,刀与书,西托尔琴,南列,F03  ·  巴多罗买  Bartholomäus,116.36,-5.998,0.0,307975,297364,10,37,289,313,337,361,217,241,265,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-bartholomaeus
+04,安德烈,Andreas,交叉形十字架,竖琴,环列,F04  ·  安德烈  Andreas,121.9907,-6.1232,0.0,307883,297258,10,38,385,409,433,457,289,313,337,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-andreas
+05,彼得,Petrus,钥匙与书,铃鼓,环列,F05  ·  彼得  Petrus,124.8325,-4.4825,0.0,304431,293402,10,37,481,505,529,553,361,385,409,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-petrus
+06,基督,Christus,祝福手势与宝球,塔刹,环列,F06  ·  基督  Christus,126.4732,-1.6407,0.0,194061,186284,9,33,577,601,625,649,433,457,481,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/christus
+07,圣母玛利亚,Maria,书与头巾,塔刹,环列,F07  ·  圣母玛利亚  Maria,126.4732,1.6407,0.0,180625,173063,9,32,673,697,721,745,505,529,553,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/maria
+08,约翰,Johannes,金色小罐,手铃,环列,F08  ·  约翰  Johannes,124.8325,4.4825,0.0,296085,286115,10,30,769,793,817,841,577,601,625,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-johannes
+09,大雅各,Jakobus Maior,贝壳与朝圣杖,风笛,环列,F09  ·  大雅各  Jakobus Maior,121.9907,6.1232,0.0,309156,298629,10,38,865,889,913,937,649,673,697,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-jakobus-maior
+10,保罗,Paulus,剑与书,弓弦菲德尔琴,北列,F10  ·  保罗  Paulus,116.36,5.998,0.0,302637,292018,10,39,961,985,1009,1033,721,745,769,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-paulus
+11,腓力,Philippus,十字杖与书,西托尔琴,北列,F11  ·  腓力  Philippus,109.04,5.998,0.0,310549,299924,10,37,1057,1081,1105,1129,793,817,841,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-philippus
+12,小雅各,Jakobus Minor,短棍与书,便携式管风琴,北列,F12  ·  小雅各  Jakobus Minor,101.72,5.998,0.0,312023,301063,10,40,1153,1177,1201,1225,865,889,913,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-jakobus-minor
+13,多马,Thomas,双手捧读展开的书,拨弦诗篇琴,北列,F13  ·  多马  Thomas,94.4,5.998,0.0,311429,300944,10,37,1249,1273,1297,1321,937,961,985,https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-thomas
