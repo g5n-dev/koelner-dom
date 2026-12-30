@@ -9,7 +9,7 @@ IDX=P.parents[1]/'index'
 cli=argparse.ArgumentParser(description=__doc__)
 cli.add_argument('--out',type=Path,required=True,help='Directory containing handbook/ and atlas/')
 cli.add_argument('--repo',default='g5n-dev/koelner-dom')
-cli.add_argument('--tag',default='v1.0.0')
+cli.add_argument('--tag',default='v0.8.0')
 cli.add_argument('--offline',action='store_true',help='Link to the finished PDFs beside the local portal')
 args=cli.parse_args()
 def read(f):return f.read_text(encoding='utf8')

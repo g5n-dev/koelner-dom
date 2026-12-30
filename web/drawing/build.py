@@ -49,7 +49,7 @@ if __name__=='__main__':
     ap.add_argument('--out',type=Path,required=True)
     ap.add_argument('--online',action='store_true')
     ap.add_argument('--repo',default='g5n-dev/koelner-dom')
-    ap.add_argument('--tag',default='v1.0.0')
+    ap.add_argument('--tag',default='v0.8.0')
     args=ap.parse_args()
     if not re.fullmatch(r'[\w.-]+/[\w.-]+',args.repo)or not re.fullmatch(r'[\w.-]+',args.tag):raise ValueError('Invalid source')
     run(args)

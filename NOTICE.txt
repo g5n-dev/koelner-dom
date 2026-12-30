@@ -1,5 +1,5 @@
 科隆大教堂   /   Cologne Cathedral   /   Kölner Dom
-g5n-dev/koelner-dom     v1.0.0
+g5n-dev/koelner-dom     v0.8.0
 https://github.com/g5n-dev/koelner-dom
 
 中文
@@ -62,3 +62,13 @@ Schriftschnitte und Zeichensätze aus Cormorant Garamond, IBM Plex Mono,
 Noto Sans SC und Noto Serif SC stehen unter der SIL Open Font License 1.1.
 Alle vier Lizenztexte und Urheberangaben liegen bei. Die Rechte an den als
 Quellen verlinkten Werken verbleiben bei den jeweiligen Rechteinhabern.
+人物基础网格 / Human base meshes / Menschliche Basismodelle
+
+people/bases/visage.json.gz and people/bases/manus.json.gz contain geometry
+adapted from Dan Ulrich's “Head (Animation) - Realistic” and “Hand - Realistic”
+in Blender Studio's Human Base Meshes v1.4.1, dedicated to the public domain
+under CC0 1.0. These two source meshes retain their CC0 status.
+https://download.blender.org/demo/asset-bundles/human-base-meshes/
+https://creativecommons.org/publicdomain/zero/1.0/
+提取的两份头部与手部基础网格依原作者的 CC0 1.0 声明提供。
+Die beiden Ausgangsmodelle von Kopf und Hand stehen weiterhin unter CC0 1.0.

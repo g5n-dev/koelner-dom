@@ -1,70 +1,61 @@
 [简体中文](README.md)　·　[English](README.en.md)　·　[Deutsch](README.de.md)
 
-[![Cologne Cathedral, 313–2026. Open the interactive study](docs/img/cover-en.jpg)](https://g5n-dev.github.io/koelner-dom/?lang=en)
+[![Cologne Cathedral · Kölner Dom](docs/img/cover-en.jpg)](https://g5n-dev.github.io/koelner-dom/)
 
-# Cologne Cathedral in Blender
+# Cologne Cathedral · Kölner Dom
 
-**[Explore online](https://g5n-dev.github.io/koelner-dom/?lang=en)** · [Architectural history · 04:15](https://g5n-dev.github.io/koelner-dom/?lang=en#film/H/1) · [Assembly · 01:52](https://g5n-dev.github.io/koelner-dom/?lang=en#film/A/1) · [The lift · 00:42](https://g5n-dev.github.io/koelner-dom/crane/?lang=en#movie/1/read) · [Downloads](https://github.com/g5n-dev/koelner-dom/releases/tag/v1.0.0)
+**[Explore in 3D](https://g5n-dev.github.io/koelner-dom/guide/#year/1525)　·　[All 48 dates](docs/history.md)　·　[Animated chronology](docs/img/chronology-zh.webp)　·　[26 building steps](docs/modelling.md)　·　[Preview downloads](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0)**
 
-Stand in the high choir and look west. In [1322](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/6/78) a wall cuts the cathedral in two. By [1449](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/6/78) the wall bears paintings. From the very same point in [1863](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/6/78) you can see down the nave. Which two piers once framed the wall?
+The gold outline shows the cathedral in 1880. Follow the dates down the centre. The choir rises in the east while a timber crane stays on the unfinished south tower for more than four centuries.
 
-This independent study follows one site beside the Rhine from Roman streets and a baptismal font to the Old Cathedral, the Gothic choir and the present towers. It includes the long pause in construction, the nineteenth-century campaign, wartime damage and the work of conservators today.
+<a href="docs/history.md"><picture>
+  <source media="(max-width: 720px)" srcset="docs/img/timeline-en-mobile.webp">
+  <img src="docs/img/timeline-en.webp" width="1440" alt="Vertical timeline of Cologne Cathedral, 313–2026. Sixteen views at one scale. Open the complete chronology of 48 entries.">
+</picture></a>
 
-[![21 stages seen from a fixed viewpoint](docs/img/stages.webp)](https://g5n-dev.github.io/koelner-dom/?lang=en#time/1525)
+**Find the missing wall.** Look west from the high choir. In 1322 a wall separates worshippers from the building site. By 1449 it carries paintings. In 1863 you can see right down the nave.
 
-## Work with the building
+[**1322 · Partition**](https://g5n-dev.github.io/koelner-dom/panorama/#C1322/270/6/78)　 /　 [**1449 · Paintings**](https://g5n-dev.github.io/koelner-dom/panorama/#C1449/270/6/78)　 /　 [**1863 · Open nave**](https://g5n-dev.github.io/koelner-dom/panorama/#C1863/270/6/78)
 
-- **[Detailed Blender project](https://github.com/g5n-dev/koelner-dom/releases/download/v1.0.0/Koelner_Dom_Master.blend)**. Choose scene 01, frame 1441, to see the crane on the unfinished south tower. Jump to 2785 for the completed spires. Scene 14, frame 505, shows Peter. Scene 15 assembles his figure in ten groups. There are 17 scenes in all.
-- **[Standard Blender project](https://github.com/g5n-dev/koelner-dom/releases/download/v1.0.0/Koelner_Dom.blend)**. The 14 scenes include both camera timelines and all historical states. The present-day model contains 1,660 mesh objects and about 10.31 million polygons counting instances. The detailed edition has about 14.14 million. Start in solid view.
-- **[Compact GLB](https://github.com/g5n-dev/koelner-dom/releases/download/v1.0.0/Koelner_Dom_Study.glb)**. About 73 MB with embedded textures. Select one animation at a time. The first spans 190 seconds of history, the second 77 seconds of model assembly.
-- **[Crane project, viewer and film](https://github.com/g5n-dev/koelner-dom/releases/download/v1.0.0/Koelner_Dom_Crane.zip)**. Trace the movement of the workers, wheels, drum, sheaves and stone. The twin treadwheels are a reconstruction hypothesis. [Inspect the stone](https://g5n-dev.github.io/koelner-dom/crane/?lang=en#part/40).
+## Model and drawings
 
-| [The choir](https://g5n-dev.github.io/koelner-dom/?lang=en#study/H16) | [Peter](https://g5n-dev.github.io/koelner-dom/figures/#F05-body) | [The harpist](https://g5n-dev.github.io/koelner-dom/figures/#F04-angel) |
-| :---: | :---: | :---: |
-| ![High choir](web/portal/art/r04.webp) | ![Peter](web/portal/art/s01.webp) | ![Harpist](web/portal/art/s02.webp) |
+Open the Master file in Blender 5.2 LTS. In scene **01**, frame **1441** shows the unfinished tower and **2785** the completed spires. In scene **14** jump to frame **505** to study St Peter. Scene **02** follows the modelling sequence.
 
-### A sidebar for Blender
+| Download | Explore |
+| --- | --- |
+| [Master · 17 scenes](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Master.blend) | [St Peter and the keys](https://g5n-dev.github.io/koelner-dom/figures/#F05-icon) |
+| [Standard · 14 scenes](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom.blend) | [Extract a state](blender/README.md) |
+| [Study GLB · two animations](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Study.glb) | [Four portable models](exchange/README.md) |
+| [Blender panel](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Navigator.zip) | [Setup and shortcuts](navigator/README.md) |
+| [235-page handbook (ZH)](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Handbook.pdf) | [Read online](https://g5n-dev.github.io/koelner-dom/reader/#handbook/1) |
+| [24 A2 plates](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Atlas.pdf) | [Long section](https://g5n-dev.github.io/koelner-dom/reader/#atlas/8) |
+| [SVG and DXF drawings](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Drawings.zip) | [Compare south elevations](https://g5n-dev.github.io/koelner-dom/drawing/#V19) |
+| [8K panoramas](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Panorama.zip) | [76 views, 22 stations](https://g5n-dev.github.io/koelner-dom/panorama/) |
+| [48 transparent plates](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Chronicle.zip) | [Full timeline](docs/img/timeline-en.webp) |
 
-[Download the optional Dom panel](https://github.com/g5n-dev/koelner-dom/releases/download/v1.0.0/Koelner_Dom_Navigator.zip) · [Illustrated instructions](navigator/README.md#english)
+## Films · Preview 0.8
 
-Drag the unopened ZIP into Blender. Confirm installation, open a project and press **N** over the 3D viewport. Choose **Dom** and **EN**. Search for `1525` followed by `G1787` to select the temporary roof. Try `1883` for the new choir roof, `S14` for its construction step and `A15` for the matching camera. Seven short trails follow individual objects through the building. The models work with or without this panel.
+- [History · shots 1–42](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_History_Preview.mp4)　03:19.5　Through the protection of the cathedral in 1939
+- [Assembly](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Assembly.mp4)　01:52　[Watch](https://g5n-dev.github.io/koelner-dom/media/assembly.mp4)
+- [South tower crane · project and film](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Crane.zip)　00:42　[Mechanism](https://g5n-dev.github.io/koelner-dom/crane/)
+
+Chinese captions and original instrumental music, without narration. This preview contains 42 of 55 planned history shots. A spoke is clipped at the edge of the drum shot in the crane film. The supplied Blender camera is corrected. The detailed figures are in progress.
 
 ## Build from source
 
-Use Python 3.10+ and Blender 5.2 LTS. The release was checked with 5.2.1. All geometry, materials and textures for the three models can be built offline. No add-ons are required. Set `BLENDER` or use `--blender` to specify a different executable. Output goes in `build/models`. Existing files are protected.
+Run from the repository root with Python 3.10+ and Blender 5.2 LTS. The second command downloads selected files and checks SHA-256.
 
 ```sh
-git clone https://github.com/g5n-dev/koelner-dom.git
-cd koelner-dom
-python3 build.py
+python3 build.py --model base
+python3 tools/download.py master timeline handbook
 ```
 
-To download the published files, choose individual packages or install all. The installer verifies sizes and SHA-256 digests and restores the local file names. Open `downloads/打开这里.html` for the complete edition and select English in the header.
+[Blender](blender/README.md) · [Figures](people/README.md) · [Crane](crane/README.md) · [Drawings](drawings/README.md) · [Film](film/README.md) · [Books](press/README.md) · [Checks](tools/README.md)
 
-```sh
-python3 tools/download.py --list
-python3 tools/download.py master index
-python3 tools/download.py all
-python3 tools/download.py all --check
-```
+## Evidence and limits
 
-## Follow one frame back to its construction
+An independent reconstruction. The year 313 records a bishop. 1525 represents a gradual halt. The choir roof was converted to iron in 1883, after completion of the spires in 1880. Earlier buildings, workshops, figures, glass and some war damage are interpretive. Dimensions are unsuitable for survey or construction.
 
-[Shot A15](https://g5n-dev.github.io/koelner-dom/?lang=en#study/A15) shows iron trusses. Its study camera is at frame 1425 of scene 09. The architectural state comes from frame 909 of scene 02. The marker for the end of this step is at 937. [Page 172 of the handbook](https://g5n-dev.github.io/koelner-dom/reader/#handbook/172) describes it. [truss](blender/Koelner_Dom.py#L2129) generates a frame, and [east_frames](blender/Koelner_Dom.py#L2382) handles the choir. To inspect the camera and export just the geometry added in this step, run the following after building the models.
+[Cathedral history](https://www.koelner-dom.de/erleben/geschichte) · [Archaeology](https://www.koelner-dom.de/erleben/domgrabung) · [Roof history](https://www.domradio.de/artikel/das-dach-des-koelner-doms-ist-150-jahre-alt) · [95 references](index/文献与引用页.csv)
 
-```sh
-python3 film/frame.py A15
-python3 blender/stagecopy.py --source build/models/Koelner_Dom.blend --step 14 --only-step --out build/trusses.blend
-```
-
-[English scene guide](docs/library/README.txt) · [Illustrated index in three languages](https://g5n-dev.github.io/koelner-dom/media/text.html) · [48 historical entries](docs/history.md) · [26 modelling steps](docs/modelling.md) · [24 vector plates](https://g5n-dev.github.io/koelner-dom/drawing/) · [Reading room](https://g5n-dev.github.io/koelner-dom/reader/) · [Verification](evidence/README.md)
-
-The portal, film captions and crane study offer Chinese, English and German. The books, longer articles and most specialist controls are in Chinese. The films have instrumental music and Chinese titles, with no narration. The [index](index) includes SRT and VTT files.
-
-## Reading the evidence
-
-The reconstruction draws on the cathedral’s [building history](https://www.koelner-dom.de/erleben/geschichte), [archaeology](https://www.koelner-dom.de/erleben/domgrabung), [dimensions](https://www.koelner-dom.de/erleben/der-dom-in-zahlen) and [workshop reports](https://www.koelner-dombauhuette.de/planung-bauerhalt/aktuelle-arbeiten). The [95-entry bibliography](index/文献与引用页.csv) links sources to book pages. The assembly sequence describes how to model today’s building. The historical sequence follows the available evidence.
-
-313 marks a record of a bishop, with the location of his church still open. 1525 represents a period of interrupted work. After the celebrations of 1880, the timber frame above the choir survived until [its replacement in 1883](https://www.domradio.de/artikel/das-dach-des-koelner-doms-ist-150-jahre-alt). Early structures, work sites, machinery, figures, glazing and some damage are interpretive. The models and measurement tools are for study. They cannot replace a measured survey.
-
-The programs are released under [GPL-3.0-or-later](LICENSE). See [NOTICE](NOTICE.txt) for separate works, music and font credits. This is an independent project without institutional endorsement.
+Code is [GPL-3.0-or-later](LICENSE). See [NOTICE](NOTICE.txt) for models, publications, fonts, films and other assets.

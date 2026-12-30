@@ -1,6 +1,6 @@
 # 南塔木吊机 · Kölner Domkran
 
-[进入吊机专题](https://g5n-dev.github.io/koelner-dom/crane/) · [42 秒短片](https://g5n-dev.github.io/koelner-dom/crane/#movie/1/read) · [工程、影片与离线互动版](https://github.com/g5n-dev/koelner-dom/releases/download/v1.0.0/Koelner_Dom_Crane.zip) · [English](#english) · [Deutsch](#deutsch)
+[进入吊机专题](https://g5n-dev.github.io/koelner-dom/crane/) · [42 秒短片](https://g5n-dev.github.io/koelner-dom/crane/#movie/1/read) · [工程、影片与离线互动版](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Crane.zip) · [English](#english) · [Deutsch](#deutsch)
 
 [![沿着踏板移动的工匠，吊机局部](../web/portal/art/domkran.webp)](https://g5n-dev.github.io/koelner-dom/crane/#plate/13/read)
 

@@ -113,7 +113,7 @@ def main():
     ap.add_argument('--online',action='store_true',help='Use lighter images and individual HTTP requests')
     ap.add_argument('--verify',action='store_true',help='Decode every wrapper and compressed surface stream')
     ap.add_argument('--repo',default='g5n-dev/koelner-dom')
-    ap.add_argument('--tag',default='v1.0.0')
+    ap.add_argument('--tag',default='v0.8.0')
     args=ap.parse_args()
     if not __debug__:raise RuntimeError('Do not disable assertions')
     if not re.fullmatch(r'[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+',args.repo)or not re.fullmatch(r'[a-zA-Z0-9_.-]+',args.tag):raise ValueError('Unexpected repository or tag')

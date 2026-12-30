@@ -41,7 +41,7 @@ def options():
     cli.add_argument('--videos-from',type=Path,help='Reuse web copies named history.mp4, assembly.mp4, hoist.mp4')
     cli.add_argument('--threads',default=6,type=int,help='Video encoder threads')
     cli.add_argument('--repo',default='g5n-dev/koelner-dom')
-    cli.add_argument('--tag',default='v1.0.0')
+    cli.add_argument('--tag',default='v0.8.0')
     cli.add_argument('--local-maps',action='store_true',help='Verify custom camera projections with the supplied cameras.json')
     a=cli.parse_args()
     if sys.version_info < (3,11) or not __debug__:cli.error('Run with Python 3.11+ and assertions on')

@@ -140,7 +140,7 @@ if __name__=='__main__':
             cli.add_argument('--stills',type=Path)
             cli.add_argument('--online',action='store_true')
             cli.add_argument('--repo',default='g5n-dev/koelner-dom')
-            cli.add_argument('--tag',default='v1.0.0')
+            cli.add_argument('--tag',default='v0.8.0')
         else:cli.add_argument('file',type=Path)
     args=ap.parse_args()
     args.func(args)

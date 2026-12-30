@@ -106,7 +106,7 @@ def main():
             src.add_argument('--data',type=Path);src.add_argument('--file',type=Path)
             p.add_argument('--online',action='store_true')
             p.add_argument('--repo',default='g5n-dev/koelner-dom')
-            p.add_argument('--tag',default='v1.0.0')
+            p.add_argument('--tag',default='v0.8.0')
         else:
             for k in ['tracing','plates','stills']:p.add_argument('--'+k,type=Path,required=True)
     a=cli.parse_args();a.fn(a)

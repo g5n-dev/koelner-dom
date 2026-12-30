@@ -61,7 +61,7 @@ python3 exchange/rebuilt.py downloads/通用模型 build/exchange/models
 
 ## English
 
-[Download the four self-contained glTF files](https://github.com/g5n-dev/koelner-dom/releases/tag/v1.0.0) with `python3 tools/download.py study models`. In either cathedral file, play one clip at a time. See [the trilingual notes](README.txt) for units, dates and identifiers. To rebuild, install NumPy, Node 22, FFmpeg and jpegtran, run `npm ci --prefix exchange --ignore-scripts` and then `python3 exchange/make.py --validate`. Use a new output path for each build.
+[Download the four self-contained glTF files](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0) with `python3 tools/download.py study models`. In either cathedral file, play one clip at a time. See [the trilingual notes](README.txt) for units, dates and identifiers. To rebuild, install NumPy, Node 22, FFmpeg and jpegtran, run `npm ci --prefix exchange --ignore-scripts` and then `python3 exchange/make.py --validate`. Use a new output path for each build.
 
 ## Deutsch
 

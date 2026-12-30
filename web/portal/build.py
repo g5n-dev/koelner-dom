@@ -130,7 +130,7 @@ def main():
     cli.add_argument('--local-maps',action='store_true',
                      help='Verify projections against cameras.json alongside the supplied maps. For new builds only.')
     cli.add_argument('--repo',default='g5n-dev/koelner-dom')
-    cli.add_argument('--tag',default='v1.0.0')
+    cli.add_argument('--tag',default='v0.8.0')
     cli.add_argument('--force',action='store_true')
     cli.add_argument('--ui',action='store_true',help='Only update the interface and data on an existing build')
     cli.add_argument('--preview',type=Path,help='Folder of draft placeholders for local design tests')

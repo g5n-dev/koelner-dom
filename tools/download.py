@@ -3,7 +3,7 @@
 
     python3 tools/download.py --list
     python3 tools/download.py master index
-    python3 tools/download.py edit                 # also gets H and A for sound
+    python3 tools/download.py timeline crane       # illustrated chronology and crane
     python3 tools/download.py all --out my-dom
     python3 tools/download.py all --from-dir my-zips --out my-dom
     python3 tools/download.py all --check --out my-dom
@@ -18,7 +18,7 @@ from urllib.error import URLError, HTTPError
 from pathlib import Path, PurePosixPath, PureWindowsPath
 
 REPO = 'g5n-dev/koelner-dom'
-RELEASE = 'v1.0.0'
+RELEASE = 'v0.8.0'
 BASE = f'https://github.com/{REPO}/releases/download/{RELEASE}/'
 HERE = Path(__file__).resolve().parent
 NAVIGATOR = 'Koelner_Dom_Navigator.zip'  # Blender installs the unopened ZIP
