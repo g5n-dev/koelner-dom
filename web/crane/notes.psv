@@ -1,0 +1,73 @@
+0|塔顶吊机|At the top of the tower|Der Kran auf dem Turm
+1|轮与轴|Wheels and axle|Räder und Welle
+2|吊臂全长|The full boom|Der Ausleger
+3|石块与吊钳|Block and tongs|Stein und Zange
+4|外侧接料台|The landing deck|Die Arbeitsbühne
+5|主绳偏角|The inclined rope|Das schräge Hubseil
+6|石块落座|Landing the load|Ankunft auf dem Holz
+7|俯瞰工地|Over the site|Blick von oben
+8|竖轴的铁座|The pivot bearing|Das untere Lager
+9|卷筒上的绳|On the drum|Auf der Trommel
+10|护罩下方|Below the hood|Unter der Haube
+11|臂端滑轮|The outer sheave|Die äußere Rolle
+12|手摇卷轴|The hand windlass|Die Handwinde
+13|踏轮内侧|Inside the treadwheel|Im Tretrad
+h0|吊臂不俯仰，怎样把石料送进塔内？|How did a fixed boom deliver stone inside the tower?|Wie gelangte der Stein unter dem starren Ausleger zum Turm?
+h1|两只轮子怎样联动？|How do the wheels turn together?|Wie laufen die Räder zusammen?
+h2|先看踏轮工的脚|Watch the worker’s feet|Auf die Füße achten
+h3|横轴只转一圈|One turn of the axle|Eine Umdrehung der Welle
+h4|顺着主绳找吊臂|Follow the rope along the boom|Dem Seil am Ausleger folgen
+h5|把视线移到臂端|At the very tip|Ganz vorn am Ausleger
+h6|石工留下了什么？|What did the mason leave?|Welche Spuren hinterließ der Steinmetz?
+h7|石块越过塔沿|Over the edge|Über den Mauerrand
+h8|第二根绳在做什么？|Why a second rope?|Wozu ein zweites Seil?
+h9|比较两根绳|Compare the two lines|Die beiden Seile vergleichen
+h10|卷筒为什么反转？|Why does the drum reverse?|Warum dreht die Trommel zurück?
+h11|吊点停了，石块呢？|What moves after the eye stops?|Was bewegt sich nach dem Ring?
+p0|先在南塔顶找到三根长木组成的吊臂。看臂尖垂下的粗绳，再找一根从石料斜向左上的细绳。两根绳分工，石料才有了向内的行程。|Find the three timbers of the boom. A thick rope descends from its tip. A slimmer line leads up to the left from the block. They work together to draw it in.|Drei Balken bilden den Ausleger. Von der Spitze hängt das dicke Hubseil. Vom Stein führt ein dünneres Seil schräg nach links oben. Beide wirken zusammen.
+p1|两只踏轮在模型中一前一后，共用一根横轴。拆开近侧斜撑，跟着轮缘上的金属接头转一圈，观察两轮与卷筒的相对位置。|Two wheels share an axle in this reconstruction. Remove the front braces. Follow one iron rim plate around and compare the rotation of both wheels with the winding drum.|Im Modell sitzen zwei Treträder auf einer Welle. Die vordere Strebe ausblenden und einen Eisenbeschlag verfolgen. Beide Räder drehen sich mit der Trommel.
+p2|把速度调到四分之一。一只脚踩住横条，鞋底随轮向后走。另一条腿提起，越过横条再落脚。两人的步子刻意错开。|Try quarter speed. The planted foot travels back with a tread. The other foot lifts clear before stepping down. The two workers’ steps are staggered.|Bei Vierteltempo folgt der aufgesetzte Fuß der Sprosse nach hinten. Der andere hebt sich und setzt weiter vorn auf. Die Arbeiter gehen leicht versetzt.
+p3|大轮和小卷筒一起转。轮内的人走过一大段，绕进卷筒的绳却只有一小段。画面把绳圈移到轴套后方，省略了完整的储绳过程。|The large wheel and small drum turn together. A long walk draws in a much shorter length of rope. The coil passes behind the collar. The full store of rope is omitted.|Rad und Trommel drehen sich zusammen. Ein langer Weg im Rad wickelt nur ein kurzes Stück Seil auf. Die Windungen verschwinden hinter dem Bund, der Seilvorrat ist verkürzt.
+p4|竖轴附近的一只导轮把主绳引向吊臂。吊臂装在可旋转的竖轴上，二者之间的夹角固定。演示期间，竖轴保持同一个朝向。|A sheave at the mast leads the rope out along the boom. The mast could turn, but the angle between the mast and the boom was fixed. This demonstration keeps one heading.|Eine Rolle am Mast führt das Seil auf den Ausleger. Der Mast konnte sich drehen, der Winkel zwischen Mast und Ausleger blieb gleich. Hier bleibt die Richtung fest.
+p5|注意滑轮轮缘、轴销和绳上红白相间的记号。绳子绕过轮缘转向下方。主绳收进多少，要把滑轮上那段弧长也算进去。|Watch the sheave, its pin and the red and white rope markers. The rope bends down around the rim. The moving length includes the curved section touching the sheave.|Rolle, Bolzen und rotweiße Seilmarken beobachten. Das Seil läuft um die Rolle nach unten. Zur Seillänge zählt auch der Bogen auf der Rolle.
+p6|石块两面各有一个夹孔。侧面刻着石工记号，近看能辨认斜向的凿痕。记号和夹具由本项目设计，便于从不同机位追踪同一块石料。|There is a socket on each side. Look for the mason’s mark and diagonal chisel strokes. The mark and the tongs were designed for this model so the block is easy to follow.|Auf beiden Seiten liegen Zangenlöcher. Daneben sieht man ein Steinmetzzeichen und schräge Meißelspuren. Zeichen und Zange sind für dieses Modell entworfen.
+p7|留意石料的底面和垫木的上表面。石块从塔外抬到略高于垫木的位置，水平运动由慢到快。演示只取最后一段吊运。|Compare the block’s underside with the tops of the timber pads. The block rises just above them before gathering inward speed. Only the final part of the lift is shown.|Die Unterkante des Steins mit den Kanthölzern vergleichen. Der Stein steigt außen etwas höher und bewegt sich dann nach innen. Gezeigt wird nur der letzte Abschnitt.
+p8|橙色牵引索绕过上方的导轮，在小卷轴上收紧。史料提到另用绳索牵引石料。手柄、卷轴和操作位置是这里为解释这一步选取的方案。|The orange line passes over a guide and winds onto a small drum. The sources describe additional hauling ropes. This handle, drum and working position are one possible arrangement.|Das orange Zugseil läuft über eine Rolle zur Handwinde. Zusätzliche Zugseile sind belegt. Kurbel, Winde und Standort sind ein Vorschlag für das Modell.
+p9|选用「分色」看得更清楚。细绳缩短，粗绳逐渐倾斜。石块在几乎相同的高度向内移动，吊臂尖端在原处。|Use the function colours. The thin line shortens and the thicker rope begins to lean. The stone moves in at nearly constant height. The boom tip stays put.|Mit den Funktionsfarben ist es gut zu sehen. Das Zugseil wird kürzer, das Hubseil neigt sich. Der Stein bewegt sich auf fast gleicher Höhe nach innen. Die Spitze bleibt stehen.
+p10|吊点离臂尖正下方越来越远。要维持高度，斜着的主绳得比原来长一点。对照「卷筒圈数」和「主绳偏角」的变化。|The eye is moving away from the plumb line below the tip. At the same height the inclined rope must be a little longer. Compare drum revolutions with rope angle.|Der Ring entfernt sich vom Lot unter der Spitze. Bei gleicher Höhe muss das schräge Seil etwas länger sein. Trommelumdrehungen und Seilwinkel vergleichen.
+p11|模型允许石块在吊环下方小幅摆动。吊点已经停止向内移动时，石块还在回摆。最后石块落在两根垫木上，吊钳仍然扣着。|The model lets the block sway below the lifting eye. The eye stops moving inward before the last small swing dies away. The block settles on two timbers, still held by the tongs.|Unter dem Ring kann der Stein leicht pendeln. Nachdem der Ring zum Stillstand gekommen ist, schwingt der Stein noch nach. Er ruht zuletzt auf zwei Hölzern, die Zange bleibt am Stein.
+p7a|从上方看能分清机房、吊臂与外伸平台。吊机底框在南塔平面上斜放。这里沿底框的边线建立局部坐标，仅截取工作位置附近的一块塔墙。|From above, compare the crane house, boom and deck. The square base was set diagonally on the tower. Here the local axes follow the base and only a fragment of wall is shown.|Von oben sieht man Kranhaus, Ausleger und Bühne. Der quadratische Rahmen stand diagonal zum Turm. Die lokalen Achsen folgen dem Rahmen, gezeigt ist nur ein Mauerstück.
+p8a|中央竖轴叫 Kaiserstiel。橡木在下端收细，外包铁件，圆头落在承座里。可以将木架和踏轮隐藏，看清转动中心。|The oak mast, or Kaiserstiel, tapers at its foot. Its iron shoe ends in a rounded pivot in the bearing. Hide the frame and wheels to see the axis.|Der Kaiserstiel verjüngt sich unten. Der eiserne Schuh endet in einem runden Zapfen im Lager. Rahmen und Räder ausblenden, um die Drehachse zu sehen.
+p10a|护罩能随竖轴转动。揭开它，从侧面比较沿吊臂向外的主绳与从卷筒竖直伸来的主绳。两段在第一只导轮处相接。|The hood could turn with the mast. Remove it to see where the rising rope meets the run along the boom at the first sheave.|Die Haube konnte sich mit dem Mast drehen. Ohne Haube sieht man an der ersten Rolle, wie das senkrechte Seil auf den Ausleger geführt wird.
+a0|何时登上南塔|The crane climbs the tower|Der Kran wächst mit
+b0|约 1360 年，南塔开始向上砌筑。吊机可能在此后不久架起，随着石墙增高而抬升。到 15 世纪中叶，它已出现在科隆的城市图像里。|Work on the walls of the south tower began around 1360. The crane was probably erected soon after and raised as the walls grew. It appears in views of Cologne from the mid-15th century.|Um 1360 wuchs das Mauerwerk am Südturm. Der wohl bald darauf errichtete Kran wurde vermutlich nach und nach höher gesetzt. Stadtansichten aus der Mitte des 15. Jahrhunderts zeigen ihn bereits.
+a1|斜放的方框|A square set diagonally|Ein Rahmen über Eck
+b1|四根约 9.70 米长的橡木梁构成底框。塔身停在约 56 至 58 米处，吊臂却伸得更高。工程在 16 世纪初逐渐停顿，吊机仍被反复修理。|Four oak beams about 9.70 metres long made up the base. The tower stopped at roughly 56 to 58 metres. The crane rose higher. It was maintained long after work on the cathedral ebbed in the early 16th century.|Vier rund 9,70 Meter lange Eichenbalken bildeten den Rahmen. Der Turm blieb etwa 56 bis 58 Meter hoch. Darüber ragte der Kran, der auch nach dem Baustillstand im frühen 16. Jahrhundert instand gehalten wurde.
+a2|被人惦记的“鸟喙”|The missing beak|Der fehlende Schnabel
+b2|1816 年，腐朽的吊臂被拆掉。科隆人把它叫作“鸟喙”。市民抗议，加上前市长留下的遗赠，1819 年塔上又有了吊臂。|In 1816 the decayed boom was taken down. Cologne called it the beak. Public protest and a former mayor’s bequest brought a new boom back to the skyline in 1819.|1816 wurde der morsche Ausleger abgenommen. Die Kölner nannten ihn Schnabel. Nach Protesten und dank des Vermächtnisses eines früheren Bürgermeisters kam 1819 ein neuer Schnabel auf den Turm.
+a3|一次象征性的起吊|A ceremonial lift|Ein feierlicher Hub
+b3|1842 年 9 月 4 日，续建奠基礼上，工匠把一块石料吊上南塔。为此再次换装的吊臂带有旗帜与木鹰。本模型取中世纪工地为背景，省略了这套装饰。|On 4 September 1842 a stone was lifted to the south tower to mark the resumption of work. Flags and a wooden eagle adorned a replacement boom. This medieval study omits those later emblems.|Am 4. September 1842 wurde zur Grundsteinlegung für den Weiterbau ein Stein auf den Südturm gezogen. Fahnen und ein hölzerner Adler schmückten den erneuerten Ausleger. Das mittelalterliche Modell zeigt diesen Schmuck noch nicht.
+a4|拆吊机，先搭支架|Shoring up the crane|Erst abstützen, dann abbauen
+b4|1868 年 2 月 29 日开始拆卸。揭开板岩，露出朽坏的木料，只好先支撑全架。3 月 13 日拆下吊臂，随后移走竖轴。到 3 月底，吊机已消失。|Dismantling began on 29 February 1868. Under the slate the wood was so decayed that the frame needed shoring. The boom came off on 13 March, then the mast. By the end of March the crane was gone.|Am 29. Februar 1868 begann der Abbau. Unter dem Schiefer war das Holz so morsch, dass man das Gerüst abstützte. Am 13. März folgte der Ausleger, dann der Mast. Ende März war der Kran verschwunden.
+a5|留下的铁件|The iron shoe|Der eiserne Schuh
+b5|铁箍包住长逾 15 米的橡木竖轴下端，底部有圆头转榫。总教区的记录指出，正是这件铁器保存了下来。另有部分木料被改制成椅子等纪念物。|The lower end of the oak mast, over 15 metres long, wore an iron shoe with a rounded pivot. The archdiocese records that this fitting survived. Some timbers were made into mementos, including chairs.|Am unteren Ende des über 15 Meter langen Eichenmastes saß ein eiserner Schuh mit rundem Zapfen. Laut Erzbistum ist dieses Beschlagstück erhalten. Aus Holz entstanden Erinnerungsstücke, darunter auch Stühle.
+g1|塔墙与接料台|Tower and platform|Turm und Bühne
+g2|橡木构架|Oak frame|Eichengerüst
+g3|板岩与护罩|Slates and hood|Schiefer und Haube
+g4|竖轴与转榫|Mast and pivot|Mast und Zapfen
+g5|吊臂|Boom|Ausleger
+g6|踏轮与卷筒|Treadwheels and drum|Treträder und Trommel
+g7|主绳与导轮|Hoist rope and sheaves|Hubseil und Rollen
+g8|石料与吊钳|Block and tongs|Stein und Zange
+g9|牵引绳与支架|Hauling line and support|Zugseil und Stütze
+g10|工匠|Workers|Arbeiter
+s1|展台边刻度相隔半米。塔墙截取一角，平台高度和铺板是展示设定。|The plinth marks half metres. The wall is a fragment. The deck level and boards are illustrative.|Der Sockel zeigt halbe Meter. Die Mauer ist ein Ausschnitt, Höhe und Bohlen der Bühne sind Annahmen.
+s2|底框与南塔斜交。两层框架向上收窄，具体榫接与铁件为示意。|The base lay diagonally across the tower. The two tiers narrow upwards. Joints and ironwork are indicative.|Der Rahmen stand diagonal. Zwei Geschosse verjüngen sich nach oben. Verbindungen und Beschläge sind angedeutet.
+s3|有记录表明，吊机房外覆板岩，竖轴顶部有随轴转动的护罩。瓦片分布按模型尺寸排布。|Slate cladding and a rotating hood are documented. Individual slates are laid out to fit the model.|Schieferdeckung und drehbare Haube sind belegt. Die einzelnen Platten folgen den Modellmaßen.
+s4|竖轴可以转过整圈。为看清牵引，演示保持方位不变。|The mast could turn through a full circle. This study holds the heading fixed to show the pull.|Der Mast konnte sich vollständig drehen. Hier bleibt die Richtung gleich, um den Seilzug zu zeigen.
+s5|记录提到三根木料，多次换臂。这里采用早期较长吊臂的假设。|The boom used three timbers and was replaced more than once. An earlier, longer boom is assumed here.|Drei Hölzer bildeten den mehrfach erneuerten Ausleger. Das Modell nimmt eine längere frühe Fassung an.
+s6|19 世纪时踏轮已不存。两轮、共用横轴、轮径与踏条都属于复原假设。|No original wheels survived into the 19th century. The pair, shared axle, dimensions and treads are conjectural.|Im 19. Jahrhundert waren die Räder nicht mehr vorhanden. Zwei Räder, gemeinsame Welle, Maße und Sprossen sind Annahmen.
+s7|两只滑轮引导绳索。主绳按长度基本不变计算，红白记号帮助追踪绳的移动。|Two sheaves guide the rope. Its length is treated as constant. Red and white marks show how it moves.|Zwei Rollen führen das Seil. Die Länge wird als konstant behandelt. Rotweiße Marken zeigen die Bewegung.
+s8|石块、两侧夹孔与钳臂为展示设计。石块可在吊环下轻微摆动。|The block, sockets and tongs are designs for this study. The stone can swing slightly below the eye.|Stein, Löcher und Zange sind Entwürfe für das Modell. Der Stein kann leicht unter dem Ring pendeln.
+s9|以附加绳索向内牵引有文献依据。橙色、卷轴与支架是为看清动作所作的选择。|Additional hauling ropes are documented. The orange colour, windlass and support are illustrative.|Zusätzliche Zugseile sind belegt. Farbe, Winde und Gestell dienen der Veranschaulichung.
+s10|三人均为虚构。步态由踏条位置驱动，牵引工的一只手始终握住手柄。|Three fictional figures. Tread positions drive the walking cycle. One hand follows the crank throughout.|Drei erfundene Figuren. Die Sprossen steuern den Gang. Eine Hand bleibt stets an der Kurbel.

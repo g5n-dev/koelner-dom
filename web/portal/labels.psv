@@ -1,0 +1,138 @@
+brand|建筑与营建史|An architectural history|Eine Baugeschichte
+skip|跳到年表|Skip to chronology|Zur Chronik
+title|科隆大教堂|Cologne Cathedral|Kölner Dom
+intro|一座大教堂的营建史|An architectural film in two parts|Baugeschichte in zwei Filmen
+lead|从东端奠基到双塔落成，花了六百三十二年。沿着同一片地基再往下看，还有旧堂、洗礼池和罗马城的街道。|The font of an early church, a crane on an unfinished tower, a vault open to the sky. Follow seventeen centuries of building on the same site by the Rhine.|Ein Taufbecken, ein Kran auf dem halben Turm, ein offenes Gewölbe. Siebzehn Jahrhunderte Baugeschichte an einem Ort am Rhein.
+watch|观看营建史|Watch the history|Baugeschichte
+assembly|分步装配|Assembly film|Modellaufbau
+historyFilm|营建史|History|Baugeschichte
+menu|菜单|Menu|Menü
+search|搜索|Search|Suche
+needle|查找年代、镜头、构件、工序与文献|Find a date, shot, component, step or source|Jahr, Einstellung, Bauteil, Schritt oder Quelle suchen
+history|沿着工地走过十七个世纪|Seventeen centuries on one site|Siebzehn Jahrhunderte am selben Ort
+navH|年表|Chronology|Chronik
+navS|看镜头|Film atlas|Filmatlas
+navP|逛教堂|Explore|Rundgang
+navB|学建模|Modelling|Modellbau
+navD|工程下载|Downloads|Downloads
+navDL|文件|Files|Dateien
+explore|展开年表|Explore the timeline|Zur Chronik
+sun|切到日景|Daylight|Tageslicht
+moon|切到夜景|Blue hour|Blaue Stunde
+prevYear|上一节点|Previous event|Vorheriges Ereignis
+nextYear|下一节点|Next event|Nächstes Ereignis
+large|放大图像|Enlarge|Vergrößern
+auto|依次播放|Play timeline|Chronik abspielen
+slider|拖动查看 48 个历史节点|Scrub through 48 events|48 Ereignisse durchlaufen
+frameTitle|从银幕回到模型|From film to model|Vom Film zum Modell
+visits|走进大教堂|Inside the cathedral|Im Dom
+workshop|把教堂搭起来|Building the model|Den Dom aufbauen
+files|工程与档案|Files and references|Dateien und Quellen
+copy|复制当前链接|Copy current link|Link kopieren
+copied|已复制|Copied|Kopiert
+close|关闭|Close|Schließen
+play|播放|Play|Abspielen
+pause|暂停|Pause|Pause
+shotlist|镜头目录|Shots|Szenen
+information|镜头资料|Notes|Details
+parts|构件|Parts|Bauteile
+prevShot|上一镜|Previous shot|Vorige Einstellung
+nextShot|下一镜|Next shot|Nächste Einstellung
+prevFrame|退一帧|Previous frame|Ein Bild zurück
+nextFrame|进一帧|Next frame|Ein Bild vor
+timeline|影片进度|Film time|Filmposition
+speaker|打开声音|Unmute|Ton ein
+mute|静音|Mute|Ton aus
+full|全屏|Fullscreen|Vollbild
+shrink|退出全屏|Exit fullscreen|Vollbild verlassen
+watchMode|放映|Film|Film
+studyMode|同机位对照|Compare views|Bildvergleich
+raw|素模|Solid|Modell
+lit|渲染|Render|Rendering
+open|进入|Open|Öffnen
+site|全貌|Overview|Gesamtansicht
+detail|细部|Detail|Detail
+frame|帧|Frame|Bild
+scene|场景|Scene|Szene
+date|年代|Date|Datum
+tech|工程|Project|Projekt
+references|资料出处|Sources|Quellen
+handbook|营建史与建模手册|History and modelling handbook|Baugeschichte und Modellhandbuch
+atlas|建筑图集|Architectural plates|Architekturtafeln
+gallery|图像档案|Gallery|Bilder
+more|细读|Read more|Weiterlesen
+guide|三维导览|3D guide|3D-Rundgang
+drawing|矢量图纸|Vector drawings|Vektorpläne
+panorama|时光全景|Panoramas through time|Panoramen im Wandel
+figures|柱像图鉴|The choir figures|Die Chorpfeilerfiguren
+work|装配工序|Assembly step|Bauschritt
+source|查看源码|Source code|Quellcode
+openfilm|看这一镜|Watch this shot|Im Film ansehen
+limit|复原范围|Interpretation|Rekonstruktion
+method|建模操作|Method|Methode
+check|检查方法|What to check|Kontrolle
+number|物体|objects|Objekte
+faces|面|faces|Flächen
+points|顶点|vertices|Punkte
+objects|网格物体|Mesh objects|Mesh-Objekte
+mesh|网格|Mesh|Mesh
+material|材质|Material|Material
+depth|相机深度|Camera depth|Kameratiefe
+pick|点选构件|Pick a part|Bauteil wählen
+measure|两点量距|Measure|Messen
+clear|清除|Clear|Löschen
+zoom|放大|Zoom in|Vergrößern
+reduce|缩小|Zoom out|Verkleinern
+reset|复位|Reset|Zurücksetzen
+save|保存图像|Save image|Bild speichern
+prev|上一张|Previous|Zurück
+next|下一张|Next|Weiter
+status|载入中…|Loading…|Wird geladen…
+noResults|没有找到结果|No matches|Keine Treffer
+searchObj|搜索可见构件|Search visible parts|Sichtbare Bauteile suchen
+picture|取材场景|Source scene|Modellszene
+step|工序|Step|Schritt
+guidePg|手册|Handbook|Handbuch
+sources|文献索引|Bibliography|Quellenverzeichnis
+seeAll|全部 83 镜|All 83 shots|Alle 83 Einstellungen
+filmHere|回到影片|Go to film|Zum Film
+local|本地文件|Local files|Lokale Dateien
+prologue|序|Prologue|Prolog
+project|打开工程|Open project|Projekt öffnen
+release|下载页|Releases|Downloads
+saveCode|复制代码|Copy code|Code kopieren
+basic|基础版|Standard|Standard
+fine|精雕版|Master|Detailfassung
+download|下载|Download|Herunterladen
+yearHint|模型定位年|Model reference year|Modelljahr
+go|前往|Go|Los
+stepFilm|观看装配|Play assembly|Aufbau ansehen
+none|无|None|Keine
+code|源码|Code|Code
+openShot|查看镜头|Open shot|Zur Einstellung
+switch|切换影片|Switch film|Film auswählen
+hi|今天|Today|Heute
+fn|函数|Function|Funktion
+original|原图|Original|Original
+show|显示|Show|Anzeigen
+visit|查看全景|Open panorama|Panorama öffnen
+orthogonal|切换到手册|Open manual|Handbuch öffnen
+searchDocs|搜索来源|Find sources|Quellen finden
+viewFrame|查看定格|Inspect frame|Standbild prüfen
+setframe|定位到帧|Go to frame|Zu Bild
+sharing|可复制的链接|Shareable link|Link zum Kopieren
+real|历史|History|Geschichte
+extras|延伸阅读|Further reading|Weiterlesen
+moreShots|同一构件还出现在|Also visible in|Auch zu sehen in
+on|已选|Selected|Ausgewählt
+hide|隐藏|Hide|Ausblenden
+glance|观察提示|Look for|Beobachtung
+comment|关于这次复原|About this reconstruction|Zur Rekonstruktion
+booking|从这里读起|Start reading|Hier beginnen
+help|操作说明|Controls|Bedienung
+toTop|回到顶部|Top|Nach oben
+resetSelection|取消选择|Deselect|Auswahl aufheben
+measureB|再点一个位置|Choose the second point|Zweiten Punkt wählen
+require|需要同目录下的文件|Companion file required|Zugehörige Datei erforderlich
+all|全部|All|Alle
+crane|南塔木吊机|South tower crane|Südturmkran

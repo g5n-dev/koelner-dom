@@ -1,0 +1,4481 @@
+{
+ "workshop": [
+  {
+   "frame": 1,
+   "label": "00    分解全组"
+  },
+  {
+   "frame": 33,
+   "label": "01    承重石座"
+  },
+  {
+   "frame": 65,
+   "label": "02    袍身与鞋履"
+  },
+  {
+   "frame": 97,
+   "label": "03    斗篷包边"
+  },
+  {
+   "frame": 129,
+   "label": "04    五官与卷发"
+  },
+  {
+   "frame": 161,
+   "label": "05    双袖与指掌"
+  },
+  {
+   "frame": 193,
+   "label": "06    钥匙与书"
+  },
+  {
+   "frame": 225,
+   "label": "07    下层尖拱"
+  },
+  {
+   "frame": 257,
+   "label": "08    上层楼阁"
+  },
+  {
+   "frame": 289,
+   "label": "09    天使乐师"
+  },
+  {
+   "frame": 321,
+   "label": "10    铃鼓"
+  },
+  {
+   "frame": 361,
+   "label": "素石"
+  },
+  {
+   "frame": 409,
+   "label": "局部贴金"
+  },
+  {
+   "frame": 457,
+   "label": "彩绘与锦纹"
+  }
+ ],
+ "figures": [
+  {
+   "index": 0,
+   "zh": "达陡",
+   "de": "Judas Thaddäus",
+   "symbol": "结节木杖",
+   "music": "肖姆管",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-judas-thaddaeus",
+   "object": "F00  ·  达陡  Judas Thaddäus",
+   "mesh": "F00  ·  达陡  Judas Thaddäus",
+   "faces": 299729,
+   "vertices": 310463,
+   "materials": 37,
+   "parts": [
+    {
+     "index": 0,
+     "label": "达陡  ·  承托石与叶簇",
+     "lo": 129668,
+     "hi": 161696,
+     "faces": 30276,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "达陡  ·  长袍与鞋履",
+     "lo": 63586,
+     "hi": 83112,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "deep",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "达陡  ·  披风和镶边",
+     "lo": 83112,
+     "hi": 116137,
+     "faces": 32153,
+     "materials": [
+      "garnet",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "达陡  ·  面容与发绺",
+     "lo": 0,
+     "hi": 63586,
+     "faces": 61772,
+     "materials": [
+      "flesh",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "brown",
+      "brown2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "达陡  ·  袖与指掌",
+     "lo": 116137,
+     "hi": 127607,
+     "faces": 11222,
+     "materials": [
+      "deep",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "flesh",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "达陡  ·  结节木杖",
+     "lo": 127607,
+     "hi": 129668,
+     "faces": 1840,
+     "materials": [
+      "brown",
+      "gold",
+      "cream",
+      "wine",
+      "gilt",
+      "palegold",
+      "amber",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "达陡  ·  尖拱华盖",
+     "lo": 161696,
+     "hi": 182993,
+     "faces": 19834,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "jade",
+      "indigo",
+      "amber"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "达陡  ·  华盖上楼阁",
+     "lo": 182993,
+     "hi": 196153,
+     "faces": 12032,
+     "materials": [
+      "red",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "ruby",
+      "wine",
+      "gilt",
+      "malachite",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "达陡  ·  乐师与冠环",
+     "lo": 196153,
+     "hi": 309679,
+     "faces": 110643,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "indigo",
+      "brass",
+      "red"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "达陡  ·  肖姆管",
+     "lo": 309679,
+     "hi": 310463,
+     "faces": 717,
+     "materials": [
+      "gold",
+      "palegold",
+      "dark"
+     ]
+    }
+   ],
+   "origin": [
+    94.4000015258789,
+    -5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 426",
+   "previous_faces": 7151,
+   "updated": 9,
+   "bounds": [
+    [
+     -0.498661,
+     -0.504661,
+     4.968
+    ],
+    [
+     0.498661,
+     0.509,
+     10.591085
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 1,
+     "label": "F00a  达陡  ·  全组",
+     "camera": "F00a  达陡  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 25,
+     "label": "F00b  达陡  ·  衣纹",
+     "camera": "F00b  达陡  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 49,
+     "label": "F00c  达陡  ·  面容与持物",
+     "camera": "F00c  达陡  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 73,
+     "label": "F00d  达陡  ·  乐师 · 肖姆管",
+     "camera": "F00d  达陡  ·  乐师 · 肖姆管",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 1,
+     "label": "I00a  达陡  ·  全组",
+     "camera": "I00a  达陡  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 25,
+     "label": "I00b  达陡  ·  衣纹",
+     "camera": "I00b  达陡  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 49,
+     "label": "I00c  达陡  ·  乐师",
+     "camera": "I00c  达陡  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "zh": "玛弟亚",
+   "de": "Matthias",
+   "symbol": "斧与书",
+   "music": "吉特恩琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-matthias",
+   "object": "F01  ·  玛弟亚  Matthias",
+   "mesh": "F01  ·  玛弟亚  Matthias",
+   "faces": 295278,
+   "vertices": 305791,
+   "materials": 38,
+   "parts": [
+    {
+     "index": 0,
+     "label": "玛弟亚  ·  承托石与叶簇",
+     "lo": 124597,
+     "hi": 156529,
+     "faces": 30212,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "玛弟亚  ·  长袍与鞋履",
+     "lo": 52472,
+     "hi": 71998,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "mal",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "玛弟亚  ·  披风和镶边",
+     "lo": 71998,
+     "hi": 111532,
+     "faces": 38377,
+     "materials": [
+      "garnet",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "玛弟亚  ·  面容与发绺",
+     "lo": 0,
+     "hi": 52472,
+     "faces": 50928,
+     "materials": [
+      "flesh",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "black",
+      "brown",
+      "brown2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "玛弟亚  ·  袖与指掌",
+     "lo": 111532,
+     "hi": 123002,
+     "faces": 11222,
+     "materials": [
+      "mal",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "flesh",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "玛弟亚  ·  斧与书",
+     "lo": 123002,
+     "hi": 124597,
+     "faces": 1537,
+     "materials": [
+      "oak",
+      "silver",
+      "cream",
+      "dark",
+      "gilt",
+      "ochre",
+      "palegold",
+      "amber",
+      "brass",
+      "gold",
+      "ruby"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "玛弟亚  ·  尖拱华盖",
+     "lo": 156529,
+     "hi": 177826,
+     "faces": 19834,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "indigo",
+      "amber",
+      "jade"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "玛弟亚  ·  华盖上楼阁",
+     "lo": 177826,
+     "hi": 190074,
+     "faces": 11056,
+     "materials": [
+      "indigo",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "malachite",
+      "ruby",
+      "wine",
+      "gilt",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "玛弟亚  ·  乐师与冠环",
+     "lo": 190074,
+     "hi": 303414,
+     "faces": 110455,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "jade",
+      "brass",
+      "red"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "玛弟亚  ·  吉特恩琴",
+     "lo": 303414,
+     "hi": 305791,
+     "faces": 2417,
+     "materials": [
+      "brass",
+      "gold",
+      "palegold",
+      "oak",
+      "ochre",
+      "gilt",
+      "blackwood",
+      "amber",
+      "ruby",
+      "cream"
+     ]
+    }
+   ],
+   "origin": [
+    101.72000122070312,
+    -5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 428",
+   "previous_faces": 7131,
+   "updated": 9,
+   "bounds": [
+    [
+     -0.598557,
+     -0.504661,
+     4.968
+    ],
+    [
+     0.498661,
+     0.509,
+     10.595725
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 97,
+     "label": "F01a  玛弟亚  ·  全组",
+     "camera": "F01a  玛弟亚  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 121,
+     "label": "F01b  玛弟亚  ·  衣纹",
+     "camera": "F01b  玛弟亚  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 145,
+     "label": "F01c  玛弟亚  ·  面容与持物",
+     "camera": "F01c  玛弟亚  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 169,
+     "label": "F01d  玛弟亚  ·  乐师 · 吉特恩琴",
+     "camera": "F01d  玛弟亚  ·  乐师 · 吉特恩琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 73,
+     "label": "I01a  玛弟亚  ·  全组",
+     "camera": "I01a  玛弟亚  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 97,
+     "label": "I01b  玛弟亚  ·  衣纹",
+     "camera": "I01b  玛弟亚  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 121,
+     "label": "I01c  玛弟亚  ·  乐师",
+     "camera": "I01c  玛弟亚  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "zh": "西门",
+   "de": "Simon",
+   "symbol": "锯与书",
+   "music": "弓弦菲德尔琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-simon",
+   "object": "F02  ·  西门  Simon",
+   "mesh": "F02  ·  西门  Simon",
+   "faces": 299168,
+   "vertices": 310280,
+   "materials": 40,
+   "parts": [
+    {
+     "index": 0,
+     "label": "西门  ·  承托石与叶簇",
+     "lo": 123012,
+     "hi": 153992,
+     "faces": 29172,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "西门  ·  长袍与鞋履",
+     "lo": 57112,
+     "hi": 76638,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "yellow",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "西门  ·  披风和镶边",
+     "lo": 76638,
+     "hi": 109663,
+     "faces": 32153,
+     "materials": [
+      "azure",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "西门  ·  面容与发绺",
+     "lo": 0,
+     "hi": 57112,
+     "faces": 55460,
+     "materials": [
+      "flesh",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "black",
+      "grey",
+      "grey2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "西门  ·  袖与指掌",
+     "lo": 109663,
+     "hi": 121133,
+     "faces": 11222,
+     "materials": [
+      "yellow",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "flesh",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "西门  ·  锯与书",
+     "lo": 121133,
+     "hi": 123012,
+     "faces": 1796,
+     "materials": [
+      "cream",
+      "blackwood",
+      "gilt",
+      "palegold",
+      "amber",
+      "brass",
+      "gold",
+      "ruby",
+      "silver",
+      "oak"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "西门  ·  尖拱华盖",
+     "lo": 153992,
+     "hi": 175289,
+     "faces": 19834,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "jade",
+      "indigo",
+      "amber"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "西门  ·  华盖上楼阁",
+     "lo": 175289,
+     "hi": 194657,
+     "faces": 17500,
+     "materials": [
+      "dark",
+      "gold",
+      "gilt",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "wine",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "西门  ·  乐师与冠环",
+     "lo": 194657,
+     "hi": 308183,
+     "faces": 110643,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "red",
+      "brass",
+      "blue"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "西门  ·  弓弦菲德尔琴",
+     "lo": 308183,
+     "hi": 310280,
+     "faces": 2148,
+     "materials": [
+      "brass",
+      "gold",
+      "palegold",
+      "oak",
+      "ochre",
+      "gilt",
+      "blackwood",
+      "cream"
+     ]
+    }
+   ],
+   "origin": [
+    109.04000091552734,
+    -5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 429",
+   "previous_faces": 7126,
+   "updated": 9,
+   "bounds": [
+    [
+     -0.498661,
+     -0.504661,
+     4.968
+    ],
+    [
+     0.498661,
+     0.509,
+     10.592092
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 193,
+     "label": "F02a  西门  ·  全组",
+     "camera": "F02a  西门  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 217,
+     "label": "F02b  西门  ·  衣纹",
+     "camera": "F02b  西门  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 241,
+     "label": "F02c  西门  ·  面容与持物",
+     "camera": "F02c  西门  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 265,
+     "label": "F02d  西门  ·  乐师 · 弓弦菲德尔琴",
+     "camera": "F02d  西门  ·  乐师 · 弓弦菲德尔琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 145,
+     "label": "I02a  西门  ·  全组",
+     "camera": "I02a  西门  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 169,
+     "label": "I02b  西门  ·  衣纹",
+     "camera": "I02b  西门  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 193,
+     "label": "I02c  西门  ·  乐师",
+     "camera": "I02c  西门  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "zh": "巴多罗买",
+   "de": "Bartholomäus",
+   "symbol": "刀与书",
+   "music": "西托尔琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-bartholomaeus",
+   "object": "F03  ·  巴多罗买  Bartholomäus",
+   "mesh": "F03  ·  巴多罗买  Bartholomäus",
+   "faces": 297364,
+   "vertices": 307975,
+   "materials": 37,
+   "parts": [
+    {
+     "index": 0,
+     "label": "巴多罗买  ·  承托石与叶簇",
+     "lo": 125905,
+     "hi": 158717,
+     "faces": 31012,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "巴多罗买  ·  长袍与鞋履",
+     "lo": 52472,
+     "hi": 71998,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "garnet",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "巴多罗买  ·  披风和镶边",
+     "lo": 71998,
+     "hi": 111532,
+     "faces": 38377,
+     "materials": [
+      "beige",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "巴多罗买  ·  面容与发绺",
+     "lo": 0,
+     "hi": 52472,
+     "faces": 50928,
+     "materials": [
+      "skin",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "black",
+      "brown",
+      "brown2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "巴多罗买  ·  袖与指掌",
+     "lo": 111532,
+     "hi": 123002,
+     "faces": 11222,
+     "materials": [
+      "garnet",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "skin",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "巴多罗买  ·  刀与书",
+     "lo": 123002,
+     "hi": 125905,
+     "faces": 2750,
+     "materials": [
+      "oak",
+      "brass",
+      "gold",
+      "gilt",
+      "silver",
+      "shell",
+      "cream",
+      "red",
+      "palegold",
+      "amber",
+      "ruby"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "巴多罗买  ·  尖拱华盖",
+     "lo": 158717,
+     "hi": 179310,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "indigo",
+      "amber",
+      "jade"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "巴多罗买  ·  华盖上楼阁",
+     "lo": 179310,
+     "hi": 192470,
+     "faces": 12032,
+     "materials": [
+      "wine",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "malachite",
+      "ruby",
+      "gilt",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "巴多罗买  ·  乐师与冠环",
+     "lo": 192470,
+     "hi": 305810,
+     "faces": 110455,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "malachite",
+      "brass",
+      "red"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "巴多罗买  ·  西托尔琴",
+     "lo": 305810,
+     "hi": 307975,
+     "faces": 2186,
+     "materials": [
+      "brass",
+      "gold",
+      "palegold",
+      "oak",
+      "ochre",
+      "gilt",
+      "blackwood",
+      "amber",
+      "ruby",
+      "cream"
+     ]
+    }
+   ],
+   "origin": [
+    116.36000061035156,
+    -5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 430",
+   "previous_faces": 7151,
+   "updated": 9,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.594572
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 289,
+     "label": "F03a  巴多罗买  ·  全组",
+     "camera": "F03a  巴多罗买  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 313,
+     "label": "F03b  巴多罗买  ·  衣纹",
+     "camera": "F03b  巴多罗买  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 337,
+     "label": "F03c  巴多罗买  ·  面容与持物",
+     "camera": "F03c  巴多罗买  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 361,
+     "label": "F03d  巴多罗买  ·  乐师 · 西托尔琴",
+     "camera": "F03d  巴多罗买  ·  乐师 · 西托尔琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 217,
+     "label": "I03a  巴多罗买  ·  全组",
+     "camera": "I03a  巴多罗买  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 241,
+     "label": "I03b  巴多罗买  ·  衣纹",
+     "camera": "I03b  巴多罗买  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 265,
+     "label": "I03c  巴多罗买  ·  乐师",
+     "camera": "I03c  巴多罗买  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "zh": "安德烈",
+   "de": "Andreas",
+   "symbol": "交叉形十字架",
+   "music": "竖琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-andreas",
+   "object": "F04  ·  安德烈  Andreas",
+   "mesh": "F04  ·  安德烈  Andreas",
+   "faces": 297258,
+   "vertices": 307883,
+   "materials": 38,
+   "parts": [
+    {
+     "index": 0,
+     "label": "安德烈  ·  承托石与叶簇",
+     "lo": 127963,
+     "hi": 159459,
+     "faces": 29708,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "安德烈  ·  长袍与鞋履",
+     "lo": 63586,
+     "hi": 83112,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "burnt",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "安德烈  ·  披风和镶边",
+     "lo": 83112,
+     "hi": 116137,
+     "faces": 32153,
+     "materials": [
+      "yellow",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "安德烈  ·  面容与发绺",
+     "lo": 0,
+     "hi": 63586,
+     "faces": 61772,
+     "materials": [
+      "flesh",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "grey",
+      "grey2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "安德烈  ·  袖与指掌",
+     "lo": 116137,
+     "hi": 127643,
+     "faces": 11260,
+     "materials": [
+      "burnt",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "flesh",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "安德烈  ·  交叉形十字架",
+     "lo": 127643,
+     "hi": 127963,
+     "faces": 260,
+     "materials": [
+      "cream",
+      "gold",
+      "gilt"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "安德烈  ·  尖拱华盖",
+     "lo": 159459,
+     "hi": 180052,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "jade",
+      "indigo",
+      "amber"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "安德烈  ·  华盖上楼阁",
+     "lo": 180052,
+     "hi": 192300,
+     "faces": 11056,
+     "materials": [
+      "blue",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "red",
+      "ruby",
+      "wine",
+      "gilt",
+      "malachite",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "安德烈  ·  乐师与冠环",
+     "lo": 192300,
+     "hi": 305640,
+     "faces": 110455,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "blue",
+      "brass",
+      "ochre"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "安德烈  ·  竖琴",
+     "lo": 305640,
+     "hi": 307883,
+     "faces": 2192,
+     "materials": [
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "green",
+      "amber",
+      "ruby"
+     ]
+    }
+   ],
+   "origin": [
+    121.9906997680664,
+    -6.1231689453125,
+    0.0
+   ],
+   "previous": "pillar_icon · 431",
+   "previous_faces": 7131,
+   "updated": 9,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.590518
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 385,
+     "label": "F04a  安德烈  ·  全组",
+     "camera": "F04a  安德烈  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 409,
+     "label": "F04b  安德烈  ·  衣纹",
+     "camera": "F04b  安德烈  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 433,
+     "label": "F04c  安德烈  ·  面容与持物",
+     "camera": "F04c  安德烈  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 457,
+     "label": "F04d  安德烈  ·  乐师 · 竖琴",
+     "camera": "F04d  安德烈  ·  乐师 · 竖琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 289,
+     "label": "I04a  安德烈  ·  全组",
+     "camera": "I04a  安德烈  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 313,
+     "label": "I04b  安德烈  ·  衣纹",
+     "camera": "I04b  安德烈  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 337,
+     "label": "I04c  安德烈  ·  乐师",
+     "camera": "I04c  安德烈  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "zh": "彼得",
+   "de": "Petrus",
+   "symbol": "钥匙与书",
+   "music": "铃鼓",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-petrus",
+   "object": "F05  ·  彼得  Petrus",
+   "mesh": "F05  ·  彼得  Petrus",
+   "faces": 293402,
+   "vertices": 304431,
+   "materials": 37,
+   "parts": [
+    {
+     "index": 0,
+     "label": "彼得  ·  承托石与叶簇",
+     "lo": 124886,
+     "hi": 156266,
+     "faces": 29588,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "彼得  ·  长袍与鞋履",
+     "lo": 58326,
+     "hi": 77852,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "sky",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "彼得  ·  披风和镶边",
+     "lo": 77852,
+     "hi": 110877,
+     "faces": 32153,
+     "materials": [
+      "burnt",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "彼得  ·  面容与发绺",
+     "lo": 0,
+     "hi": 58326,
+     "faces": 56552,
+     "materials": [
+      "flesh",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "black2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "彼得  ·  袖与指掌",
+     "lo": 110877,
+     "hi": 122347,
+     "faces": 11222,
+     "materials": [
+      "sky",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "flesh",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "彼得  ·  钥匙与书",
+     "lo": 122347,
+     "hi": 124886,
+     "faces": 2298,
+     "materials": [
+      "cream",
+      "wine",
+      "gilt",
+      "palegold",
+      "amber",
+      "brass",
+      "gold",
+      "ruby"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "彼得  ·  尖拱华盖",
+     "lo": 156266,
+     "hi": 176859,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "indigo",
+      "amber",
+      "jade"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "彼得  ·  华盖上楼阁",
+     "lo": 176859,
+     "hi": 189107,
+     "faces": 11056,
+     "materials": [
+      "jade",
+      "gold",
+      "palegold",
+      "brass",
+      "amber",
+      "malachite",
+      "ruby",
+      "wine",
+      "gilt",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "彼得  ·  乐师与冠环",
+     "lo": 189107,
+     "hi": 302447,
+     "faces": 110455,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "jade",
+      "brass",
+      "red"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "彼得  ·  铃鼓",
+     "lo": 302447,
+     "hi": 304431,
+     "faces": 1676,
+     "materials": [
+      "gilt",
+      "cream",
+      "gold",
+      "ochre",
+      "brass",
+      "dark",
+      "palegold"
+     ]
+    }
+   ],
+   "origin": [
+    124.83247375488281,
+    -4.482470989227295,
+    0.0
+   ],
+   "previous": "pillar_icon · 433",
+   "previous_faces": 7126,
+   "updated": 9,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.594177
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 481,
+     "label": "F05a  彼得  ·  全组",
+     "camera": "F05a  彼得  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 505,
+     "label": "F05b  彼得  ·  衣纹",
+     "camera": "F05b  彼得  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 529,
+     "label": "F05c  彼得  ·  面容与持物",
+     "camera": "F05c  彼得  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 553,
+     "label": "F05d  彼得  ·  乐师 · 铃鼓",
+     "camera": "F05d  彼得  ·  乐师 · 铃鼓",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 361,
+     "label": "I05a  彼得  ·  全组",
+     "camera": "I05a  彼得  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 385,
+     "label": "I05b  彼得  ·  衣纹",
+     "camera": "I05b  彼得  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 409,
+     "label": "I05c  彼得  ·  乐师",
+     "camera": "I05c  彼得  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "zh": "基督",
+   "de": "Christus",
+   "symbol": "祝福手势与宝球",
+   "music": "塔刹",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/christus",
+   "object": "F06  ·  基督  Christus",
+   "mesh": "F06  ·  基督  Christus",
+   "faces": 186284,
+   "vertices": 194061,
+   "materials": 33,
+   "parts": [
+    {
+     "index": 0,
+     "label": "基督  ·  承托石与叶簇",
+     "lo": 124032,
+     "hi": 155832,
+     "faces": 29996,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "基督  ·  长袍与鞋履",
+     "lo": 57112,
+     "hi": 78595,
+     "faces": 21333,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "azure",
+      "gold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "基督  ·  披风和镶边",
+     "lo": 78595,
+     "hi": 111620,
+     "faces": 32153,
+     "materials": [
+      "sky",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "基督  ·  面容与发绺",
+     "lo": 0,
+     "hi": 57112,
+     "faces": 55460,
+     "materials": [
+      "skin",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "brown",
+      "brown2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "基督  ·  袖与指掌",
+     "lo": 111620,
+     "hi": 122848,
+     "faces": 10953,
+     "materials": [
+      "azure",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "skin",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "基督  ·  祝福手势与宝球",
+     "lo": 122848,
+     "hi": 124032,
+     "faces": 1180,
+     "materials": [
+      "aqua",
+      "gold"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "基督  ·  尖拱华盖",
+     "lo": 155832,
+     "hi": 176425,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "jade",
+      "indigo",
+      "amber"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "基督  ·  华盖上楼阁",
+     "lo": 176425,
+     "hi": 189585,
+     "faces": 12032,
+     "materials": [
+      "ochre",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "red",
+      "ruby",
+      "wine",
+      "gilt",
+      "malachite",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "基督  ·  贴金塔刹",
+     "lo": 189585,
+     "hi": 194061,
+     "faces": 4015,
+     "materials": [
+      "indigo",
+      "gold",
+      "gilt"
+     ]
+    }
+   ],
+   "origin": [
+    126.4731674194336,
+    -1.6406981945037842,
+    0.0
+   ],
+   "previous": "pillar_icon · 434",
+   "previous_faces": 4950,
+   "updated": 9,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.726
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 577,
+     "label": "F06a  基督  ·  全组",
+     "camera": "F06a  基督  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 601,
+     "label": "F06b  基督  ·  衣纹",
+     "camera": "F06b  基督  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 625,
+     "label": "F06c  基督  ·  面容与持物",
+     "camera": "F06c  基督  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 649,
+     "label": "F06d  基督  ·  尖拱华盖",
+     "camera": "F06d  基督  ·  尖拱华盖",
+     "style": "crown"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 433,
+     "label": "I06a  基督  ·  全组",
+     "camera": "I06a  基督  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 457,
+     "label": "I06b  基督  ·  衣纹",
+     "camera": "I06b  基督  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 481,
+     "label": "I06c  基督  ·  华盖",
+     "camera": "I06c  基督  ·  华盖",
+     "style": "crown"
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "zh": "圣母玛利亚",
+   "de": "Maria",
+   "symbol": "书与头巾",
+   "music": "塔刹",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/maria",
+   "object": "F07  ·  圣母玛利亚  Maria",
+   "mesh": "F07  ·  圣母玛利亚  Maria",
+   "faces": 173063,
+   "vertices": 180625,
+   "materials": 32,
+   "parts": [
+    {
+     "index": 0,
+     "label": "圣母玛利亚  ·  承托石与叶簇",
+     "lo": 112056,
+     "hi": 143308,
+     "faces": 29524,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "圣母玛利亚  ·  长袍与鞋履",
+     "lo": 38392,
+     "hi": 59875,
+     "faces": 21333,
+     "materials": [
+      "amber",
+      "gilt",
+      "palegold",
+      "azure",
+      "gold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "圣母玛利亚  ·  披风和镶边",
+     "lo": 59875,
+     "hi": 99409,
+     "faces": 38377,
+     "materials": [
+      "garnet",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby",
+      "cream"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "圣母玛利亚  ·  面容与发绺",
+     "lo": 0,
+     "hi": 38392,
+     "faces": 37300,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "圣母玛利亚  ·  袖与指掌",
+     "lo": 99409,
+     "hi": 110693,
+     "faces": 11034,
+     "materials": [
+      "azure",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "圣母玛利亚  ·  书与头巾",
+     "lo": 110693,
+     "hi": 112056,
+     "faces": 1262,
+     "materials": [
+      "cream",
+      "gilt",
+      "palegold",
+      "amber",
+      "brass",
+      "gold",
+      "ruby"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "圣母玛利亚  ·  尖拱华盖",
+     "lo": 143308,
+     "hi": 163901,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "indigo",
+      "amber",
+      "jade"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "圣母玛利亚  ·  华盖上楼阁",
+     "lo": 163901,
+     "hi": 176149,
+     "faces": 11056,
+     "materials": [
+      "red",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "malachite",
+      "ruby",
+      "wine",
+      "gilt",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "圣母玛利亚  ·  贴金塔刹",
+     "lo": 176149,
+     "hi": 180625,
+     "faces": 4015,
+     "materials": [
+      "blue",
+      "gold",
+      "gilt"
+     ]
+    }
+   ],
+   "origin": [
+    126.4731674194336,
+    1.6406981945037842,
+    0.0
+   ],
+   "previous": "pillar_icon · 435",
+   "previous_faces": 4955,
+   "updated": 10,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.726
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 673,
+     "label": "F07a  圣母玛利亚  ·  全组",
+     "camera": "F07a  圣母玛利亚  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 697,
+     "label": "F07b  圣母玛利亚  ·  衣纹",
+     "camera": "F07b  圣母玛利亚  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 721,
+     "label": "F07c  圣母玛利亚  ·  面容与持物",
+     "camera": "F07c  圣母玛利亚  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 745,
+     "label": "F07d  圣母玛利亚  ·  尖拱华盖",
+     "camera": "F07d  圣母玛利亚  ·  尖拱华盖",
+     "style": "crown"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 505,
+     "label": "I07a  圣母玛利亚  ·  全组",
+     "camera": "I07a  圣母玛利亚  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 529,
+     "label": "I07b  圣母玛利亚  ·  衣纹",
+     "camera": "I07b  圣母玛利亚  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 553,
+     "label": "I07c  圣母玛利亚  ·  华盖",
+     "camera": "I07c  圣母玛利亚  ·  华盖",
+     "style": "crown"
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "zh": "约翰",
+   "de": "Johannes",
+   "symbol": "金色小罐",
+   "music": "手铃",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-johannes",
+   "object": "F08  ·  约翰  Johannes",
+   "mesh": "F08  ·  约翰  Johannes",
+   "faces": 286115,
+   "vertices": 296085,
+   "materials": 30,
+   "parts": [
+    {
+     "index": 0,
+     "label": "约翰  ·  承托石与叶簇",
+     "lo": 116646,
+     "hi": 148326,
+     "faces": 29916,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "约翰  ·  长袍与鞋履",
+     "lo": 49506,
+     "hi": 70989,
+     "faces": 21333,
+     "materials": [
+      "amber",
+      "gilt",
+      "palegold",
+      "wineb",
+      "gold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "约翰  ·  披风和镶边",
+     "lo": 70989,
+     "hi": 104014,
+     "faces": 32153,
+     "materials": [
+      "yellow",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "约翰  ·  面容与发绺",
+     "lo": 0,
+     "hi": 49506,
+     "faces": 48144,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "约翰  ·  袖与指掌",
+     "lo": 104014,
+     "hi": 115298,
+     "faces": 11034,
+     "materials": [
+      "wineb",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "约翰  ·  金色小罐",
+     "lo": 115298,
+     "hi": 116646,
+     "faces": 1380,
+     "materials": [
+      "gold",
+      "palegold",
+      "gilt",
+      "jade",
+      "ruby"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "约翰  ·  尖拱华盖",
+     "lo": 148326,
+     "hi": 168919,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "jade",
+      "indigo",
+      "amber"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "约翰  ·  华盖上楼阁",
+     "lo": 168919,
+     "hi": 181167,
+     "faces": 11056,
+     "materials": [
+      "red",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "ruby",
+      "wine",
+      "gilt",
+      "malachite",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "约翰  ·  乐师与冠环",
+     "lo": 181167,
+     "hi": 294693,
+     "faces": 110643,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "red",
+      "brass"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "约翰  ·  手铃",
+     "lo": 294693,
+     "hi": 296085,
+     "faces": 1294,
+     "materials": [
+      "gilt",
+      "gold",
+      "brass",
+      "palegold"
+     ]
+    }
+   ],
+   "origin": [
+    124.83247375488281,
+    4.482470989227295,
+    0.0
+   ],
+   "previous": "pillar_icon · 436",
+   "previous_faces": 7126,
+   "updated": 10,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.590427
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 769,
+     "label": "F08a  约翰  ·  全组",
+     "camera": "F08a  约翰  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 793,
+     "label": "F08b  约翰  ·  衣纹",
+     "camera": "F08b  约翰  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 817,
+     "label": "F08c  约翰  ·  面容与持物",
+     "camera": "F08c  约翰  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 841,
+     "label": "F08d  约翰  ·  乐师 · 手铃",
+     "camera": "F08d  约翰  ·  乐师 · 手铃",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 577,
+     "label": "I08a  约翰  ·  全组",
+     "camera": "I08a  约翰  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 601,
+     "label": "I08b  约翰  ·  衣纹",
+     "camera": "I08b  约翰  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 625,
+     "label": "I08c  约翰  ·  乐师",
+     "camera": "I08c  约翰  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "zh": "大雅各",
+   "de": "Jakobus Maior",
+   "symbol": "贝壳与朝圣杖",
+   "music": "风笛",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-jakobus-maior",
+   "object": "F09  ·  大雅各  Jakobus Maior",
+   "mesh": "F09  ·  大雅各  Jakobus Maior",
+   "faces": 298629,
+   "vertices": 309156,
+   "materials": 38,
+   "parts": [
+    {
+     "index": 0,
+     "label": "大雅各  ·  承托石与叶簇",
+     "lo": 126462,
+     "hi": 158806,
+     "faces": 30508,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "大雅各  ·  长袍与鞋履",
+     "lo": 57112,
+     "hi": 78595,
+     "faces": 21333,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "azure",
+      "gold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "大雅各  ·  披风和镶边",
+     "lo": 78595,
+     "hi": 111620,
+     "faces": 32153,
+     "materials": [
+      "yellow",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "大雅各  ·  面容与发绺",
+     "lo": 0,
+     "hi": 57112,
+     "faces": 55460,
+     "materials": [
+      "skin",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "brown",
+      "brown2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "大雅各  ·  袖与指掌",
+     "lo": 111620,
+     "hi": 123090,
+     "faces": 11222,
+     "materials": [
+      "azure",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "skin",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "大雅各  ·  贝壳与朝圣杖",
+     "lo": 123090,
+     "hi": 126462,
+     "faces": 3241,
+     "materials": [
+      "brown",
+      "gold",
+      "brass",
+      "cream",
+      "red",
+      "gilt",
+      "palegold",
+      "amber",
+      "ruby",
+      "shell"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "大雅各  ·  尖拱华盖",
+     "lo": 158806,
+     "hi": 179399,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "indigo",
+      "amber",
+      "jade"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "大雅各  ·  华盖上楼阁",
+     "lo": 179399,
+     "hi": 192559,
+     "faces": 12032,
+     "materials": [
+      "wine",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "malachite",
+      "ruby",
+      "gilt",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "大雅各  ·  乐师与冠环",
+     "lo": 192559,
+     "hi": 306085,
+     "faces": 110643,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "blue",
+      "brass",
+      "wine"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "大雅各  ·  风笛",
+     "lo": 306085,
+     "hi": 309156,
+     "faces": 2875,
+     "materials": [
+      "oak",
+      "palegold",
+      "dark",
+      "ochre",
+      "gilt",
+      "gold",
+      "brass",
+      "amber"
+     ]
+    }
+   ],
+   "origin": [
+    121.9906997680664,
+    6.1231689453125,
+    0.0
+   ],
+   "previous": "pillar_icon · 437",
+   "previous_faces": 7151,
+   "updated": 10,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.594791
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 865,
+     "label": "F09a  大雅各  ·  全组",
+     "camera": "F09a  大雅各  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 889,
+     "label": "F09b  大雅各  ·  衣纹",
+     "camera": "F09b  大雅各  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 913,
+     "label": "F09c  大雅各  ·  面容与持物",
+     "camera": "F09c  大雅各  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 937,
+     "label": "F09d  大雅各  ·  乐师 · 风笛",
+     "camera": "F09d  大雅各  ·  乐师 · 风笛",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 649,
+     "label": "I09a  大雅各  ·  全组",
+     "camera": "I09a  大雅各  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 673,
+     "label": "I09b  大雅各  ·  衣纹",
+     "camera": "I09b  大雅各  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 697,
+     "label": "I09c  大雅各  ·  乐师",
+     "camera": "I09c  大雅各  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "zh": "保罗",
+   "de": "Paulus",
+   "symbol": "剑与书",
+   "music": "弓弦菲德尔琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-paulus",
+   "object": "F10  ·  保罗  Paulus",
+   "mesh": "F10  ·  保罗  Paulus",
+   "faces": 292018,
+   "vertices": 302637,
+   "materials": 39,
+   "parts": [
+    {
+     "index": 0,
+     "label": "保罗  ·  承托石与叶簇",
+     "lo": 122905,
+     "hi": 154173,
+     "faces": 29492,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "保罗  ·  长袍与鞋履",
+     "lo": 49472,
+     "hi": 68998,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "wineb",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "保罗  ·  披风和镶边",
+     "lo": 68998,
+     "hi": 108532,
+     "faces": 38377,
+     "materials": [
+      "beige",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "保罗  ·  面容与发绺",
+     "lo": 0,
+     "hi": 49472,
+     "faces": 47928,
+     "materials": [
+      "flesh",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "grey",
+      "grey2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "保罗  ·  袖与指掌",
+     "lo": 108532,
+     "hi": 120002,
+     "faces": 11222,
+     "materials": [
+      "wineb",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "flesh",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "保罗  ·  剑与书",
+     "lo": 120002,
+     "hi": 122905,
+     "faces": 2750,
+     "materials": [
+      "cream",
+      "wine",
+      "gilt",
+      "palegold",
+      "amber",
+      "brass",
+      "gold",
+      "ruby",
+      "oak",
+      "silver",
+      "shell"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "保罗  ·  尖拱华盖",
+     "lo": 154173,
+     "hi": 174766,
+     "faces": 19162,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "jade",
+      "indigo",
+      "amber"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "保罗  ·  华盖上楼阁",
+     "lo": 174766,
+     "hi": 187014,
+     "faces": 11056,
+     "materials": [
+      "indigo",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "red",
+      "ruby",
+      "wine",
+      "gilt",
+      "malachite",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "保罗  ·  乐师与冠环",
+     "lo": 187014,
+     "hi": 300540,
+     "faces": 110643,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "wine",
+      "brass",
+      "indigo"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "保罗  ·  弓弦菲德尔琴",
+     "lo": 300540,
+     "hi": 302637,
+     "faces": 2148,
+     "materials": [
+      "brass",
+      "gold",
+      "palegold",
+      "oak",
+      "ochre",
+      "gilt",
+      "blackwood",
+      "cream"
+     ]
+    }
+   ],
+   "origin": [
+    116.36000061035156,
+    5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 438",
+   "previous_faces": 7131,
+   "updated": 10,
+   "bounds": [
+    [
+     -0.470723,
+     -0.476089,
+     4.968
+    ],
+    [
+     0.470089,
+     0.509,
+     10.591772
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 961,
+     "label": "F10a  保罗  ·  全组",
+     "camera": "F10a  保罗  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 985,
+     "label": "F10b  保罗  ·  衣纹",
+     "camera": "F10b  保罗  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 1009,
+     "label": "F10c  保罗  ·  面容与持物",
+     "camera": "F10c  保罗  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 1033,
+     "label": "F10d  保罗  ·  乐师 · 弓弦菲德尔琴",
+     "camera": "F10d  保罗  ·  乐师 · 弓弦菲德尔琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 721,
+     "label": "I10a  保罗  ·  全组",
+     "camera": "I10a  保罗  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 745,
+     "label": "I10b  保罗  ·  衣纹",
+     "camera": "I10b  保罗  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 769,
+     "label": "I10c  保罗  ·  乐师",
+     "camera": "I10c  保罗  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "zh": "腓力",
+   "de": "Philippus",
+   "symbol": "十字杖与书",
+   "music": "西托尔琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-philippus",
+   "object": "F11  ·  腓力  Philippus",
+   "mesh": "F11  ·  腓力  Philippus",
+   "faces": 299924,
+   "vertices": 310549,
+   "materials": 37,
+   "parts": [
+    {
+     "index": 0,
+     "label": "腓力  ·  承托石与叶簇",
+     "lo": 129615,
+     "hi": 161499,
+     "faces": 30116,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "腓力  ·  长袍与鞋履",
+     "lo": 63586,
+     "hi": 83112,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "beige",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "腓力  ·  披风和镶边",
+     "lo": 83112,
+     "hi": 116137,
+     "faces": 32153,
+     "materials": [
+      "garnet",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "腓力  ·  面容与发绺",
+     "lo": 0,
+     "hi": 63586,
+     "faces": 61772,
+     "materials": [
+      "skin",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "brown",
+      "brown2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "腓力  ·  袖与指掌",
+     "lo": 116137,
+     "hi": 127607,
+     "faces": 11222,
+     "materials": [
+      "beige",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "skin",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "腓力  ·  十字杖与书",
+     "lo": 127607,
+     "hi": 129615,
+     "faces": 1890,
+     "materials": [
+      "cream",
+      "indigo",
+      "gilt",
+      "palegold",
+      "amber",
+      "brass",
+      "gold",
+      "ruby",
+      "blackwood"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "腓力  ·  尖拱华盖",
+     "lo": 161499,
+     "hi": 182796,
+     "faces": 19834,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "indigo",
+      "amber",
+      "jade"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "腓力  ·  华盖上楼阁",
+     "lo": 182796,
+     "hi": 195044,
+     "faces": 11056,
+     "materials": [
+      "jade",
+      "gold",
+      "palegold",
+      "brass",
+      "amber",
+      "malachite",
+      "ruby",
+      "wine",
+      "gilt",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "腓力  ·  乐师与冠环",
+     "lo": 195044,
+     "hi": 308384,
+     "faces": 110455,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "red",
+      "brass",
+      "indigo"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "腓力  ·  西托尔琴",
+     "lo": 308384,
+     "hi": 310549,
+     "faces": 2186,
+     "materials": [
+      "brass",
+      "gold",
+      "palegold",
+      "oak",
+      "ochre",
+      "gilt",
+      "blackwood",
+      "amber",
+      "ruby",
+      "cream"
+     ]
+    }
+   ],
+   "origin": [
+    109.04000091552734,
+    5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 439",
+   "previous_faces": 7126,
+   "updated": 10,
+   "bounds": [
+    [
+     -0.498661,
+     -0.504661,
+     4.968
+    ],
+    [
+     0.498661,
+     0.509,
+     10.595511
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 1057,
+     "label": "F11a  腓力  ·  全组",
+     "camera": "F11a  腓力  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 1081,
+     "label": "F11b  腓力  ·  衣纹",
+     "camera": "F11b  腓力  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 1105,
+     "label": "F11c  腓力  ·  面容与持物",
+     "camera": "F11c  腓力  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 1129,
+     "label": "F11d  腓力  ·  乐师 · 西托尔琴",
+     "camera": "F11d  腓力  ·  乐师 · 西托尔琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 793,
+     "label": "I11a  腓力  ·  全组",
+     "camera": "I11a  腓力  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 817,
+     "label": "I11b  腓力  ·  衣纹",
+     "camera": "I11b  腓力  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 841,
+     "label": "I11c  腓力  ·  乐师",
+     "camera": "I11c  腓力  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "zh": "小雅各",
+   "de": "Jakobus Minor",
+   "symbol": "短棍与书",
+   "music": "便携式管风琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-jakobus-minor",
+   "object": "F12  ·  小雅各  Jakobus Minor",
+   "mesh": "F12  ·  小雅各  Jakobus Minor",
+   "faces": 301063,
+   "vertices": 312023,
+   "materials": 40,
+   "parts": [
+    {
+     "index": 0,
+     "label": "小雅各  ·  承托石与叶簇",
+     "lo": 129368,
+     "hi": 161568,
+     "faces": 30348,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "ruby",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "小雅各  ·  长袍与鞋履",
+     "lo": 63586,
+     "hi": 83112,
+     "faces": 19240,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "garnet",
+      "gold",
+      "brass"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "小雅各  ·  披风和镶边",
+     "lo": 83112,
+     "hi": 116137,
+     "faces": 32153,
+     "materials": [
+      "cloud",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "小雅各  ·  面容与发绺",
+     "lo": 0,
+     "hi": 63586,
+     "faces": 61772,
+     "materials": [
+      "skin",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "grey",
+      "grey2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "小雅各  ·  袖与指掌",
+     "lo": 116137,
+     "hi": 127607,
+     "faces": 11222,
+     "materials": [
+      "garnet",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "skin",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "小雅各  ·  短棍与书",
+     "lo": 127607,
+     "hi": 129368,
+     "faces": 1606,
+     "materials": [
+      "brown",
+      "gold",
+      "oak",
+      "cream",
+      "red",
+      "gilt",
+      "palegold",
+      "amber",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "小雅各  ·  尖拱华盖",
+     "lo": 161568,
+     "hi": 182865,
+     "faces": 19834,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "jade",
+      "indigo",
+      "amber"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "小雅各  ·  华盖上楼阁",
+     "lo": 182865,
+     "hi": 196025,
+     "faces": 12032,
+     "materials": [
+      "red",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "ruby",
+      "wine",
+      "gilt",
+      "malachite",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "小雅各  ·  乐师与冠环",
+     "lo": 196025,
+     "hi": 309365,
+     "faces": 110455,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "wine",
+      "brass",
+      "blue"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "小雅各  ·  便携式管风琴",
+     "lo": 309365,
+     "hi": 312023,
+     "faces": 2401,
+     "materials": [
+      "oak",
+      "gilt",
+      "gold",
+      "dark",
+      "blackwood",
+      "brass",
+      "cream",
+      "palegold",
+      "ruby",
+      "wine"
+     ]
+    }
+   ],
+   "origin": [
+    101.72000122070312,
+    5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 440",
+   "previous_faces": 7151,
+   "updated": 10,
+   "bounds": [
+    [
+     -0.498661,
+     -0.504661,
+     4.968
+    ],
+    [
+     0.498661,
+     0.509,
+     10.590346
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 1153,
+     "label": "F12a  小雅各  ·  全组",
+     "camera": "F12a  小雅各  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 1177,
+     "label": "F12b  小雅各  ·  衣纹",
+     "camera": "F12b  小雅各  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 1201,
+     "label": "F12c  小雅各  ·  面容与持物",
+     "camera": "F12c  小雅各  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 1225,
+     "label": "F12d  小雅各  ·  乐师 · 便携式管风琴",
+     "camera": "F12d  小雅各  ·  乐师 · 便携式管风琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 865,
+     "label": "I12a  小雅各  ·  全组",
+     "camera": "I12a  小雅各  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 889,
+     "label": "I12b  小雅各  ·  衣纹",
+     "camera": "I12b  小雅各  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 913,
+     "label": "I12c  小雅各  ·  乐师",
+     "camera": "I12c  小雅各  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "zh": "多马",
+   "de": "Thomas",
+   "symbol": "双手捧读展开的书",
+   "music": "拨弦诗篇琴",
+   "url": "https://www.koelner-dom.de/kunstwerke/chorpfeilerfiguren/apostel-thomas",
+   "object": "F13  ·  多马  Thomas",
+   "mesh": "F13  ·  多马  Thomas",
+   "faces": 300944,
+   "vertices": 311429,
+   "materials": 37,
+   "parts": [
+    {
+     "index": 0,
+     "label": "多马  ·  承托石与叶簇",
+     "lo": 130008,
+     "hi": 162828,
+     "faces": 31060,
+     "materials": [
+      "basalt",
+      "red",
+      "brass",
+      "gold",
+      "palegold",
+      "gilt",
+      "ebony",
+      "ruby",
+      "wine",
+      "ochre",
+      "green",
+      "malachite",
+      "jade"
+     ]
+    },
+    {
+     "index": 1,
+     "label": "多马  ·  长袍与鞋履",
+     "lo": 63586,
+     "hi": 85069,
+     "faces": 21333,
+     "materials": [
+      "oak",
+      "gilt",
+      "palegold",
+      "deep",
+      "gold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 2,
+     "label": "多马  ·  披风和镶边",
+     "lo": 85069,
+     "hi": 118094,
+     "faces": 32153,
+     "materials": [
+      "garnet",
+      "gilt",
+      "gold",
+      "palegold",
+      "brass",
+      "ruby"
+     ]
+    },
+    {
+     "index": 3,
+     "label": "多马  ·  面容与发绺",
+     "lo": 0,
+     "hi": 63586,
+     "faces": 61772,
+     "materials": [
+      "skin",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "irisB",
+      "pupil",
+      "light",
+      "black",
+      "brown",
+      "brown2"
+     ]
+    },
+    {
+     "index": 4,
+     "label": "多马  ·  袖与指掌",
+     "lo": 118094,
+     "hi": 129528,
+     "faces": 11184,
+     "materials": [
+      "deep",
+      "gold",
+      "brass",
+      "palegold",
+      "gilt",
+      "skin",
+      "fair"
+     ]
+    },
+    {
+     "index": 5,
+     "label": "多马  ·  双手捧读展开的书",
+     "lo": 129528,
+     "hi": 130008,
+     "faces": 374,
+     "materials": [
+      "cream",
+      "wine",
+      "gold",
+      "oak",
+      "red",
+      "brass"
+     ]
+    },
+    {
+     "index": 6,
+     "label": "多马  ·  尖拱华盖",
+     "lo": 162828,
+     "hi": 184125,
+     "faces": 19834,
+     "materials": [
+      "shell",
+      "brass",
+      "gilt",
+      "gold",
+      "palegold",
+      "red",
+      "indigo",
+      "amber",
+      "jade"
+     ]
+    },
+    {
+     "index": 7,
+     "label": "多马  ·  华盖上楼阁",
+     "lo": 184125,
+     "hi": 196373,
+     "faces": 11056,
+     "materials": [
+      "blue",
+      "gold",
+      "palegold",
+      "brass",
+      "jade",
+      "amber",
+      "malachite",
+      "ruby",
+      "wine",
+      "gilt",
+      "red",
+      "green"
+     ]
+    },
+    {
+     "index": 8,
+     "label": "多马  ·  乐师与冠环",
+     "lo": 196373,
+     "hi": 309527,
+     "faces": 110267,
+     "materials": [
+      "fair",
+      "ear",
+      "shadow",
+      "lip",
+      "redlip",
+      "eye",
+      "ebony",
+      "iris",
+      "pupil",
+      "light",
+      "brown",
+      "blond",
+      "blond2",
+      "gold",
+      "ruby",
+      "amber",
+      "gilt",
+      "palegold",
+      "jade",
+      "brass",
+      "ochre"
+     ]
+    },
+    {
+     "index": 9,
+     "label": "多马  ·  拨弦诗篇琴",
+     "lo": 309527,
+     "hi": 311429,
+     "faces": 1911,
+     "materials": [
+      "gilt",
+      "ochre",
+      "gold",
+      "oak",
+      "brass",
+      "palegold",
+      "amber"
+     ]
+    }
+   ],
+   "origin": [
+    94.4000015258789,
+    5.997981071472168,
+    0.0
+   ],
+   "previous": "pillar_icon · 441",
+   "previous_faces": 7131,
+   "updated": 10,
+   "bounds": [
+    [
+     -0.498661,
+     -0.504661,
+     4.968
+    ],
+    [
+     0.498661,
+     0.509,
+     10.594441
+    ]
+   ],
+   "gallery": [
+    {
+     "frame": 1249,
+     "label": "F13a  多马  ·  全组",
+     "camera": "F13a  多马  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 1273,
+     "label": "F13b  多马  ·  衣纹",
+     "camera": "F13b  多马  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 1297,
+     "label": "F13c  多马  ·  面容与持物",
+     "camera": "F13c  多马  ·  面容与持物",
+     "style": "bust"
+    },
+    {
+     "frame": 1321,
+     "label": "F13d  多马  ·  乐师 · 拨弦诗篇琴",
+     "camera": "F13d  多马  ·  乐师 · 拨弦诗篇琴",
+     "style": "angel"
+    }
+   ],
+   "in_place": [
+    {
+     "frame": 937,
+     "label": "I13a  多马  ·  全组",
+     "camera": "I13a  多马  ·  全组",
+     "style": "view"
+    },
+    {
+     "frame": 961,
+     "label": "I13b  多马  ·  衣纹",
+     "camera": "I13b  多马  ·  衣纹",
+     "style": "body"
+    },
+    {
+     "frame": 985,
+     "label": "I13c  多马  ·  乐师",
+     "camera": "I13c  多马  ·  乐师",
+     "style": "angel"
+    }
+   ]
+  }
+ ],
+ "version": "5.2.1 LTS",
+ "embedded": [
+  "列王像 · 新绘",
+  "南窗 · 独立方格构图",
+  "自绘纹样  ·  双鸟圆章",
+  "自绘纹样  ·  绗格六瓣花",
+  "自绘纹样  ·  缠枝花",
+  "菱格浅色玻璃",
+  "轮花 · 红蓝玻璃",
+  "高窗 · 列王与浅色花玻璃"
+ ],
+ "faces": 3920239,
+ "vertices": 4063388,
+ "scenes": [
+  {
+   "name": "00   科隆大教堂  ·  Kölner Dom",
+   "objects": 1709,
+   "mesh_objects": 1660,
+   "unique_meshes": 320,
+   "unique_polys": 7386301,
+   "all_polys": 14138287,
+   "lights": 28,
+   "camera": "A1  · 现  西南全景",
+   "cameras": [
+    "A1  · 现  西南全景",
+    "A2  · 现  西立面正投影",
+    "A3  · 现  东端回望",
+    "A4  · 现  彼得门",
+    "A5  · 现  南塔石冠",
+    "A6  · 现  中殿纵深",
+    "A7  · 现  飞扶壁",
+    "A8  · 现  南横厅",
+    "A9  · 现  柱网俯视",
+    "B1  · 现  高唱诗班",
+    "B2  · 现  三王圣龛",
+    "B3  · 现  燕巢式管风琴",
+    "B4  · 现  盖罗十字架",
+    "B5  · 现  南塔钟室",
+    "B6  · 现  交叉塔与星",
+    "B7  · 现  南横厅方格窗",
+    "B8  · 现  交叉祭坛",
+    "B9  · 现  正门浮雕",
+    "E1  · 现  向上望南塔石冠",
+    "E2  · 现  顶层金属梯",
+    "E3  · 现  双角龙出水兽"
+   ],
+   "markers": 0,
+   "first": 1,
+   "last": 240
+  },
+  {
+   "name": "01   历史  ·  Baugeschichte",
+   "objects": 2069,
+   "mesh_objects": 1992,
+   "unique_meshes": 478,
+   "unique_polys": 8403921,
+   "all_polys": 16898577,
+   "lights": 49,
+   "camera": "H0  ·  建造史总览",
+   "cameras": [
+    "A1  ·  西南全景",
+    "A2  ·  西立面正投影",
+    "A3  ·  东端回望",
+    "A4  ·  彼得门",
+    "A5  ·  南塔石冠",
+    "A6  ·  中殿纵深",
+    "A7  ·  飞扶壁",
+    "A8  ·  南横厅",
+    "A9  ·  柱网俯视",
+    "B1  ·  高唱诗班",
+    "B2  ·  三王圣龛",
+    "B3  ·  燕巢式管风琴",
+    "B4  ·  盖罗十字架",
+    "B5  ·  南塔钟室",
+    "B6  ·  交叉塔与星",
+    "B7  ·  南横厅方格窗",
+    "B8  ·  交叉祭坛",
+    "B9  ·  正门浮雕",
+    "E1  ·  向上望南塔石冠",
+    "E2  ·  顶层金属梯",
+    "E3  ·  双角龙出水兽",
+    "H0  ·  建造史总览",
+    "K1  ·  向北对照 1939 至 1956",
+    "K2  ·  1943 北横厅幸存横拱",
+    "K3  ·  1948 临时顶与管风琴",
+    "K4  ·  1322 至 1863 回望临时隔墙",
+    "K5  ·  1322 至 1889 轴线小堂",
+    "K6  ·  1380 至 1863 隔墙上部壁画"
+   ],
+   "markers": 48,
+   "first": 1,
+   "last": 4561
+  },
+  {
+   "name": "02   分步装配  ·  Aufbau",
+   "objects": 1710,
+   "mesh_objects": 1660,
+   "unique_meshes": 320,
+   "unique_polys": 7386301,
+   "all_polys": 14138287,
+   "lights": 28,
+   "camera": "B0  ·  装配总览",
+   "cameras": [
+    "A1  · 装  西南全景",
+    "A2  · 装  西立面正投影",
+    "A3  · 装  东端回望",
+    "A4  · 装  彼得门",
+    "A5  · 装  南塔石冠",
+    "A6  · 装  中殿纵深",
+    "A7  · 装  飞扶壁",
+    "A8  · 装  南横厅",
+    "A9  · 装  柱网俯视",
+    "B0  ·  装配总览",
+    "B1  · 装  高唱诗班",
+    "B2  · 装  三王圣龛",
+    "B3  · 装  燕巢式管风琴",
+    "B4  · 装  盖罗十字架",
+    "B5  · 装  南塔钟室",
+    "B6  · 装  交叉塔与星",
+    "B7  · 装  南横厅方格窗",
+    "B8  · 装  交叉祭坛",
+    "B9  · 装  正门浮雕",
+    "E1  · 装  向上望南塔石冠",
+    "E2  · 装  顶层金属梯",
+    "E3  · 装  双角龙出水兽"
+   ],
+   "markers": 26,
+   "first": 1,
+   "last": 1849
+  },
+  {
+   "name": "03   纵向剖切  ·  Längsschnitt",
+   "objects": 804,
+   "mesh_objects": 773,
+   "unique_meshes": 272,
+   "unique_polys": 4443151,
+   "all_polys": 6940222,
+   "lights": 28,
+   "camera": "C1  ·  全堂纵剖",
+   "cameras": [
+    "C1  ·  全堂纵剖",
+    "C2  ·  中殿与高唱诗班",
+    "C3  ·  屋架与拱顶"
+   ],
+   "markers": 0,
+   "first": 1,
+   "last": 120
+  },
+  {
+   "name": "04   水平剖切  ·  Grundriss",
+   "objects": 610,
+   "mesh_objects": 580,
+   "unique_meshes": 89,
+   "unique_polys": 649260,
+   "all_polys": 1318934,
+   "lights": 28,
+   "camera": "D1  ·  3.45 米平面",
+   "cameras": [
+    "D1  ·  3.45 米平面",
+    "D2  ·  五廊柱网斜俯"
+   ],
+   "markers": 0,
+   "first": 1,
+   "last": 120
+  },
+  {
+   "name": "05   蓝调时刻  ·  Abendlicht",
+   "objects": 1806,
+   "mesh_objects": 1660,
+   "unique_meshes": 320,
+   "unique_polys": 7386301,
+   "all_polys": 14138287,
+   "lights": 124,
+   "camera": "N1  ·  夜景西南",
+   "cameras": [
+    "A1  · 夜  西南全景",
+    "A2  · 夜  西立面正投影",
+    "A3  · 夜  东端回望",
+    "A4  · 夜  彼得门",
+    "A5  · 夜  南塔石冠",
+    "A6  · 夜  中殿纵深",
+    "A7  · 夜  飞扶壁",
+    "A8  · 夜  南横厅",
+    "A9  · 夜  柱网俯视",
+    "B1  · 夜  高唱诗班",
+    "B2  · 夜  三王圣龛",
+    "B3  · 夜  燕巢式管风琴",
+    "B4  · 夜  盖罗十字架",
+    "B5  · 夜  南塔钟室",
+    "B6  · 夜  交叉塔与星",
+    "B7  · 夜  南横厅方格窗",
+    "B8  · 夜  交叉祭坛",
+    "B9  · 夜  正门浮雕",
+    "E1  · 夜  向上望南塔石冠",
+    "E2  · 夜  顶层金属梯",
+    "E3  · 夜  双角龙出水兽",
+    "N1  ·  夜景西南"
+   ],
+   "markers": 0,
+   "first": 1,
+   "last": 120
+  },
+  {
+   "name": "06   西立面图 F  ·  Riss F",
+   "objects": 34,
+   "mesh_objects": 28,
+   "unique_meshes": 27,
+   "unique_polys": 79954,
+   "all_polys": 80958,
+   "lights": 3,
+   "camera": "F1  ·  图纸全览",
+   "cameras": [
+    "F1  ·  图纸全览",
+    "F2  ·  墨迹与圆规",
+    "F3  ·  门与双塔"
+   ],
+   "markers": 2,
+   "first": 1,
+   "last": 192
+  },
+  {
+   "name": "07   历史特写  ·  Zeitfenster",
+   "objects": 2110,
+   "mesh_objects": 1992,
+   "unique_meshes": 478,
+   "unique_polys": 8403921,
+   "all_polys": 16898577,
+   "lights": 49,
+   "camera": "H0  ·  建造史总览",
+   "cameras": [
+    "A1  ·  西南全景",
+    "A2  ·  西立面正投影",
+    "A3  ·  东端回望",
+    "A4  ·  彼得门",
+    "A5  ·  南塔石冠",
+    "A6  ·  中殿纵深",
+    "A7  ·  飞扶壁",
+    "A8  ·  南横厅",
+    "A9  ·  柱网俯视",
+    "B1  ·  高唱诗班",
+    "B2  ·  三王圣龛",
+    "B3  ·  燕巢式管风琴",
+    "B4  ·  盖罗十字架",
+    "B5  ·  南塔钟室",
+    "B6  ·  交叉塔与星",
+    "B7  ·  南横厅方格窗",
+    "B8  ·  交叉祭坛",
+    "B9  ·  正门浮雕",
+    "E1  ·  向上望南塔石冠",
+    "E2  ·  顶层金属梯",
+    "E3  ·  双角龙出水兽",
+    "H0  ·  建造史总览",
+    "J1164  ·  三王圣物抵达",
+    "J1230  ·  金制圣龛",
+    "J1265  ·  七座放射礼拜堂",
+    "J1277  ·  祭衣间祭坛",
+    "J1300  ·  拱廊与石雕出水兽",
+    "J1322  ·  高唱诗班祝圣",
+    "J1360  ·  南塔基础",
+    "J1380  ·  彼得门",
+    "J1449  ·  铸钟与起重机",
+    "J1690  ·  巴洛克龛室与光轮",
+    "J1796  ·  占领与封闭",
+    "J1804  ·  圣物归来",
+    "J1816  ·  两片图纸重聚",
+    "J1824  ·  重建营造工坊",
+    "J1842  ·  复工奠基",
+    "J1848  ·  侧廊合拢",
+    "J1855  ·  横厅立面",
+    "J1860  ·  铁屋架先行",
+    "J1863  ·  拆去隔墙",
+    "J1864  ·  圣龛移入珍宝室",
+    "J1868  ·  木吊机退场",
+    "J1876  ·  八角钟楼",
+    "J1889  ·  拆除龛室",
+    "J1906  ·  长期修护开始",
+    "J1918  ·  皇帝钟拆解",
+    "J1924  ·  圣彼得大钟",
+    "J1939  ·  拆窗与包护",
+    "J1943  ·  北塔紧急补砖",
+    "J1945  ·  九跨拱顶毁损",
+    "J1948  ·  东部与横厅修复",
+    "J1956  ·  中殿重新开放",
+    "J1960  ·  交叉部祭台",
+    "J1971  ·  八天使与星",
+    "J1973  ·  恢复圣龛长度",
+    "J1998  ·  燕巢式管风琴",
+    "J2004  ·  城市天际线告警",
+    "J2005  ·  北塔换石",
+    "J2007  ·  南窗彩色方格",
+    "J2026  ·  今日的石匠工坊",
+    "J550  ·  洗礼堂遗迹",
+    "J970  ·  盖罗十字架",
+    "K1  ·  向北对照 1939 至 1956",
+    "K2  ·  1943 北横厅幸存横拱",
+    "K3  ·  1948 临时顶与管风琴",
+    "K4  ·  1322 至 1863 回望临时隔墙",
+    "K5  ·  1322 至 1889 轴线小堂",
+    "K6  ·  1380 至 1863 隔墙上部壁画"
+   ],
+   "markers": 48,
+   "first": 1,
+   "last": 4561
+  },
+  {
+   "name": "08   镜头 · 营建史  /  Baufilm",
+   "objects": 3908,
+   "mesh_objects": 3677,
+   "unique_meshes": 502,
+   "unique_polys": 8479383,
+   "all_polys": 31113330,
+   "lights": 176,
+   "camera": "H·01  313 — 2026  科隆大教堂",
+   "cameras": [
+    "H·01  313 — 2026  科隆大教堂",
+    "H·02  313  罗马城的东北角",
+    "H·03  6 世纪  洗礼池留下的证据",
+    "H·04  873  旧主教座堂祝圣",
+    "H·05  约 970  盖罗十字架",
+    "H·06  10—11 世纪  从三廊到五廊",
+    "H·07  1164 · 07 · 23  朝圣者来到科隆",
+    "H·08  约 1190—1220  给圣物造一座金色小堂",
+    "H·09  1248  拆除旧堂时起火",
+    "H·10  1248 · 08 · 15  新教堂从东端奠基",
+    "H·11  约 1265  七座礼拜堂相连",
+    "H·12  1277—约 1300  拱廊与扶壁",
+    "H·13  1322 · 09 · 27  高唱诗班祝圣",
+    "H·14  1322  先有半座大教堂",
+    "H·15  14 世纪初  橡木里的座次",
+    "H·16  1322  十四尊彩色柱像",
+    "H·17  1322 起  回廊尽头的圣龛",
+    "H·18  约 1360  石匠转向西端",
+    "H·19  约 1370—1380  彼得门",
+    "H·20  1448—1449  钟声先于塔尖",
+    "H·21  1520 年代  停工三百余年",
+    "H·22  1683  十字架添上金色光轮",
+    "H·23  1794—1796  礼拜中止",
+    "H·24  1803—1804  重新开门",
+    "H·25  1814  阁楼里的北塔图",
+    "H·26  1816  另一部分在巴黎",
+    "H·27  1822—1824  重建营造工坊",
+    "H·28  1842  普鲁士国王为续建奠基",
+    "H·29  1848  奠基六百周年",
+    "H·30  1848—1855  横厅逐渐成形",
+    "H·31  1860—1861  屋架先合龙",
+    "H·32  1860—1861  仰望铁屋架",
+    "H·33  1863  中殿与唱诗班贯通",
+    "H·34  1868  老吊机退场",
+    "H·35  19 世纪 70 年代  方塔过渡到八角层",
+    "H·36  1876—1880  镂空的石塔冠",
+    "H·37  1880  双塔封顶",
+    "H·38  1880  最后的十字花",
+    "H·39  1906  天使的一片翅膀坠落",
+    "H·40  1918  空出来的钟位",
+    "H·41  1924 · 12 · 06  圣彼得大钟升塔",
+    "H·42  1939  用木箱保护柱像",
+    "H·43  1943 · 11  用砖托住北塔",
+    "H·44  1945  双塔尚在，拱顶残缺",
+    "H·45  1948  又竖起一道隔墙",
+    "H·46  1956  中殿重新开放",
+    "H·47  1965—1973  八位天使守着交叉塔",
+    "H·48  1996  列入世界遗产名录",
+    "H·49  1998  悬在中殿的管风琴",
+    "H·50  2004—2005  北塔换石",
+    "H·51  2007  南横厅重新着色",
+    "H·52  今日 · 北侧廊  双角龙吐水兽",
+    "H·53  2026  工坊仍在工作",
+    "H·54  科隆 · 今日  科隆大教堂",
+    "H·55  313 — 2026  科隆大教堂"
+   ],
+   "markers": 55,
+   "first": 1,
+   "last": 6120
+  },
+  {
+   "name": "09   镜头 · 分步装配  /  Montage",
+   "objects": 1722,
+   "mesh_objects": 1666,
+   "unique_meshes": 326,
+   "unique_polys": 7393195,
+   "all_polys": 14145181,
+   "lights": 28,
+   "camera": "M·01  从基台到塔尖",
+   "cameras": [
+    "M·01  从基台到塔尖",
+    "M·02  场地与零标高",
+    "M·03  基台与石铺地",
+    "M·04  中殿及交叉墩",
+    "M·05  侧廊与回廊柱网",
+    "M·06  东端放射礼拜堂",
+    "M·07  侧廊窗墙与外墩",
+    "M·08  大拱廊及三拱廊",
+    "M·09  横厅基座与门廊",
+    "M·10  塔脚与西面三门",
+    "M·11  侧廊肋架与拱壳",
+    "M·12  高侧窗与竖肋",
+    "M·13  横厅山墙和角塔",
+    "M·14  侧廊及环廊屋面",
+    "M·15  高区铁屋架",
+    "M·16  双层飞扶壁",
+    "M·17  高区拱顶与拱心石",
+    "M·18  铅板与屋脊花饰",
+    "M·19  中央交叉塔",
+    "M·20  西立面第二层",
+    "M·21  第三层与钟室",
+    "M·22  八角层与扶壁塔簇",
+    "M·23  镂空石肋与花轮",
+    "M·24  十字花封顶",
+    "M·25  高祭坛与木雕座",
+    "M·26  彩雕与堂内陈设",
+    "M·27  管风琴与广场比例",
+    "M·28  科隆大教堂"
+   ],
+   "markers": 28,
+   "first": 1,
+   "last": 2688
+  },
+  {
+   "name": "10   分期着色  ·  Bauphasen",
+   "objects": 1499,
+   "mesh_objects": 1480,
+   "unique_meshes": 295,
+   "unique_polys": 7310731,
+   "all_polys": 13901991,
+   "lights": 15,
+   "camera": "P1  ·  西南 · 构件分期",
+   "cameras": [
+    "P1  ·  西南 · 构件分期",
+    "P2  ·  南立面 · 构件分期",
+    "P3  ·  俯瞰高窗与扶壁",
+    "P4  ·  高拱复建"
+   ],
+   "markers": 2,
+   "first": 1,
+   "last": 192
+  },
+  {
+   "name": "11   构造分解  ·  Explosionszeichnung",
+   "objects": 1521,
+   "mesh_objects": 1480,
+   "unique_meshes": 295,
+   "unique_polys": 7310731,
+   "all_polys": 13901991,
+   "lights": 1,
+   "camera": "X2  ·  构造总览西南",
+   "cameras": [
+    "X1  ·  构造总览",
+    "X2  ·  构造总览西南",
+    "X3  ·  轴向分解",
+    "X4  ·  俯视分解",
+    "X5  ·  屋架与高拱"
+   ],
+   "markers": 8,
+   "first": 1,
+   "last": 481
+  },
+  {
+   "name": "12   横向剖切与登塔  ·  Querschnitte",
+   "objects": 524,
+   "mesh_objects": 518,
+   "unique_meshes": 292,
+   "unique_polys": 1970907,
+   "all_polys": 2675608,
+   "lights": 1,
+   "camera": "T1  ·  长堂横断面",
+   "cameras": [
+    "T1  ·  长堂横断面",
+    "T2  ·  交叉部与横厅",
+    "T3  ·  双塔向东剖切",
+    "T4  ·  南塔内的钟与梯",
+    "T5  ·  石螺梯段"
+   ],
+   "markers": 5,
+   "first": 1,
+   "last": 480
+  },
+  {
+   "name": "13   屋架与交叉塔  ·  Dachwerk",
+   "objects": 52,
+   "mesh_objects": 33,
+   "unique_meshes": 26,
+   "unique_polys": 176407,
+   "all_polys": 213325,
+   "lights": 1,
+   "camera": "R01  ·  15 世纪 · 木脊塔",
+   "cameras": [
+    "R01  ·  15 世纪 · 木脊塔",
+    "R02  ·  1744 · 巴洛克脊塔",
+    "R03  ·  1812 · 截短脊塔",
+    "R04  ·  1322 · 唱诗班橡木架",
+    "R05  ·  1820 年代 · 更换冷杉",
+    "R06  ·  1883 · 由木改铁",
+    "R07  ·  1860 · 斜柱、铁鞋与拉环",
+    "R08  ·  1860 · 塔身铁架",
+    "R09  ·  1862 · 新哥特式外衣",
+    "R10  ·  1961 · 卸去塔冠外饰",
+    "R11  ·  1966 · 星与新覆层",
+    "R12  ·  1967 起 · 八位天使",
+    "R13  ·  交叉塔 · 木钟架与螺梯",
+    "R14  ·  2023 · 四口唱诗钟",
+    "R15  ·  铁鞋与螺杆",
+    "R16  ·  悬在拱顶上的拉环",
+    "R17  ·  铅皮包覆的木雕天使",
+    "R18  ·  十九角的伯利恒之星"
+   ],
+   "markers": 18,
+   "first": 1,
+   "last": 1296
+  },
+  {
+   "name": "14   近观  ·  Chorpfeilerfiguren",
+   "objects": 154,
+   "mesh_objects": 28,
+   "unique_meshes": 15,
+   "unique_polys": 3920497,
+   "all_polys": 3923851,
+   "lights": 70,
+   "camera": "F05b  彼得  ·  衣纹",
+   "cameras": [
+    "F00a  达陡  ·  全组",
+    "F00b  达陡  ·  衣纹",
+    "F00c  达陡  ·  面容与持物",
+    "F00d  达陡  ·  乐师 · 肖姆管",
+    "F01a  玛弟亚  ·  全组",
+    "F01b  玛弟亚  ·  衣纹",
+    "F01c  玛弟亚  ·  面容与持物",
+    "F01d  玛弟亚  ·  乐师 · 吉特恩琴",
+    "F02a  西门  ·  全组",
+    "F02b  西门  ·  衣纹",
+    "F02c  西门  ·  面容与持物",
+    "F02d  西门  ·  乐师 · 弓弦菲德尔琴",
+    "F03a  巴多罗买  ·  全组",
+    "F03b  巴多罗买  ·  衣纹",
+    "F03c  巴多罗买  ·  面容与持物",
+    "F03d  巴多罗买  ·  乐师 · 西托尔琴",
+    "F04a  安德烈  ·  全组",
+    "F04b  安德烈  ·  衣纹",
+    "F04c  安德烈  ·  面容与持物",
+    "F04d  安德烈  ·  乐师 · 竖琴",
+    "F05a  彼得  ·  全组",
+    "F05b  彼得  ·  衣纹",
+    "F05c  彼得  ·  面容与持物",
+    "F05d  彼得  ·  乐师 · 铃鼓",
+    "F06a  基督  ·  全组",
+    "F06b  基督  ·  衣纹",
+    "F06c  基督  ·  面容与持物",
+    "F06d  基督  ·  尖拱华盖",
+    "F07a  圣母玛利亚  ·  全组",
+    "F07b  圣母玛利亚  ·  衣纹",
+    "F07c  圣母玛利亚  ·  面容与持物",
+    "F07d  圣母玛利亚  ·  尖拱华盖",
+    "F08a  约翰  ·  全组",
+    "F08b  约翰  ·  衣纹",
+    "F08c  约翰  ·  面容与持物",
+    "F08d  约翰  ·  乐师 · 手铃",
+    "F09a  大雅各  ·  全组",
+    "F09b  大雅各  ·  衣纹",
+    "F09c  大雅各  ·  面容与持物",
+    "F09d  大雅各  ·  乐师 · 风笛",
+    "F10a  保罗  ·  全组",
+    "F10b  保罗  ·  衣纹",
+    "F10c  保罗  ·  面容与持物",
+    "F10d  保罗  ·  乐师 · 弓弦菲德尔琴",
+    "F11a  腓力  ·  全组",
+    "F11b  腓力  ·  衣纹",
+    "F11c  腓力  ·  面容与持物",
+    "F11d  腓力  ·  乐师 · 西托尔琴",
+    "F12a  小雅各  ·  全组",
+    "F12b  小雅各  ·  衣纹",
+    "F12c  小雅各  ·  面容与持物",
+    "F12d  小雅各  ·  乐师 · 便携式管风琴",
+    "F13a  多马  ·  全组",
+    "F13b  多马  ·  衣纹",
+    "F13c  多马  ·  面容与持物",
+    "F13d  多马  ·  乐师 · 拨弦诗篇琴"
+   ],
+   "markers": 56,
+   "first": 1,
+   "last": 1344
+  },
+  {
+   "name": "15   拆塑  ·  Werkstatt",
+   "objects": 34,
+   "mesh_objects": 13,
+   "unique_meshes": 12,
+   "unique_polys": 586810,
+   "all_polys": 880212,
+   "lights": 17,
+   "camera": "W001  00    分解全组",
+   "cameras": [
+    "W001  00    分解全组",
+    "W361  素石",
+    "W409  局部贴金",
+    "W457  彩绘与锦纹"
+   ],
+   "markers": 14,
+   "first": 1,
+   "last": 504
+  },
+  {
+   "name": "16   原位  ·  Im Hochchor",
+   "objects": 1751,
+   "mesh_objects": 1660,
+   "unique_meshes": 320,
+   "unique_polys": 7386301,
+   "all_polys": 14138287,
+   "lights": 28,
+   "camera": "I05b  彼得  ·  衣纹",
+   "cameras": [
+    "A1  · 现  西南全景",
+    "A2  · 现  西立面正投影",
+    "A3  · 现  东端回望",
+    "A4  · 现  彼得门",
+    "A5  · 现  南塔石冠",
+    "A6  · 现  中殿纵深",
+    "A7  · 现  飞扶壁",
+    "A8  · 现  南横厅",
+    "A9  · 现  柱网俯视",
+    "B1  · 现  高唱诗班",
+    "B2  · 现  三王圣龛",
+    "B3  · 现  燕巢式管风琴",
+    "B4  · 现  盖罗十字架",
+    "B5  · 现  南塔钟室",
+    "B6  · 现  交叉塔与星",
+    "B7  · 现  南横厅方格窗",
+    "B8  · 现  交叉祭坛",
+    "B9  · 现  正门浮雕",
+    "E1  · 现  向上望南塔石冠",
+    "E2  · 现  顶层金属梯",
+    "E3  · 现  双角龙出水兽",
+    "I00a  达陡  ·  全组",
+    "I00b  达陡  ·  衣纹",
+    "I00c  达陡  ·  乐师",
+    "I01a  玛弟亚  ·  全组",
+    "I01b  玛弟亚  ·  衣纹",
+    "I01c  玛弟亚  ·  乐师",
+    "I02a  西门  ·  全组",
+    "I02b  西门  ·  衣纹",
+    "I02c  西门  ·  乐师",
+    "I03a  巴多罗买  ·  全组",
+    "I03b  巴多罗买  ·  衣纹",
+    "I03c  巴多罗买  ·  乐师",
+    "I04a  安德烈  ·  全组",
+    "I04b  安德烈  ·  衣纹",
+    "I04c  安德烈  ·  乐师",
+    "I05a  彼得  ·  全组",
+    "I05b  彼得  ·  衣纹",
+    "I05c  彼得  ·  乐师",
+    "I06a  基督  ·  全组",
+    "I06b  基督  ·  衣纹",
+    "I06c  基督  ·  华盖",
+    "I07a  圣母玛利亚  ·  全组",
+    "I07b  圣母玛利亚  ·  衣纹",
+    "I07c  圣母玛利亚  ·  华盖",
+    "I08a  约翰  ·  全组",
+    "I08b  约翰  ·  衣纹",
+    "I08c  约翰  ·  乐师",
+    "I09a  大雅各  ·  全组",
+    "I09b  大雅各  ·  衣纹",
+    "I09c  大雅各  ·  乐师",
+    "I10a  保罗  ·  全组",
+    "I10b  保罗  ·  衣纹",
+    "I10c  保罗  ·  乐师",
+    "I11a  腓力  ·  全组",
+    "I11b  腓力  ·  衣纹",
+    "I11c  腓力  ·  乐师",
+    "I12a  小雅各  ·  全组",
+    "I12b  小雅各  ·  衣纹",
+    "I12c  小雅各  ·  乐师",
+    "I13a  多马  ·  全组",
+    "I13b  多马  ·  衣纹",
+    "I13c  多马  ·  乐师"
+   ],
+   "markers": 42,
+   "first": 1,
+   "last": 1008
+  }
+ ]
+}

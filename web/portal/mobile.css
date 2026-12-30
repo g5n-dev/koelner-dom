@@ -1,0 +1,332 @@
+/* Preserve the crown of the southern tower below the fixed mast. */
+.hero{min-height:clamp(640px,56vw,1280px);background:#061b30}
+.photograph img{top:clamp(24px,120px - 4.5vw,70px);object-position:59% top;mask-image:linear-gradient(transparent,#000 5.4%);-webkit-mask-image:linear-gradient(transparent,#000 5.4%)}
+.photograph{transition:background-color .8s}
+.daytime .photograph{background:#8da3b5}
+.daytime .photograph:after{background:linear-gradient(90deg,#081d2aef 0,#091f30db 22%,#0a2235af 36%,#09223700 64%),linear-gradient(0deg,#041621d6 0,transparent 22%,transparent 79%,#081d2ad9 100%)}
+@media(min-width:2100px){
+ .photograph img{top:0;mask-image:none;-webkit-mask-image:none}
+}
+@media(max-width:1230px){
+ :root{--mast:72px;--pad:5vw}
+ .mast .rail{gap:3vw}
+ .utilities{gap:8px}
+ .hero h1{font-size:7.6vw}
+ html[lang=zh-Hans] .hero h1{font-size:6.4vw}
+ .intro p{font-size:15px}
+ .goldBtn,.outlineBtn{min-height:49px;font-size:14px;padding:12px 17px}
+ .buttons small{font-size:11px;margin-left:5px}
+ #eras{gap:22px}
+ .lineTabs button{font-size:14px}
+ #eras button em{margin-right:7px}
+ #chronology{gap:4vw;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+ #eventText{padding-bottom:3%}
+ #eventText p{font-size:15px;line-height:1.8}
+ #eventText .eventActions{margin:18px 0}
+ .feature{grid-template-columns:minmax(0,1.43fr) minmax(0,1fr)}
+ .feature .buttons{gap:15px;margin-top:18px}
+ .feature p{font-size:15px;line-height:1.8}
+ #cinema{--side:310px;--spacing:18px}
+ #inspectorTabs{gap:17px;padding:0 18px}
+ #inspector>section{padding-inline:17px}
+ #inspectorTabs button{font-size:13px}
+ #stripWindow button{width:106px}
+ #filmNote small{font-size:11px}
+ #stepList button{font-size:14px;gap:11px;min-height:51px}
+}
+@media(max-width:1050px){
+ :root{--mast:67px;--pad:4.5vw}
+ .intro .eyebrow{font-size:11px}
+ .intro p,html[lang=zh-Hans] .intro p{max-width:44%;font-size:15px;line-height:1.85}
+ #watchButtons{gap:10px}
+ #watchButtons button{padding-inline:14px;gap:6px}
+ #nav{gap:24px;font-size:13px}
+ .brand span{font-size:23px}
+ .brand>svg{width:31px;height:43px}
+ .feature .buttons{gap:17px}
+ .feature .buttons button{font-size:13px}
+ .archiveInner{gap:35px}
+ .fileRow{font-size:14px;gap:10px}
+ #cinema{--side:296px;--spacing:14px}
+ #inspector .blend{font-size:11px}
+ #filmNote small{display:none}
+ #playControls,#objectControls{gap:3px;padding:0 6px}
+ #duration{font-size:12px;margin-right:5px}
+ #inspectorTabs{gap:8px}
+ #strip{padding-inline:6px}
+ .cinemaheader{gap:14px}
+}
+@media(max-height:810px){
+ #strip{padding-block:9px}
+ #stripWindow button{width:98px}
+ .view{gap:10px}
+ #cinemaModes,#screen,#filmNote{width:min(100%,(100cqh - 160px)*16/9)}
+ #filmNote{min-height:24px}
+ .cinemaheader{height:56px}
+ #inspectorTabs{min-height:52px}
+ #inspectorTabs button{padding-block:10px}
+ #playControls,#objectControls{height:46px}
+}
+@media(max-width:950px){
+ #cinema .cinemaheader{height:56px;gap:14px}
+ #desk{display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;align-items:stretch}
+ .view{container-type:normal;flex:none;padding:10px var(--spacing) 7px;gap:8px}
+ #cinemaModes,#screen,#filmNote{width:100%;max-width:740px}
+ #filmNote{justify-content:space-between;min-height:26px}
+ #filmNote div{display:block;font-size:13px}
+ #filmNote span{font-size:11px}
+ #inspector{flex:1 0 300px;border-left:0}
+ #inspector>section{padding:18px 22px 32px}
+ #inspectorTabs{justify-content:flex-start;gap:29px;min-height:47px;background:#102633;padding:0 22px}
+ #inspectorTabs button{padding-bottom:10px}
+ #inspector .titleBlock{min-height:0}
+ #inspector h3,html[lang=zh-Hans] #inspector h3{font-size:21px;margin:5px 0}
+ #inspector h4{margin:18px 0 8px}
+ #inspector .eventActions{margin-top:12px}
+ #inspector .blend{font-size:12px}
+ #strip{padding:7px 5px;gap:6px}
+ #stripWindow button{width:90px}
+ #stripWindow i{font-size:10px}
+ .heading{gap:16px}
+ .goldBtn,.outlineBtn{font-weight:500}
+ #eras{gap:32px}
+ #chronology{gap:28px;grid-template-columns:1fr 1fr}
+ #eventText h3{margin:8px 0 12px}
+ #eventText p{min-height:0;font-size:14px}
+ #eventText .refLabel{padding-top:12px}
+ .workGrid{grid-template-columns:230px minmax(0,1fr)}
+ #stepList button{padding-inline:13px}
+ .portal>div{aspect-ratio:1/1.26}
+}
+@media(max-width:900px){
+ #hamb{display:inline-grid}
+ #nav{display:none}
+ #nav.mobileMenu{display:flex;position:absolute;inset:var(--mast) 0 auto;background:#0a1d2afc;flex-direction:column;height:auto;max-height:calc(100dvh - var(--mast));align-items:stretch;gap:0;padding:10px var(--pad) 23px;box-shadow:0 20px 30px #061c2533}
+ #nav.mobileMenu a{height:auto;min-height:56px;border-bottom:1px solid #faf1dc25;font-size:16px}
+ #nav a.here:after{display:none}
+ .mast .rail{gap:12px}
+ .utilities{gap:12px}
+ .hero{min-height:595px}
+ .intro p,html[lang=zh-Hans] .intro p{font-size:14px;max-width:47%}
+ .buttons small{display:none}
+ .feature{gap:20px}
+ .feature p{font-size:14px}
+ .feature h3{margin:11px 0}
+ .feature .refLabel{font-size:11px}
+ .feature .buttons{gap:11px}
+ .feature .buttons button{padding-inline:9px;font-size:12px}
+ .feature .textlink{gap:4px}
+ .portal p{font-size:14px}
+ .portal h3,html[lang=zh-Hans] .portal h3{font-size:21px}
+ .opening{font-size:21px}
+ .archiveInner{grid-template-columns:minmax(0,.72fr) minmax(0,1fr);gap:30px}
+ #method p{font-size:14px}
+ .fileRow{gap:6px;font-size:13px}
+ .fileRow b{font-size:11px}
+}
+@media(max-width:760px){
+ :root{--pad:6vw;--mast:63px}
+ .rail{width:calc(100% - var(--pad)*2)}
+ .hero{padding:0;min-height:0;display:block;background:#091c2a}
+ .photograph{bottom:auto;height:min(103vw,565px)}
+ .photograph img{top:calc(var(--mast) - 11px);height:calc(100% - var(--mast) + 11px);object-fit:cover;object-position:93% top;mask-image:linear-gradient(transparent,#000 7%,#000 71%,transparent 100%);-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 71%,transparent 100%)}
+ .daytime .photograph{background:linear-gradient(#31495f 0,#8da3b5 64%,#091c2a)}
+ .photograph:after,.daytime .photograph:after{background:linear-gradient(transparent 65%,#091c2ac9 92%,#091c2a)}
+ .intro{padding-top:min(84vw,460px);padding-bottom:41px;align-items:center;text-align:center}
+ .intro>.eyebrow{letter-spacing:.15em;font-size:11px;gap:12px;justify-content:center}
+ .intro>.eyebrow:before,.intro>.eyebrow:after{content:'';width:26px;height:1px;background:currentColor}
+ html[lang=zh-Hans] .hero h1,.hero h1,html[lang=de] .hero h1{max-width:none;font-size:clamp(43px,10vw,76px);letter-spacing:-.02em;line-height:1.12;margin:13px 0}
+ html[lang=zh-Hans] .hero h1{letter-spacing:.055em;font-size:clamp(40px,10.8vw,70px);line-height:1.33}
+ .dates{font-size:26px;gap:15px}
+ .dates span{width:58px}
+ .intro p,html[lang=zh-Hans] .intro p{color:#d3dade;font-size:14px;max-width:min(100%,33em);line-height:1.85;margin:17px 0 23px}
+ .hero .bottom{bottom:auto;top:calc(var(--mast) + 20px);justify-content:flex-end}
+ .hero .south{display:none}
+ .hero #light{padding:6px 10px;min-height:32px;font-size:11px;gap:6px;background:#0e2534b0}
+ #light .ico{height:14px;width:14px}
+ #watchButtons{justify-content:center;gap:12px}
+ #watchButtons button{padding:13px 18px;font-size:14px;min-height:47px}
+ #watchButtons button small{display:block}
+ .brand span{font-size:21px}
+ .brand small,html[lang=zh-Hans] .brand small{font-size:9px;margin-top:5px}
+ .brand svg{height:38px;width:27px}
+ .brand{gap:9px}
+ .utilities{gap:8px;margin-right:-8px}
+ .chapter{padding-block:54px}
+ .sectionno{font-size:11px;margin-bottom:6px;letter-spacing:.11em}
+ h2,html[lang=zh-Hans] h2{font-size:clamp(28px,5vw,37px);line-height:1.38}
+ h3,html[lang=zh-Hans] h3{font-size:24px;line-height:1.4}
+ .heading{margin-bottom:22px;align-items:flex-end;gap:10px}
+ .heading .textlink{font-size:13px;gap:4px;margin:0}
+ .pagenum{gap:10px}
+ .circlebar{gap:8px}
+ .circlebar button{width:37px;height:37px}
+ .pagenum span{font-size:12px}
+ #eras{gap:22px}
+ #eras button{font-size:13px;padding-bottom:11px;min-height:37px}
+ #chronology,.feature,.workGrid,.archiveInner{display:block}
+ #chronology{margin-top:24px}
+ #historyImage{width:100%;max-height:65vw}
+ #largeEvent{max-height:65vw}
+ #yearControl{padding-top:11px}
+ #eventText{margin-top:25px;padding-bottom:0}
+ #eventText p,.feature p,#stepText p,#method p{font-size:15px}
+ #eventText .refLabel{font-size:11px}
+ .dateCode{font-size:14px}
+ .yearHeading label{font-size:12px}
+ .yearEnds{font-size:11px}
+ #pictureMode{top:10px;left:10px}
+ #pictureMode button{font-size:12px;padding:4px 10px;min-height:27px}
+ #largeEvent span{bottom:12px;right:12px;width:33px;height:33px}
+ .feature article{margin-top:22px}
+ .feature p{max-width:none}
+ .feature .buttons{gap:16px}
+ .feature .buttons button{font-size:14px;padding-inline:16px}
+ .featurelist{display:flex;overflow:auto;gap:8px;margin-top:23px;scrollbar-width:none}
+ .featurelist button{min-width:112px;width:32%}
+ .featurelist span{font-size:10px}
+ .splitView>.badge{top:8px;font-size:11px;padding:3px 9px}
+ .rlabel{left:8px}.clabel{right:8px}
+ .curtain b{width:33px;height:33px}
+ #portals{display:flex;flex-direction:column;gap:23px}
+ .portal{display:grid;grid-template-columns:36% 1fr;grid-template-rows:auto min-content min-content;gap:5px 18px;padding:0 0 20px;border-bottom:1px solid var(--line);align-items:start;align-content:center}
+ .portal:last-child{border:0;padding:0}
+ .portal>div{aspect-ratio:1/1.12;grid-row:1/4;width:100%;align-self:center}
+ .portal b{width:31px;height:31px;bottom:8px;right:8px}
+ .portal b .ico{width:15px;height:15px}
+ .portal .refLabel{margin:0;font-size:11px;align-self:end}
+ .portal p{margin:0;line-height:1.72;font-size:13px}
+ .portal h3,html[lang=zh-Hans] .portal h3{font-size:23px}
+ #stepList{height:auto;min-height:0;display:flex;overflow:auto;margin-bottom:18px;background:transparent;border:0;gap:6px;scrollbar-width:none}
+ #stepList button{width:auto;min-width:max-content;white-space:nowrap;grid-template-columns:auto 1fr;gap:8px;font-size:13px;min-height:42px;border:1px solid var(--line);border-radius:2px}
+ #stepList button .ico{display:none}
+ .stepArt b{bottom:10px;right:10px;font-size:12px}
+ .opening{font-size:21px}
+ #downloads{margin-top:31px}
+ .fileRow{font-size:14px;gap:10px;min-height:51px}
+ #foot{flex-wrap:wrap;gap:16px;min-height:0;padding-block:30px}
+ #foot .textlink{font-size:12px}
+ #foot div{width:100%;font-size:12px}
+ #lightbox>header{padding-inline:15px 10px;gap:2px;min-height:58px;height:auto}
+ #plateTitle,html[lang=zh-Hans] #plateTitle{min-width:0;font-size:14px;padding-block:8px}
+ #plateTitle b{display:none}
+ #plateTools{gap:0}
+ #lightbox .icbtn{width:35px;height:38px}
+ #plateFoot:not(:empty){gap:4px;padding:9px 4px}
+ #plateIndex button{width:58px}
+ #plateIndex{gap:6px}
+ #library{width:100%;max-width:100%;height:100dvh;max-height:100dvh;border-radius:0}
+ #library>header{padding-inline:20px 12px}
+ #library h2,html[lang=zh-Hans] #library h2{font-size:26px}
+ #library p:not(.refLabel){font-size:15px}
+ #library .sources li{font-size:13px;grid-template-columns:29px 1fr max-content;gap:5px}
+ #lookup{margin-top:4dvh;max-height:84dvh}
+ #searchForm{gap:10px;padding:8px 9px 8px 14px}
+ #needle{font-size:16px}
+ #found{padding:12px 16px 24px}
+ #found>button,#found>a{font-size:14px}
+ #cinema{--spacing:0px}
+ #cinema .cinemaheader{gap:7px;padding:0 9px 0 4px}
+ .cinemaheader .icbtn{width:35px}
+ #copy{width:33px;height:33px}
+ .cinemaheader .toggle{padding:2px}
+ .cinemaheader .toggle button{font-size:12px;min-height:29px;padding-inline:12px}
+ #cinemaTitle{font-size:0;min-width:0}
+ #cinema .language select{font-size:12px}
+ .view{gap:6px;padding:3px 0 6px}
+ #cinemaModes{padding:0 14px;gap:24px}
+ #cinemaModes button{font-size:13px;gap:6px;min-height:35px;padding:4px 0}
+ #cinemaModes .ico{width:16px}
+ #filmNote{padding:7px 14px}
+ #filmNote div{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+ #filmNote b{font-size:11px}
+ #filmNote span{font-size:11px}
+ #strip{gap:4px;padding:8px 2px}
+ #stripWindow{gap:5px}
+ #stripWindow button{width:74px}
+ #strip .icbtn{width:32px}
+ #inspectorTabs{padding-inline:16px}
+ #inspector>section{padding:13px 16px 28px}
+ #seek{margin-inline:5px}
+ #duration{font-size:11px;letter-spacing:0}
+ #playControls .icbtn,#objectControls .icbtn{width:32px;height:32px}
+ #playControls,#objectControls{height:44px;gap:1px;padding:0 4px}
+ #pace{font-size:11px;width:48px}
+ #objectControls .smallmode{padding:0 9px;font-size:12px;gap:6px;margin-right:4px}
+ #objectControls .count{font-size:11px;margin-inline:4px auto;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+ #bigPlay{width:48px;height:48px}
+ #bigPlay .ico{width:23px;height:23px}
+ #translation{font-size:clamp(10.5px,2.6vw,15px);top:3%;line-height:1.42}
+ #translation span{padding:3px 7px}
+}
+@media(max-width:525px){
+ #eventCounter{display:none}
+ .pagenum{gap:5px}
+ .circlebar{gap:4px}
+ .circlebar button{width:30px;height:32px}
+ .circlebar .ico{width:12px;height:12px}
+ #time h2,html[lang=zh-Hans] #time h2{font-size:clamp(21px,5.75vw,30px);white-space:nowrap}
+ html:not([lang=zh-Hans]) #time h2{white-space:normal}
+ .heading .textlink{font-size:12px;padding:0;min-height:31px}
+ .heading .textlink .ico{width:14px}
+ .heading .sectionno{font-size:10px}
+ .heading{gap:4px}
+ h2,html[lang=zh-Hans] h2{font-size:clamp(22px,6.6vw,35px)}
+ .intro p{font-size:13px}
+ #watchButtons button{font-size:13px;padding:11px 12px;gap:6px}
+ #watchButtons button small{margin-left:1px}
+ html:not([lang=zh-Hans]) #watchButtons button small{display:none}
+ .portal .refLabel{font-size:10px}
+ .portal h3,html[lang=zh-Hans] .portal h3{font-size:20px}
+ .hero #light{right:0}
+ #cinema .cinemaheader{gap:4px}
+ .cinemaheader .toggle button{padding-inline:9px}
+ html:not([lang=zh-Hans]) .cinemaheader .toggle button{font-size:11px;padding-inline:6px}
+ #copy{border:none}
+ #inspectorTabs{justify-content:space-between;gap:5px}
+ #inspectorTabs button{font-size:13px}
+ .language select{font-size:12px}
+ #objectControls .smallmode{padding:0 7px;gap:5px}
+ .eventActions{gap:7px}
+ .thin{font-size:12px;padding:7px 9px;min-height:37px}
+}
+@media(max-width:380px){
+ .utilities{gap:0}
+ .brand small{letter-spacing:.03em}
+ #watchButtons button small{display:none}
+ #watchButtons button{padding-inline:10px}
+ .heading .textlink{font-size:11px}
+ #time h2,html[lang=zh-Hans] #time h2{font-size:5.1vw}
+ #copy{display:none}
+ .portal{gap:2px 12px}
+ .portal p{font-size:12px}
+ .portal h3,html[lang=zh-Hans] .portal h3{font-size:18px}
+ .stepKeys{display:none}
+}
+@media(max-height:510px) and (orientation:landscape){
+ #cinema .cinemaheader{height:43px}
+ .cinemaheader .toggle button{min-height:27px;font-size:12px}
+ #desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(242px,34%);grid-template-rows:100%;overflow:visible}
+ .view{container-type:size;height:100%;min-width:0;gap:3px;padding:1px 9px}
+ #cinemaModes,#screen,#filmNote{width:min(100%, (100cqh - 93px)*16/9)}
+ #cinemaModes{padding:0;gap:12px}
+ #cinemaModes button{min-height:26px;font-size:11px;padding:2px 0}
+ #filmNote,#strip{display:none}
+ #inspector{height:100%}
+ #inspectorTabs{gap:6px;padding:0 11px;justify-content:space-between;min-height:38px}
+ #inspectorTabs button{font-size:12px;min-height:35px;padding:3px 1px}
+ #inspector>section{padding:12px}
+ #inspector .blend{font-size:10px}
+ #objectControls,#playControls{height:39px}
+ #objectControls .smallmode{padding:0 7px}
+ #objectControls .smallmode span{display:none}
+ .stepKeys{display:none}
+ #lightbox>header{height:44px;min-height:44px}
+ #plateFoot:not(:empty){padding:6px}
+ #plateIndex button{width:52px}
+}
+@media(prefers-reduced-motion:reduce){
+ *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+.hero .bottom{z-index:2;pointer-events:none}
+.hero .bottom>*{pointer-events:auto}

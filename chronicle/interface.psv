@@ -1,0 +1,51 @@
+term|zh|en|de
+title|营建年表|Building chronology|Bauchronik
+cathedral|科隆大教堂|Cologne Cathedral|Kölner Dom
+home|回到首页|Home|Zur Startseite
+index|全部年代|All dates|Alle Jahre
+study|对照|Compare|Vergleich
+one|单幅|Single|Einzelbild
+compare|选两个年代对照|Compare two dates|Zwei Jahre vergleichen
+switch|对调两侧|Swap sides|Seiten tauschen
+left|左图|Left|Links
+right|右图|Right|Rechts
+change|改换年代|Change date|Jahr ändern
+other|选择右图年代|Choose the date on the right|Jahr rechts wählen
+drag|左右拖动分界线|Drag the divider|Trennlinie verschieben
+divider|对照分界线|Comparison divider|Trennlinie
+previous|上一个年代|Previous date|Vorheriges Jahr
+next|下一个年代|Next date|Nächstes Jahr
+all|全部|All|Alle
+begin|自动播放|Play chronology|Chronik abspielen
+pause|暂停|Pause|Pause
+draw|1880 年轮廓|1880 outline|Umriss 1880
+legend|1880 年的金色线稿与模型使用同一投影。|Gold lines show the 1880 building in the same projection.|Goldene Linien zeigen den Dom von 1880 in derselben Projektion.
+detail|放大特写|Open detail|Detail vergrößern
+expand|展开主图|Expand image|Bild vergrößern
+reduce|返回图文|Return to text|Zurück zum Text
+scale|正投影|Orthographic|Orthogonal
+zoomin|放大|Zoom in|Vergrößern
+zoomout|缩小|Zoom out|Verkleinern
+reset|复原视图|Reset view|Ansicht zurücksetzen
+save|保存主图|Save view|Ansicht speichern
+image|透明背景图|Transparent view|Bild mit Transparenz
+close|关闭|Close|Schließen
+more|继续探索|Explore|Entdecken
+model|三维模型|3D model|3D-Modell
+pano|全景|Panorama|Panorama
+film|影片镜头|Film shot|Filmszene
+p|手册|Handbook|Handbuch
+sources|依据与复原范围|Sources and scope|Quellen und Umfang
+frame|帧|Frame|Bild
+scene|场景|Scene|Szene
+scope|日期下的文字给出事件年代。大号年份定位模型状态，图中场地、复原细节和部分施工过程包含推演。|The large year identifies a model state. Use the date below it for the event. Site details and some construction stages are conjectural.|Die große Jahreszahl bezeichnet einen Modellstand. Darunter steht die Datierung des Ereignisses. Umfeld und einzelne Bauphasen sind Annäherungen.
+ruler|刻度按事件排列，间距不代表时长。|Marks indicate events, not elapsed time.|Die Abstände folgen den Ereignissen, nicht der verstrichenen Zeit.
+reading|读本年史实|Read this entry|Eintrag lesen
+choose|选择年代|Select a date|Jahr auswählen
+loading|正在载入图像|Loading image|Bild wird geladen
+failed|无法载入图像。请检查文件。|Image unavailable. Check the files.|Bild nicht verfügbar. Bitte Dateien prüfen.
+chapter|章|Chapter|Kapitel
+keys|键盘与手势|Keys and gestures|Tasten und Gesten
+instructions|用方向键切换年代，空格键播放。对照时，左右拖动圆形手柄，点击年份选择要替换的一侧。放大后拖动画面，双击可还原。|Use the arrow keys to switch dates and Space to play. Drag the round handle to compare. Choose a side by its year. Drag a magnified image to pan, double-click to reset.|Mit Pfeiltasten das Jahr wechseln, mit der Leertaste abspielen. Zum Vergleich den runden Griff ziehen. Die Jahreszahl wählt eine Seite. Nach dem Zoomen ziehen. Ein Doppelklick setzt das Bild zurück.
+release|下载年表与透明图|Download chronology and images|Chronik und Bilder laden
+

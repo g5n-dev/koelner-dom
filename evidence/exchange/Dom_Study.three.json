@@ -1,0 +1,65 @@
+{
+ "model": "Dom_Study",
+ "stats": {
+  "tracks": [
+   [
+    "01 · Baugeschichte",
+    1991,
+    190,
+    48
+   ],
+   [
+    "02 · Aufbau",
+    1991,
+    77,
+    26
+   ]
+  ],
+  "nodes": 1991,
+  "default": 1659
+ },
+ "pictures": [
+  {
+   "v": 0,
+   "t": -1,
+   "f": 1,
+   "visible": 1659,
+   "triangles": 4434623
+  },
+  {
+   "v": 0,
+   "t": 0,
+   "f": 1441,
+   "visible": 700,
+   "triangles": 4435459
+  },
+  {
+   "v": 2,
+   "t": 1,
+   "f": 1849,
+   "visible": 1659,
+   "triangles": 2407754
+  },
+  {
+   "v": 3,
+   "t": 0,
+   "f": 4513,
+   "visible": 1660,
+   "triangles": 3788214
+  },
+  {
+   "v": 4,
+   "t": 1,
+   "f": 1849,
+   "visible": 1659,
+   "triangles": 2328643
+  },
+  {
+   "v": 0,
+   "t": 1,
+   "f": 1020,
+   "visible": 882,
+   "triangles": 4434623
+  }
+ ]
+}

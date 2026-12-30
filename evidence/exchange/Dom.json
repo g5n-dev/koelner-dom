@@ -1,0 +1,33 @@
+{
+ "triangles": 17457532,
+ "vertices": 21021453,
+ "primitives": 2815,
+ "instances": 1991,
+ "drawnTriangles": 35456152,
+ "01 · Baugeschichte": {
+  "markers": 48,
+  "duration": 190.0,
+  "channels": 1991,
+  "samplers": 601,
+  "last": 1660
+ },
+ "02 · Aufbau": {
+  "markers": 26,
+  "duration": 77.0,
+  "channels": 1991,
+  "samplers": 497,
+  "last": 1659
+ },
+ "nullNormals": 0,
+ "droppedTriangles": 728,
+ "flatTriangles": 728,
+ "sourcePolygons": 8403915,
+ "maxMatrixError": 5.364418029785156e-07,
+ "groups": 94,
+ "view": "Kölner Dom · 313 – 2026",
+ "meshes": 477,
+ "materials": 164,
+ "images": 111,
+ "bytes": 825069792,
+ "sha256": "aab348858330a1228e1825828d2031090e9420a6921eb279d483d7a669d1c854"
+}

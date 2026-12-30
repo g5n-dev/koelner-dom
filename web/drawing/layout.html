@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>矢量图纸　·　科隆大教堂</title>
+<link rel="icon" href="__DIR__/mark.svg">
+<meta name="theme-color" content="#102936">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+<a id="home" aria-label="返回科隆大教堂首页" title="科隆大教堂"><!--CREST--><span>Kölner Dom</span></a>
+<button id="menu" title="显示或隐藏图纸目录 [M]" aria-label="显示或隐藏图纸目录"><svg viewBox="0 0 24 24"><path d="M2 4h20v16H2ZM9 4v16M5 8h1m-1 3h1m-1 3h1"/></svg><span>图纸室</span></button>
+<div class="fill"></div>
+<button id="pair" title="叠合对照 [C]" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 5H2v14h6m8 0h6V5h-6"/></svg><span>对照</span></button>
+<button id="layers" title="图层 [L]"><svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg><span>图层</span></button>
+<button id="ruler" title="图面距离 [R]" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 16 16 2l6 6L8 22ZM6 13l2 2m1-5 3 3m0-6 2 2"/></svg><span>量距</span></button>
+<button id="help" title="如何使用 [?]" aria-label="使用帮助"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3"/><path d="M9 9a3 3 0 1 1 5 2.3c-1.1.8-2 1.1-2 2.7m0 3v.2"/></svg></button>
+<button id="save" title="图纸与索引" aria-label="保存图纸"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3 15v6h18v-6"/></svg><span>图纸</span></button>
+</header>
+<div id="layout">
+ <div id="shade"></div>
+ <aside>
+  <nav aria-label="图纸和图层">
+   <button data-tab="set">图纸</button><button data-tab="content">图层</button><button data-tab="find">找构件</button>
+   <button id="hide" aria-label="收起">×</button>
+  </nav>
+  <div id="set" class="pane"></div>
+  <div id="content" class="pane" hidden></div>
+  <div id="find" class="pane" hidden>
+    <div id="searchbar"><input id="keyword" type="search" autocomplete="off" aria-label="查找图块" placeholder="输入名称或块名，如 V01_P0001" maxlength="80">
+    <label><input type="checkbox" id="allSheets"> 跨图纸查找</label><span id="hits"></span></div>
+    <div id="results"></div>
+  </div>
+  <div class="paperInfo"><span>模型正投影</span><a id="page" rel="noopener" target="_blank">查看图集 ↗</a></div>
+ </aside>
+ <main>
+   <div id="deck">
+     <button id="prev" title="上一图 [←]" aria-label="上一图"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+     <select id="pick" aria-label="当前图纸"></select>
+     <button id="next" title="下一图 [→]" aria-label="下一图"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+     <div id="title"></div>
+     <div id="second" hidden><span>对照</span><select id="target" aria-label="对照图纸"></select></div>
+     <div id="controls">
+       <button id="grid" title="坐标和网格 [G]" aria-label="坐标和网格" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20M8 2v20m8-20v20"/></svg></button>
+       <button id="minus" title="缩小" aria-label="缩小">−</button>
+       <button id="fit" title="适合窗口 [F]">100%</button>
+       <button id="plus" title="放大" aria-label="放大">+</button>
+     </div>
+   </div>
+   <div id="stage">
+    <canvas id="map" tabindex="0" aria-label="矢量线图，拖动平移，滚轮缩放，单击线条查看构件"></canvas>
+    <canvas id="overlay"></canvas>
+    <div id="bar" hidden><b id="leftKey"></b><b id="rightKey"></b><button id="handle" role="slider" aria-label="拖动对照分界" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">‹ ›</button></div>
+    <div id="badge" role="status" aria-live="polite"></div>
+    <div id="card" hidden></div>
+    <div id="tip" aria-live="polite" hidden></div>
+   </div>
+   <footer>
+    <button id="more" title="图纸说明" aria-label="图纸说明">图注</button>
+    <div id="stats"></div><div class="fill"></div><div id="coords"></div>
+    <button id="full" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+   </footer>
+ </main>
+</div>
+<dialog id="dlg"><form method="dialog"><button title="关闭" aria-label="关闭">×</button></form><div id="article"></div></dialog>
+<script id="db" type="application/json">/*BOOT*/</script>
+<script>
+'use strict'
+/*SCRIPT*/
+</script>
+</body></html>

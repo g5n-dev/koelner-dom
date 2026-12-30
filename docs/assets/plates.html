@@ -1,0 +1,93 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Kölner Dom · construction and photography</title>
+<style>
+@font-face {font-family:Book;src:url('../../web/portal/fonts/FolioGara.woff2')}
+@font-face {font-family:Serif;src:url('../../web/portal/fonts/FolioSong.woff2')}
+@font-face {font-family:Mono;src:url('../../web/portal/fonts/FolioMono.woff2')}
+@font-face {font-family:Text;src:url('../../web/portal/fonts/FolioSans.woff2')}
+*{box-sizing:border-box}
+html,body{margin:0;color:#fff8e9;background:#081d2c;overflow:hidden;font:400 24px/1.28 Book,Serif}
+:root{--gold:#ebc589;--ink:#102633;--muted:#566165;--rust:#903d22}
+figure{position:relative;width:100vw;height:100vh;margin:0}
+[hidden]{display:none}
+.mono{font:400 18px/1.45 Mono,Text;letter-spacing:.14em}
+#front{background:linear-gradient(90deg,#071a29 0%,rgba(11,31,49,.84) 25%,rgba(12,35,53,.28) 48%,transparent 67%),url('../../web/portal/art/night.webp') right center/auto 100% no-repeat}
+#crest{color:var(--gold);height:74px;display:flex;align-items:center;gap:26px}
+#crest svg{width:54px;height:73px}
+#front section{position:absolute;top:15%;bottom:14.9%;left:6.1%;display:flex;flex-direction:column;justify-content:space-between}
+h1{font:400 130px/1 Book,Serif;letter-spacing:-.032em;margin:0}
+h1[lang=zh]{font-size:106px;line-height:1.4;letter-spacing:.025em;font-family:Serif}
+h1[lang=en]{font-size:117px;line-height:.88}
+h1[lang=en] + .years{margin-top:30px}
+.years{font:400 53px/1 Book;display:flex;align-items:center;gap:.42em;letter-spacing:.068em;color:var(--gold);margin-top:16px}
+.line{display:inline-block;width:90px;height:1px;background:currentColor;position:relative}
+.line:after{content:"";background:currentColor;height:7px;width:7px;position:absolute;top:-3px;left:calc(50% - 3px);transform:rotate(45deg);box-shadow:0 0 0 7px #11273a}
+#caption{border-top:1px solid #ebc58966; padding-top:22px;font:400 31px/1.3 Book,Serif;letter-spacing:.015em;width:max-content;min-width:432px}
+#caption[lang=zh]{font:400 23px/1.4 Serif;letter-spacing:.13em;min-width:372px}
+#time{background:#f5f0e5;color:var(--ink)}
+#time img{width:768px;height:576px;position:absolute;right:0;top:0}
+#time section{width:432px;height:100%;padding:44px 0 37px 37px;position:relative;display:flex;flex-direction:column;justify-content:space-between}
+#time .mono{letter-spacing:.09em;font-size:18px;color:var(--rust)}
+#time .mono em{font-style:normal;color:var(--muted)}
+.year{font-size:108px;letter-spacing:-.016em;line-height:1;color:var(--ink);margin-left:-3px}
+#time h2{font:400 37px/1.5 Serif;margin:10px 0 7px}
+#time p{font:400 27px/1.36 Book;letter-spacing:.005em;margin:0}
+#time .de{font:400 18px/1.4 Text;color:var(--muted);margin-top:6px}
+#time footer{display:flex;gap:5px;align-items:center;height:25px}
+#time footer span{height:13px;width:2px;background:#c8bdad}
+#time footer span.on{background:var(--ink)}
+#time footer span.current{height:25px;width:4px;background:var(--rust)}
+</style>
+<figure id="front" hidden>
+ <section>
+ <div id="crest" class="mono"><!--MARK--> KÖLNER DOM　/　BLENDER</div>
+ <div>
+ <h1></h1>
+ <div class="years">313 <i class="line"></i> 2026</div>
+ </div>
+ <div id="caption"></div>
+ </section>
+</figure>
+<figure id="time" hidden>
+ <img id="art" alt="Model seen from the south-west">
+ <section>
+ <header class="mono">KÖLNER DOM　<em></em></header>
+ <div>
+ <div class="year"></div>
+ <h2 lang="zh"></h2>
+ <p class="en" lang="en"></p>
+ <p class="de" lang="de"></p>
+ </div>
+ <footer></footer>
+ </section>
+</figure>
+<script>
+const g=id=>document.querySelector(id)
+async function render([lang,data]){
+  g('#time').hidden=lang!=='time'
+  g('#front').hidden=lang==='time'
+  if(lang==='time'){
+    const [frame,year,cn,en,de]=data
+    const file='../../web/portal/art/h'+year+'.webp'
+    g('#art').src=file
+    g('#time em').textContent=String(frame).padStart(2,'0')+' / 48'
+    for(const [cls,t]of [['.year',year],['h2',cn],['.en',en],['.de',de]])g(cls).textContent=t
+    g('footer').innerHTML=Array.from({length:48},(_,i)=>'<span class="'+(i+1<frame?'on':i+1===frame?'current':'')+'"></span>').join('')
+    await g('#art').decode()
+  } else {
+    const art=new Image()
+    art.src='../../web/portal/art/night.webp'
+    g('h1').lang=g('#caption').lang=lang
+    g('h1').innerHTML=data[0]
+    g('#caption').textContent=data[1]
+    await art.decode()
+  }
+  await new Promise(r=>requestAnimationFrame(r))
+  await document.fonts.ready
+  await new Promise(r=>requestAnimationFrame(r))
+  if(lang==='time'){
+    for(const selector of ['h2','.en','.de']) if(g(selector).scrollWidth>396||g(selector).offsetHeight>(selector==='h2'?57:38)) throw Error('Text exceeds line '+selector+' '+data[1])
+  }
+}
+</script>

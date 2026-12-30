@@ -1,0 +1,11 @@
+{
+  "name": "koelner-dom-exchange",
+  "private": true,
+  "description": "Toolchain for the study model and optional independent glTF checks",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "meshoptimizer": "1.3.0",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "three": "0.188.0"
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=4,viewport-fit=cover">
+<meta name="theme-color" content="#102934">
+<title>科隆大教堂 · 从旧堂到双塔｜三维建筑档案</title>
+<style>/*FONTS*//*STYLE*/</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+ <symbol id="brand" viewBox="0 0 42 57">
+  <g stroke="currentColor" stroke-width="1.1" fill="none" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M3 53V25l2 1V18l1 2L9 3l3 17 1-2v8l2-1v28M6 53V29l3-7 3 7v24M9 27v13M7 6h4M9 1v5M15 30l6-9 6 9M15 33l6-8 6 8m-10 8v-7l4-6 4 6v7m-4-9v9M3 43h36M3 31h12m-9 18 3-4 3 4m3 4 1-6 5-5 5 5 1 6m-8 0v-5l2-2 2 2v5"/>
+   <path transform="translate(42,0) scale(-1 1)" d="M3 53V25l2 1V18l1 2L9 3l3 17 1-2v8l2-1v28M6 53V29l3-7 3 7v24M9 27v13M7 6h4M9 1v5M3 31h12m-9 18 3-4 3 4"/>
+   <path stroke-width="1.5" d="M1 54h40M21 18v5"/>
+  </g>
+ </symbol>
+</svg>
+<header class="mast">
+ <button id="home" data-act="home" title="回到西南全景" class="logotype"><svg aria-hidden="true"><use href="#brand"/></svg><span>科隆大教堂<small>KÖLNER DOM</small></span></button>
+ <nav id="primary" aria-label="参观方式"></nav>
+ <div class="masttools"><button id="find" data-act="find" aria-label="搜索" title="搜索构件、年代和工序  ⌘ K"></button><button id="book" data-act="book"></button><button id="help" data-act="help" aria-label="操作帮助" title="操作帮助"></button></div>
+</header>
+<main class="workspace">
+ <section class="stage" aria-label="可旋转的三维建筑">
+  <div id="picture">
+   <canvas id="canvas" tabindex="0" aria-label="拖动旋转模型，按住 Shift 拖动平移。点选构件查看详情。"></canvas>
+   <div id="normal" hidden><img id="still" draggable="false" alt="Blender 静帧"></div>
+   <div id="loading"><svg><use href="#brand"/></svg><span>正在展开建筑模型</span><progress max="861" value="0"></progress></div>
+   <div id="coverBar" class="row">
+    <div class="switch tabs" id="format"><button data-act="three"></button><button data-act="two"></button></div>
+    <div class="row end">
+     <button id="near" data-act="near" hidden></button><button id="zen" data-act="zen" aria-label="专注模式"></button>
+    </div>
+   </div>
+   <div id="compass" aria-hidden="true"><svg viewBox="0 0 64 70"><circle cx="32" cy="37" r="23" fill="none" stroke="currentColor" stroke-opacity=".45"/><path d="M4 37h7m42 0h7M32 9v7m0 42v7" stroke="currentColor" stroke-opacity=".6"/><g id="north"><path d="M32 16 38 45 32 40 26 45Z" fill="#a54225"/><path d="M32 16 32 40 26 45Z" fill="#612b1e"/></g></svg><span>N</span></div>
+   <div class="quick" id="quick"></div>
+   <div id="floating" hidden></div>
+   <div id="topalert" role="status" hidden></div>
+   <div class="scale" id="scale"><b></b><span></span></div>
+   <div id="status"></div>
+   <div id="warm" hidden></div>
+  </div>
+  <div id="rail" aria-label="机位与时间"></div>
+ </section>
+ <aside class="paper" id="aside">
+   <div id="readhead"></div>
+   <div id="article" tabindex="0"></div>
+   <div id="parts" hidden></div>
+ </aside>
+</main>
+<dialog id="window" aria-labelledby="wtitle"><div id="wd"></div></dialog>
+<noscript>这个离线档案需要浏览器启用 JavaScript。您也可以阅读随附的中文图册。</noscript>
+<!--RAW-->
+</body>
+</html>

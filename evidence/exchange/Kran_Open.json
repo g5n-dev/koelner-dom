@@ -1,0 +1,21 @@
+{
+ "triangles": 345172,
+ "vertices": 354451,
+ "primitives": 321,
+ "instances": 98,
+ "drawnTriangles": 345172,
+ "channels": 227,
+ "animatedObjects": 82,
+ "nullNormals": 0,
+ "droppedTriangles": 0,
+ "flatTriangles": 0,
+ "sourcePolygons": 160929,
+ "maxMatrixError": 6.67572021484375e-06,
+ "groups": 9,
+ "view": "Domkran · 剖开",
+ "meshes": 98,
+ "materials": 39,
+ "images": 30,
+ "bytes": 18112668,
+ "sha256": "0fb31082e43d909a378c677c58470d386df7995c4c074588a96992548c65e2c1"
+}

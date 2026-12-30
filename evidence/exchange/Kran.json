@@ -1,0 +1,21 @@
+{
+ "triangles": 376716,
+ "vertices": 411703,
+ "primitives": 352,
+ "instances": 104,
+ "drawnTriangles": 376716,
+ "channels": 227,
+ "animatedObjects": 82,
+ "nullNormals": 0,
+ "droppedTriangles": 0,
+ "flatTriangles": 0,
+ "sourcePolygons": 176491,
+ "maxMatrixError": 6.67572021484375e-06,
+ "groups": 10,
+ "view": "Domkran · 完整",
+ "meshes": 104,
+ "materials": 44,
+ "images": 35,
+ "bytes": 20294372,
+ "sha256": "79145c06b3e425dfe5a7d088d7d217efcbafeafeb8510f41957feec61a5b1316"
+}

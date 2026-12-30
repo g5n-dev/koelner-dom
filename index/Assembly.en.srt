@@ -1,0 +1,139 @@
+﻿1
+00:00:00,000 --> 00:00:04,000
+Assembling the Cologne
+Cathedral model in 26 steps.
+
+2
+00:00:04,000 --> 00:00:08,000
+Use floor level as zero.
+Mark the east–west axis and the transept.
+
+3
+00:00:08,000 --> 00:00:12,000
+Lay a cross-shaped base
+with a polygonal east end.
+
+4
+00:00:12,000 --> 00:00:16,000
+Set clustered piers down the nave.
+Four great piers frame the crossing.
+
+5
+00:00:16,000 --> 00:00:20,000
+Two aisles on each side curve
+around the choir in the east.
+
+6
+00:00:20,000 --> 00:00:24,000
+Rotate the walls and piers to place
+seven chapels around the choir.
+
+7
+00:00:24,000 --> 00:00:28,000
+Fit pointed windows bay by bay.
+Align the outer piers with the grid.
+
+8
+00:00:28,000 --> 00:00:32,000
+Span the piers with arcades. Add
+the finer arches of the triforium above.
+
+9
+00:00:32,000 --> 00:00:36,000
+Place the portals and corner piers.
+Leave space above for the gables.
+
+10
+00:00:36,000 --> 00:00:40,000
+Set out the towers. Recess three
+portals into the deep west wall.
+
+11
+00:00:40,000 --> 00:00:44,000
+Cross the ribs, then fill
+the spaces with curved vault webs.
+
+12
+00:00:44,000 --> 00:00:48,000
+Shafts rise from the piers.
+High windows light the central nave.
+
+13
+00:00:48,000 --> 00:00:52,000
+Above each portal place a tall window,
+a pierced gable and two turrets.
+
+14
+00:00:52,000 --> 00:00:56,000
+Turn the low roofs around
+the ambulatory to meet the chapels.
+
+15
+00:00:56,000 --> 00:01:00,000
+Iron trusses spanned the nave and
+transept. The choir followed in 1883.
+
+16
+00:01:00,000 --> 00:01:04,000
+Join the outer buttresses to the high
+walls with two tiers of arches.
+
+17
+00:01:04,000 --> 00:01:08,000
+Close the nave vaults.
+Set a boss where the ribs meet.
+
+18
+00:01:08,000 --> 00:01:12,000
+Lay sheets of lead and run decorative
+cresting along both ridges.
+
+19
+00:01:12,000 --> 00:01:16,000
+At the ridge crossing, raise the tower
+with eight angels and a star.
+
+20
+00:01:16,000 --> 00:01:20,000
+Raise the towers around the great
+west window and central gable.
+
+21
+00:01:20,000 --> 00:01:24,000
+Raise the square towers. Install
+the bell frame and bells in the south.
+
+22
+00:01:24,000 --> 00:01:28,000
+Corner pinnacles mediate between
+the square and the octagon.
+
+23
+00:01:28,000 --> 00:01:32,000
+Bring eight ribs together on each
+spire. Insert openwork tracery.
+
+24
+00:01:32,000 --> 00:01:36,000
+Seat the two finials, keeping
+the four-centimetre height difference.
+
+25
+00:01:36,000 --> 00:01:40,000
+Arrange 104 choir stalls. Place
+the high altar at the east end.
+
+26
+00:01:40,000 --> 00:01:44,000
+Set the shrine behind the high altar,
+then add the other altars and pews.
+
+27
+00:01:44,000 --> 00:01:48,000
+Suspend the organ. Add people and
+trees for scale in the square.
+
+28
+00:01:48,000 --> 00:01:52,000
+Revisit all 26 steps in Blender scene 02.
+

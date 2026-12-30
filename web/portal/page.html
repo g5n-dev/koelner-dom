@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>科隆大教堂 · Kölner Dom — 一座大教堂的营建史</title>
+<meta name="description" content="在 Blender 中重访科隆大教堂。从古罗马时期到今日工坊，沿 48 个历史节点阅读工程，逐帧查看两部影片、原生模型和建模方法。">
+<meta name="theme-color" content="#081a26">
+<meta property="og:title" content="Kölner Dom · 科隆大教堂">
+<meta property="og:description" content="Cologne Cathedral in Blender. Explore the building over time and match each film shot to a camera, a date and the underlying geometry.">
+<meta property="og:type" content="website">
+<!--META-->
+<link rel="alternate" href="__ARCH__/text.html" type="text/html" title="图文索引 · Illustrated index · Bildregister">
+<noscript><style>body>:not(noscript){display:none!important}.simple{display:grid;width:min(90%,900px);margin:2rem auto;gap:1rem}.simple img{width:100%}.simple a{font-size:1.1rem;color:#8f401d;text-decoration:underline}</style></noscript>
+<link rel="icon" type="image/svg+xml" href="__ARCH__/mark.svg">
+<link rel="preload" as="image" href="__ARCH__/art/night.webp">
+<style>/*FONTS*/
+/*STYLE*/</style>
+</head>
+<body>
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="svgbase"><defs>
+<g id="logoPath"><!--CREST--></g>
+<path id="pointer" d="M4 12h15m-6-6 6 6-6 6"/>
+<path id="external" d="M5 19 19 5M6 5h13v13"/>
+<path id="back" d="m15 5-7 7 7 7"/>
+<path id="next" d="m9 5 7 7-7 7"/>
+<path id="down" d="m5 8 7 7 7-7"/>
+<path id="closer" d="M5 5l14 14M19 5 5 19"/>
+<path id="search" d="M16.8 10a6.8 6.8 0 1 1-13.6 0 6.8 6.8 0 0 1 13.6 0Zm-2 4.8 6 6"/>
+<path id="film" d="M3 5h18v14H3zM6 5v14M18 5v14M3 10h3M3 14h3M18 10h3M18 14h3"/>
+<path id="play" d="M7 4.5 19 12 7 19.5Z" fill="currentColor" stroke-width=".6"/>
+<path id="pause" d="M8 5v14M16 5v14" stroke-width="3"/>
+<path id="prevframe" d="M4 5v14M18 5 7 12l11 7Z"/>
+<path id="nextframe" d="M20 5v14M6 5l11 7-11 7Z"/>
+<path id="split" d="M12 2v20M9 5H3v14h6m6-14h6v14h-6M7 10l-2 2 2 2m10-4 2 2-2 2"/>
+<path id="drag" d="m8 7-5 5 5 5M16 7l5 5-5 5"/>
+<path id="speaker" d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>
+<path id="mute" d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/>
+<path id="sun" d="M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0ZM12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>
+<path id="moon" d="M21 14A9.5 9.5 0 0 1 10 3a9.4 9.4 0 1 0 11 11Z"/>
+<path id="book" d="M12 20V6Q9 3 2 5v14q6-2 10 1 4-3 10-1V5q-7-2-10 1"/>
+<path id="tower" d="m2 21 1-10h1L6 2l2 9h1l1 10m4 0 1-10h1l2-9 2 9h1l1 10M9 13l3-4 3 4M2 21h20M5 20v-4m2 4v-4m10 4v-4m2 4v-4"/>
+<path id="model" d="M2.8 7.2 12 2l9.2 5.2v9.6L12 22l-9.2-5.2ZM3 7.5l9 5 9-5m-9 5V22"/>
+<path id="list" d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/>
+<path id="full" d="M3 9V4h6m6 0h6v5m0 6v5h-6m-6 0H3v-5"/>
+<path id="shrink" d="M9 4v5H3m12-5v5h6m0 6h-6v5M9 20v-5H3"/>
+<path id="spot" d="M9 2H3v6m12-6h6v6M3 16v6h6m12-6v6h-6M8 12a4 4 0 1 1 8 0 4 4 0 1 1-8 0Z"/>
+<path id="mark" d="M8 11a4 4 0 0 0 6 0l5-5a3 3 0 0 0-5-4l-2 2m4 9a4 4 0 0 0-6 0l-5 5a3 3 0 0 0 5 4l2-2"/>
+<path id="source" d="m7 5-6 7 6 7m10-14 6 7-6 7M14 3l-4 18"/>
+<path id="get" d="M12 2v13m-5-5 5 5 5-5M4 15v6h16v-6"/>
+<path id="plus" d="M12 4v16M4 12h16"/>
+<path id="minus" d="M4 12h16"/>
+<path id="menu" d="M2 8h20M2 16h20"/>
+<path id="target" d="M12 2v5M12 17v5M2 12h5M17 12h5M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/>
+<path id="measure" d="m2 16 14-14 6 6L8 22Zm5-5 3 3m1-7 2 2m1-5 3 3M4 14l2 2"/>
+<path id="mailcopy" d="M8 8h12v13H8ZM4 16H3V3h12v1"/>
+</defs></svg>
+<a href="#time" class="skip" data-l="skip">跳到年表</a>
+<header id="mast" class="mast">
+ <div class="rail">
+  <a href="#home" class="brand" aria-label="Kölner Dom"><svg viewBox="0 0 54 73" aria-hidden="true"><use href="#logoPath"/></svg><span>Kölner Dom<small data-l="brand"></small></span></a>
+  <nav id="nav"></nav>
+  <div class="utilities"><button class="icbtn" id="find" data-icon="search" data-label="search"></button>
+   <label class="language"><select id="lang" aria-label="语言 · Language · Sprache"><option value="zh">中文</option><option value="en">EN</option><option value="de">DE</option></select><i data-icon="down"></i></label>
+   <button class="icbtn" id="hamb" data-icon="menu" data-label="menu" aria-expanded="false" aria-controls="nav"></button>
+  </div>
+ </div>
+</header>
+<main>
+ <section id="home" class="hero">
+  <div class="photograph"><img id="dusk" alt="" src="__ARCH__/art/night.webp" fetchpriority="high"><img id="day" alt="" data-src="__ARCH__/art/day.webp"></div>
+  <div class="rail intro">
+   <div class="eyebrow" data-l="intro"></div>
+   <h1 data-l="title">科隆大教堂</h1>
+   <div class="dates"><b>313</b><span><i></i></span><b>2026</b></div>
+   <p data-l="lead"></p>
+   <div id="watchButtons" class="buttons"></div>
+  </div>
+  <div class="rail bottom">
+   <a href="#time" class="link south"><span data-icon="down"></span><span data-l="explore"></span></a>
+   <button id="light" aria-pressed="false"></button>
+  </div>
+ </section>
+ <section id="time" class="rail chapter">
+  <div class="heading"><div><small class="sectionno">01　/　CHRONIK</small><h2 data-l="history"></h2></div>
+  <div class="pagenum"><span id="eventCounter"></span><div class="circlebar"><button id="prevYear" data-icon="back" data-label="prevYear"></button><button id="nextYear" data-icon="next" data-label="nextYear"></button></div></div></div>
+  <div id="eras" class="lineTabs"></div>
+  <div id="chronology">
+   <div class="folio">
+    <div id="historyImage">
+     <button id="largeEvent" data-label="large"><img id="evImage" alt="" loading="lazy"><span data-icon="full"></span></button>
+     <div class="toggle" id="pictureMode"></div>
+    </div>
+    <div id="yearControl">
+     <div class="yearHeading"><label for="year" data-l="slider"></label><button id="autotime"></button></div>
+     <div class="scrubber"><div id="ticks"></div><input id="year" type="range" min="0" max="47" step="1" value="7"></div>
+     <div class="yearEnds"><span>313</span><span>2026</span></div>
+    </div>
+   </div>
+   <article id="eventText"></article>
+  </div>
+ </section>
+ <section id="lab" class="band"><div class="rail chapter">
+  <div class="heading"><div><small class="sectionno">02　/　FILMATLAS</small><h2 data-l="frameTitle"></h2></div><button type="button" id="complete" class="textlink"></button></div>
+  <div class="feature">
+   <div id="demoBox"></div>
+   <article id="demoArticle"></article>
+  </div>
+  <div id="demos" class="featurelist"></div>
+ </div></section>
+ <section id="places" class="rail chapter">
+  <div class="heading"><div><small class="sectionno">03　/　IM DOM</small><h2 data-l="visits"></h2></div><a id="openGallery" href="#gallery/r01" class="textlink"></a></div>
+  <div id="portals"></div>
+  <div id="rig"></div>
+ </section>
+ <section id="build" class="rail chapter">
+  <div class="heading"><div><small class="sectionno">04　/　WERKSTATT</small><h2 data-l="workshop"></h2></div><button type="button" id="aFilm" class="textlink"></button></div>
+  <div class="workGrid">
+   <nav id="stepList"></nav>
+   <div id="stepText"></div>
+  </div>
+ </section>
+ <section id="files" class="archive"><div class="rail chapter">
+  <div class="heading"><div><small class="sectionno">05　/　ARCHIV</small><h2 data-l="files"></h2></div><a class="textlink" id="repo" rel="noopener" target="_blank"></a></div>
+  <div class="archiveInner"><div id="method"></div><div id="downloads"></div></div>
+ </div></section>
+</main>
+<footer id="foot" class="rail"></footer>
+<dialog id="cinema" aria-labelledby="cinemaTitle">
+ <div class="cinemaheader">
+  <button type="button" class="icbtn" data-exit data-icon="closer" data-label="close"></button>
+  <div class="toggle" id="reels"></div>
+  <span id="cinemaTitle"></span>
+  <label class="language"><select id="captionLanguage" aria-label="语言 · Language · Sprache"><option value="zh">中文</option><option value="en">EN</option><option value="de">DE</option></select><i data-icon="down"></i></label>
+  <button type="button" id="copy" class="icbtn" data-icon="mark" data-label="copy"></button>
+ </div>
+ <div id="desk">
+  <div class="view">
+   <div id="cinemaModes"></div>
+   <div id="screen">
+    <div id="movieBox"><video id="movie" playsinline preload="none" controls></video><div id="translation"></div><button id="bigPlay" data-icon="play" data-label="play"></button><p id="movieError" hidden></p></div>
+    <div id="studyBox" hidden></div>
+    <div id="playControls"></div>
+    <div id="objectControls" hidden></div>
+   </div>
+   <div id="filmNote"></div>
+  </div>
+  <aside id="inspector">
+   <div id="inspectorTabs" class="lineTabs"></div>
+   <section id="facts"></section>
+   <section id="listBox" hidden></section>
+   <section id="components" hidden></section>
+  </aside>
+ </div>
+ <div id="strip"><button class="icbtn" data-icon="back" id="prevShot" data-label="prevShot"></button><div id="stripWindow"></div><button class="icbtn" data-icon="next" id="nextShot" data-label="nextShot"></button></div>
+</dialog>
+<dialog id="lightbox" aria-labelledby="plateTitle">
+ <header><h3 id="plateTitle"></h3><div id="plateTools"></div><button class="icbtn" data-exit data-label="close" data-icon="closer"></button></header>
+ <section id="plateContent"></section>
+ <div id="plateFoot"></div>
+</dialog>
+<dialog id="library" aria-labelledby="libTitle">
+ <header><h3 id="libTitle"></h3><button class="icbtn" data-icon="closer" data-label="close" data-exit></button></header>
+ <div id="libraryContent"></div>
+</dialog>
+<dialog id="lookup" aria-label="搜索 · Search · Suche">
+ <form id="searchForm"><i data-icon="search"></i><input id="needle" type="search" maxlength="100" autocomplete="off"><button type="button" class="icbtn" data-exit data-label="close" data-icon="closer"></button></form>
+ <div id="found"></div>
+</dialog>
+<div id="message" role="status"></div>
+<noscript><section class="simple">
+<h1>科隆大教堂 · Kölner Dom</h1>
+<a href="__ARCH__/text.html">打开图文索引 · Read the illustrated index · Bildregister öffnen</a>
+<p>可直接查看 48 个历史节点、26 道工序与三部影片。互动部分需要 JavaScript。</p>
+<p lang="en">The index includes 48 historical stages, 26 modelling steps and all three films. The interactive edition requires JavaScript.</p>
+<p lang="de">Das Register enthält 48 Zeitstufen, 26 Arbeitsschritte und drei Filme. Die interaktive Ausgabe benötigt JavaScript.</p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="__ARCH__/art/h1525.webp"><img src="__ARCH__/stages.webp" alt="Kölner Dom · 873–2026"></picture>
+</section></noscript>
+<script type="application/json" id="catalog">/*DATA*/</script>
+<script>
+"use strict";
+/*SOURCE*/
+</script>
+</body>
+</html>

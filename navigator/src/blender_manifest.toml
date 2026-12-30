@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "koelner_dom_navigator"
+version = "1.0.0"
+name = "Kölner Dom Navigator"
+tagline = "Explore Cologne Cathedral by year, shot, step or part number"
+maintainer = "g5n-dev"
+type = "add-on"
+website = "https://github.com/g5n-dev/koelner-dom/tree/main/navigator"
+tags = ["3D View", "User Interface"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]

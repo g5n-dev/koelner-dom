@@ -1,0 +1,44 @@
+{
+ "model": "Dom",
+ "stats": {
+  "tracks": [
+   [
+    "01 · Baugeschichte",
+    1991,
+    190,
+    48
+   ],
+   [
+    "02 · Aufbau",
+    1991,
+    77,
+    26
+   ]
+  ],
+  "nodes": 1991,
+  "default": 1659
+ },
+ "pictures": [
+  {
+   "v": 0,
+   "t": -1,
+   "f": 1,
+   "visible": 1659,
+   "triangles": 35451676
+  },
+  {
+   "v": 3,
+   "t": 0,
+   "f": 1441,
+   "visible": 700,
+   "triangles": 30034015
+  },
+  {
+   "v": 4,
+   "t": 1,
+   "f": 1849,
+   "visible": 1659,
+   "triangles": 20221923
+  }
+ ]
+}

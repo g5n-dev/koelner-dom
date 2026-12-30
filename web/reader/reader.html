@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>科隆大教堂 · 阅览室</title>
+<meta name="theme-color" content="#102631">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+ <a id="back" href="../index.html"><!--MARK--><span>Kölner Dom</span></a>
+ <button id="toggle" title="目录" aria-label="目录"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+ <select id="books" aria-label="选择书册"><option value="handbook">营建史与建模手册</option><option value="atlas">建筑图集 · A2</option></select>
+ <div class="fill"></div>
+ <button id="find" title="搜索" aria-label="搜索"><svg viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6"/></svg></button>
+ <a id="download" href="#" aria-label="下载 PDF" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span>PDF</span></a>
+</header>
+<div id="room">
+ <aside id="aside">
+  <div class="head">
+   <div class="query"><input type="search" id="query" autocomplete="off" maxlength="100" placeholder="全册搜索　/" aria-label="全册搜索"><button id="x" title="收起" aria-label="收起">×</button></div>
+   <div id="result" aria-live="polite"></div>
+  </div>
+  <nav id="index"></nav>
+ </aside>
+ <main>
+  <div id="toolbar">
+   <div id="actions"><button id="prev" aria-label="上一页" title="上一页"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <form id="go"><input id="jump" inputmode="numeric" type="number" min="1" value="1" aria-label="页码"><span id="max"></span></form>
+    <button id="next" aria-label="下一页" title="下一页"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+   </div>
+   <div id="label"></div>
+   <div id="tools">
+    <button id="minus" aria-label="缩小" title="缩小">−</button>
+    <button id="fit" title="适应页面" aria-label="适应页面">100%</button>
+    <button id="plus" aria-label="放大" title="放大">+</button>
+    <button id="wide" aria-label="适应宽度" title="适应宽度"><svg viewBox="0 0 24 24"><path d="M3 5v14m18 0V5M6 12h12m-9-3-3 3 3 3m6-6 3 3-3 3"/></svg></button>
+    <button id="toggleLinks" aria-pressed="false" title="标出可跳转的位置" aria-label="标出可跳转的位置"><svg viewBox="0 0 24 24"><path d="m8 13 7-7 2-2a4 4 0 0 1 5 5l-4 4m-2-2-7 7-2 2a4 4 0 0 1-5-5l4-4"/></svg></button>
+    <button id="read" aria-pressed="false" title="文字版">Aa</button>
+   </div>
+  </div>
+  <div id="scroll" tabindex="0">
+   <div id="center">
+    <div id="paper"><img alt="" id="print" draggable="false"><div id="links"></div><div id="highlights"></div></div>
+   </div>
+   <article id="text" hidden></article>
+  </div>
+  <div id="footer"><b id="summary"></b><div id="related"></div><button id="screen" aria-label="全屏" title="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div>
+ </main>
+</div>
+<script type="application/json" id="data">/*CATALOGUE*/</script>
+<script>
+'use strict'
+/*SCRIPT*/
+</script>
+</body>
+</html>

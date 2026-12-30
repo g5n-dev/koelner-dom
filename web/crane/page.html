@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>南塔木吊机 · 科隆大教堂</title>
+<meta name="description" content="沿着吊绳，从踏轮到石块。科隆大教堂南塔木吊机的可交互复原推演，含三维模型、短片与史料。">
+<meta name="theme-color" content="#0d222d">
+<link rel="icon" href="data:image/svg+xml;base64,@@ICON@@">
+<style>@@STYLE@@</style>
+</head>
+<body data-mode="plate">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-enter" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.1"/><path d="M9.3 9a2.8 2.8 0 1 1 4.4 2.3c-1 .6-1.7 1-1.7 2.5m0 2.8v.25"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6.7 4.2 19 12 6.7 19.8Z" fill="currentColor"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8.4 5v14M15.6 5v14"/></symbol>
+<symbol id="i-prevf" viewBox="0 0 24 24"><path d="M5 5v14m13-14L8 12l10 7Z"/></symbol>
+<symbol id="i-nextf" viewBox="0 0 24 24"><path d="M19 5v14M6 5l10 7-10 7Z"/></symbol>
+<symbol id="i-start" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 1.5 7"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.6"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12q10-14 20 0-10 14-20 0Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+<symbol id="i-off" viewBox="0 0 24 24"><path d="M2 12q10-14 20 0-10 14-20 0ZM4 20 20 4"/></symbol>
+<symbol id="i-cut" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5m-9 5v10M8 10v9M16 10v9"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5ZM3 7l9 5 9-5m-9 5v10"/></symbol>
+<symbol id="i-movie" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="1.5"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></symbol>
+<symbol id="i-plate" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="1.5"/><circle cx="15" cy="9" r="1.8"/><path d="m3 17 6-6 8 8m-2-2 3-3 3 3"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4.3"/></symbol>
+<symbol id="i-wide" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="i-unwide" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6"/></symbol>
+<symbol id="i-clamp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
+<symbol id="i-more" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+</svg>
+<header>
+  <a id="home" class="seal">@@CREST@@<span>Kölner Dom<small data-t="brand"></small></span></a>
+  <div id="switch" class="modes">
+   <button data-mode="plate" data-i="plate" data-t="plate"></button>
+   <button data-mode="object" data-i="box" data-t="object"></button>
+   <button data-mode="movie" data-i="movie" data-t="movie"></button>
+  </div>
+  <div class="topright">
+    <a id="package" target="_blank" rel="noopener" class="download" data-i="dl" data-t="download"></a>
+    <select id="lang" aria-label="语言 · Language · Sprache"><option value="zh">中文</option><option value="en">EN</option><option value="de">DE</option></select>
+    <button class="sq" id="help" data-i="help" data-tip="help"></button>
+  </div>
+</header>
+<main>
+<section id="viewer">
+ <div id="stage">
+  <div id="picture"><img id="image" draggable="false" alt=""></div>
+  <canvas id="model" tabindex="0"></canvas>
+  <div id="screen"><video controls playsinline preload="none" id="film"></video></div>
+  <div class="stagebar" id="topbar">
+   <div class="lens" id="lens"><button id="angles" aria-haspopup="dialog"></button></div>
+   <div class="set">
+    <button id="cut" class="only3 chip" data-i="cut" data-t="cut"></button>
+    <select class="only3 chip" id="paint" data-tip="style"></select>
+    <button class="sq" data-tip="wide" data-i="wide" id="wide"></button>
+   </div>
+  </div>
+  <div class="stagebar" id="bottombar">
+    <div class="plaque" id="plaque"></div>
+    <div id="tools">
+       <button class="sq" id="minus" data-i="minus" data-tip="minus"></button>
+       <button class="sq" id="plus" data-i="plus" data-tip="plus"></button>
+       <button class="sq" id="reset" data-i="start" data-tip="reset"></button>
+       <button class="sq" id="save" data-i="dl" data-tip="save"></button>
+    </div>
+  </div>
+  <div id="loading" hidden></div>
+  <div id="toast" role="status" hidden></div>
+ </div>
+ <div id="live"></div>
+ <div class="track" id="track">
+  <div id="rail"></div>
+  <div id="seekbar"><div id="ticks"></div><input type="range" min="1" max="1009" step="1" value="1" id="seek"></div>
+  <div id="controls">
+   <div id="transport">
+    <button class="sq" id="back" data-tip="prev" data-i="prevf"></button>
+    <button class="sq" id="play" data-tip="play" data-i="play"></button>
+    <button class="sq" id="next" data-tip="next" data-i="nextf"></button>
+    <span id="clock"></span>
+    <select id="speed" data-tip="speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1.0×</option><option value="1.5">1.5×</option><option value="2">2.0×</option></select>
+   </div>
+   <div class="only3 set">
+    <button id="follow" class="chip" data-i="camera" data-t="follow"></button>
+   </div>
+   <div class="only2 set">
+    <button id="see3" class="chip" data-i="box" data-t="here"></button>
+   </div>
+  </div>
+ </div>
+</section>
+<aside>
+ <div id="tabs">
+  <button data-tab="read" data-t="read"></button>
+  <button data-tab="parts" data-t="parts"></button>
+  <button data-tab="past" data-t="past"></button>
+ </div>
+ <div id="scroller">
+  <article id="read">
+    <div id="story"></div>
+    <div id="details"></div>
+    <div id="values"></div>
+    <div id="chapters"></div>
+  </article>
+  <article id="parts" hidden></article>
+  <article id="past" hidden></article>
+ </div>
+</aside>
+</main>
+<dialog id="box"><div class="dialog-head"><h2></h2><button class="sq" data-i="x" data-tip="close"></button></div><div id="inside"></div></dialog>
+<script type="application/json" id="db">@@CATALOGUE@@</script>
+@@BINARY@@
+<script>
+'use strict';
+@@ENGINE@@
+@@APP@@
+</script>
+</body>
+</html>

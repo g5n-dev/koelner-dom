@@ -1,0 +1,46 @@
+[
+ {
+  "model": "Kran.glb",
+  "meshAndAnimationBuffers": 1587,
+  "exactPayloadBytes": 18174692,
+  "textures": 35,
+  "encodedImagesWithDifferences": 0,
+  "channelSamples": 29405184,
+  "differentSamples": 0,
+  "maxAbsoluteError": 0,
+  "rms": 0.0
+ },
+ {
+  "model": "Kran_Open.glb",
+  "meshAndAnimationBuffers": 1468,
+  "exactPayloadBytes": 16176212,
+  "textures": 30,
+  "encodedImagesWithDifferences": 0,
+  "channelSamples": 25473024,
+  "differentSamples": 0,
+  "maxAbsoluteError": 0,
+  "rms": 0.0
+ },
+ {
+  "model": "Dom.glb",
+  "meshAndAnimationBuffers": 12614,
+  "exactPayloadBytes": 785731344,
+  "textures": 111,
+  "encodedImagesWithDifferences": 0,
+  "channelSamples": 357345344,
+  "differentSamples": 0,
+  "maxAbsoluteError": 0,
+  "rms": 0.0
+ },
+ {
+  "model": "Dom_Study.glb",
+  "meshAndAnimationBuffers": 12614,
+  "exactPayloadBytes": 67355982,
+  "textures": 111,
+  "encodedImagesWithDifferences": 0,
+  "channelSamples": 51254784,
+  "differentSamples": 0,
+  "maxAbsoluteError": 0,
+  "rms": 0.0
+ }
+]

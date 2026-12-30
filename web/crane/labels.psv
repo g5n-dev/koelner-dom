@@ -1,0 +1,89 @@
+brand|南塔木吊机|South tower crane|Südturmkran
+page|南塔木吊机 · 科隆大教堂|The crane · Cologne Cathedral|Der Kran · Kölner Dom
+plate|图版|Plates|Tafeln
+object|三维|3D|3D
+movie|短片|Film|Film
+download|下载工程|Download|Download
+help|如何使用|How to use this study|Bedienung
+read|导读|Guide|Führung
+parts|构件|Parts|Bauteile
+past|史料|History|Geschichte
+extra|在同一座塔上|On the same tower|Am selben Turm
+here|在三维中看|Explore in 3D|In 3D öffnen
+go|播放吊运|Play the lift|Hub abspielen
+watch|看短片|Watch the film|Film ansehen
+follow|跟随镜头|Follow cuts|Kameras folgen
+cut|剖开|Cutaway|Öffnen
+style|着色|Material display|Darstellung
+oak|原色|Colour|Farben
+white|素模|Clay|Ton
+coded|分色|Function|Funktion
+wide|展开画面|Expand view|Großansicht
+exit|退出展开|Close expanded view|Großansicht verlassen
+minus|缩小|Zoom out|Verkleinern
+plus|放大|Zoom in|Vergrößern
+reset|恢复当前机位|Reset this view|Ansicht zurücksetzen
+save|保存当前画面|Save this view|Ansicht speichern
+prev|上一帧|Previous frame|Bild zurück
+next|下一帧|Next frame|Bild vor
+prev2|上一张|Previous plate|Vorige Tafel
+next2|下一张|Next plate|Nächste Tafel
+play|播放|Play|Start
+stop|暂停|Pause|Pause
+speed|速度|Playback speed|Tempo
+frame|帧|Frame|Bild
+camera|选择机位|Choose a camera|Kamera wählen
+angles|机位|Cameras|Kameras
+close|关闭|Close|Schließen
+snap|跟随短片的 12 次取景|Use all 12 film shots|Die 12 Aufnahmen des Films zeigen
+off|此设备无法显示实时三维。仍可看图版、短片和构件说明。|Live 3D is unavailable. The plates, film and notes are still here.|Kein Live-3D. Tafeln, Film und Erläuterungen bleiben zugänglich.
+load|载入三维模型…|Loading 3D…|3D wird geladen …
+moving|预览|Preview|Vorschau
+failed|未载入视频。离线请把影片与本页放在同一文件夹。|No film found. Offline, keep the MP4 next to this page.|Film fehlt. Offline muss die MP4-Datei neben dieser Seite liegen.
+tour|吊运分镜|Stages of the lift|Der Hub in Bildern
+topic|工艺推演|Reconstruction|Rekonstruktion
+extraNote|独立复原。底框、竖轴与三木吊臂有文献依据。传动形式、人物动作与平台为推演。|Independent study. The frame, mast and three-timber boom are documented. The drive, workers’ movements and deck are conjectural.|Eigenständige Studie. Rahmen, Mast und drei Hölzer sind belegt. Antrieb, Bewegungen und Bühne sind Annahmen.
+facts|史料依据|Documented features|Quellen
+index|构件目录|Parts index|Bauteilverzeichnis
+pick|点模型，查看构件与材质|Select a part to see its material|Bauteil und Material anklicken
+pickInfo|点击名称即可在模型中找到构件。眼睛控制显隐，独显只保留一组。|Select a name to locate a part. The eye toggles visibility. Solo keeps just one group.|Ein Name führt zum Bauteil. Das Auge schaltet die Sichtbarkeit um. Solo lässt eine Gruppe stehen.
+solo|独显|Solo|Solo
+show|显示|Show|Zeigen
+hide|隐藏|Hide|Ausblenden
+all|全部显示|Show all|Alle anzeigen
+clear|取消选择|Deselect|Auswahl aufheben
+detail|近看|Focus|Fokus
+mesh|多边形|polygons|Polygone
+keyframes|有动画|Animated|Animiert
+fixed|固定|Fixed|Fest
+readings|模型读数|Model readings|Werte im Modell
+height|吊点升高|Eye rise|Hubhöhe
+pull|向内移动|Inward travel|Einwärtsweg
+angle|主绳偏角|Rope from vertical|Winkel zum Lot
+drum|卷筒圈数|Drum turns|Umdrehungen
+haul|牵引索收进|Line drawn in|Zugseil eingeholt
+sway|石块摆角|Block sway|Pendelwinkel
+turns|圈|rev|U
+purpose|读数对应当前帧，以初始位置为零点。42 秒为演示用时。模型不计算承载力和结构安全。|Readings refer to the selected frame and start from the initial position. The 42 seconds are illustrative. No lifting capacity or structural safety is calculated.|Werte zum aktuellen Bild ab der Ausgangslage. Die 42 Sekunden dienen der Darstellung. Tragfähigkeit und Standsicherheit werden nicht berechnet.
+cycle|整个过程|Whole sequence|Gesamter Ablauf
+filmHint|42 秒　·　12 镜　·　原创器乐|42 seconds · 12 shots · Original score|42 Sekunden · 12 Einstellungen · Originalmusik
+history|一台吊机，数百年|A crane across centuries|Ein Kran über Jahrhunderte
+reports|查阅原始资料|Explore the sources|Quellen und Archiv
+sourcetext|史实依据总教区说明、营造工坊口述与座堂展览图录。旧刊链接供查阅，1868 年拆卸次序按总教区引述的工地报告整理。|Based on the archdiocesan account, a workshop interview and the cathedral exhibition. The dismantling sequence follows the report as summarized by the archdiocese. The historic journal is linked for further reading.|Grundlage sind Erzbistum, ein Interview mit der Dombauhütte und die Ausstellung des Doms. Die Abbaufolge folgt der Darstellung des Bauberichts beim Erzbistum. Das historische Domblatt ist zum Weiterlesen verlinkt.
+source0|科隆总教区 · 木吊机的结构与拆卸|Archdiocese · Structure and dismantling|Erzbistum · Aufbau und Abbau
+source1|科隆大教堂 · 拆卸前的照片|Cathedral · Photograph before dismantling|Dom · Foto vor dem Abbau
+source2|工坊访谈 · 关于早期吊机|Workshop interview · The early crane|Gespräch mit der Dombauhütte
+source3|《科隆主教座堂报》数字馆藏|Digital Kölner Domblatt archive|Kölner Domblatt digital
+source4|建堂协会 · 旧刊索引|Building society · Journal index|Dombauverein · Zeitschrift
+pastLink|打开年表|Chronology|Chronik
+link|复制视图链接|Copy view link|Link kopieren
+copied|链接已复制|Link copied|Link kopiert
+origin|项目首页|Project home|Zum Projekt
+modelHelp|拖动旋转，滚轮缩放。按住 Shift 拖动或用两指平移。点选零件，双击可拉近。点「剖开」移开屋面、护罩与前侧交叉撑。|Drag to orbit and scroll to zoom. Shift-drag or use two fingers to pan. Select a part, or double-click to focus. Cutaway removes the cladding, hood and front cross-brace.|Ziehen dreht, das Rad zoomt. Mit Umschalttaste oder zwei Fingern verschieben. Bauteil wählen, Doppelklick zum Fokussieren. Öffnen entfernt Dach, Haube und vordere Strebe.
+trackHelp|空格播放或暂停，方向键逐帧检查。共 1,009 帧，最后一帧只用于检查。跟随镜头会切换机位，手动旋转后保留你的视角。|Space plays or pauses. The arrow keys step through 1,009 frames. The last is for inspection. Follow cuts switches cameras until you orbit or choose your own view.|Leertaste startet und pausiert. Pfeiltasten wechseln das Bild. Bild 1.009 dient der Kontrolle. Die Kamera wechselt, bis Sie eine Ansicht selbst bewegen oder auswählen.
+paperHelp|14 张图版按机位编号排列。点画面左上角切换机位。拖曳已放大的图版查看细节，按 R 恢复原始视野。|The 14 plates are numbered by camera. Change camera at top left. Drag an enlarged plate to inspect it. R resets the view.|Die 14 Tafeln sind nach Kameras geordnet. Oben links wechseln. Eine vergrößerte Tafel lässt sich verschieben. R setzt den Blick zurück.
+offlineHelp|离线保留本页和相邻的《南塔吊运》影片。三维数据与图版均在本页内。短片有配乐，模型可静音逐帧观察。|Keep this page and the adjacent MP4 together offline. Plates and 3D are built into the offline page. Only the film has music.|Offline diese Seite und die MP4-Datei zusammen lassen. Tafeln und 3D sind in der Offline-Seite enthalten. Nur der Film hat Musik.
+onlineHelp|适合触屏与鼠标。手机或软件渲染时，转动与播放使用简化几何，暂停后恢复完整网格。独立下载包包含 Blender 工程、网页和影片。|Mouse and touch supported. On mobile and software renderers a lighter mesh is used during playback or movement. Pause for the full mesh. The offline pack includes Blender, web study and film.|Für Maus und Touch. Mobil und bei Software-Rendering wird in Bewegung ein vereinfachtes Netz verwendet. In Ruhe ist es vollständig. Das Paket enthält Blender-Datei, Webseite und Film.
+colors|青色为踏轮，金色为主绳，橙色为牵引装置，浅色为石块和吊钳。|Teal for the drive, gold for the main rope, orange for the hauling system, cream for the stone and tongs.|Petrol für den Antrieb, Gold für das Hubseil, Orange für den Zug, Creme für Stein und Zange.
+return|返回|Back|Zurück
+stand|本地路径仅用于本机|Local address for this device only|Lokaler Pfad nur für dieses Gerät

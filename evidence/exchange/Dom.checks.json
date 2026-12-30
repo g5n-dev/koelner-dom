@@ -1,0 +1,36 @@
+{
+ "01 · Baugeschichte": {
+  "channels": 1991,
+  "frames": 4561,
+  "markers": 48,
+  "testedStates": 9080951,
+  "final": 1660
+ },
+ "02 · Aufbau": {
+  "channels": 1991,
+  "frames": 1849,
+  "markers": 26,
+  "testedStates": 3681359,
+  "final": 1659
+ },
+ "boundsChecks": 1991,
+ "maxCsvErrorMetres": 5.698204040527344e-05,
+ "bounds": [
+  [
+   -4.321649136329597e-07,
+   -43.12499952316284,
+   -0.3799999952316284
+  ],
+  [
+   144.57999345082624,
+   43.12499950478423,
+   157.22000122070312
+  ]
+ ],
+ "trianglesWithinModel": 29038375,
+ "objects": 1991,
+ "meshes": 477,
+ "triangles": 17457532,
+ "sha256": "aab348858330a1228e1825828d2031090e9420a6921eb279d483d7a669d1c854",
+ "name": "Dom.glb"
+}

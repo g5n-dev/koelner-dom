@@ -1,0 +1,4 @@
+# Versions used for the comparison reports.
+reportlab==5.2.0
+Pillow==13.0.0
+PyMuPDF==2.3

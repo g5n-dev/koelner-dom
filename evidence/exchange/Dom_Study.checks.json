@@ -1,0 +1,39 @@
+{
+ "01 · Baugeschichte": {
+  "channels": 1991,
+  "frames": 4561,
+  "markers": 48,
+  "testedStates": 9080951,
+  "final": 1660
+ },
+ "02 · Aufbau": {
+  "channels": 1991,
+  "frames": 1849,
+  "markers": 26,
+  "testedStates": 3681359,
+  "final": 1659
+ },
+ "level": "study",
+ "medianBoundDifferenceMetres": 4.0296201738954096e-05,
+ "percentile95BoundDifferenceMetres": 0.022184065202786485,
+ "boundsChecks": 1991,
+ "maxCsvErrorMetres": 0.036444062899093854,
+ "bounds": [
+  [
+   0.0025268036554066953,
+   -43.12499952316284,
+   -0.3799999952316284
+  ],
+  [
+   144.57999345082624,
+   43.12499950478423,
+   157.22000122070312
+  ]
+ ],
+ "trianglesWithinModel": 3388056,
+ "objects": 1991,
+ "meshes": 477,
+ "triangles": 1315851,
+ "sha256": "0c8d4acd28a9a24dfde0473661b6ea6073fc4e5c5e6082684a0b7da32699872d",
+ "name": "Dom_Study.glb"
+}

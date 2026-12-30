@@ -1,0 +1,325 @@
+{
+ "svg": true,
+ "csv": true,
+ "viewer": true,
+ "dxf": true,
+ "totals": {
+  "blocks": 4789,
+  "paths": 2736530,
+  "segments": 4873512
+ },
+ "sheets": [
+  {
+   "id": "V01",
+   "scale": 200,
+   "blocks": 572,
+   "paths": 60546,
+   "segments": 132471,
+   "byClass": {
+    "CUT": 40275,
+    "PROFILE": 57729,
+    "CREASE": 34467,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V02",
+   "scale": 200,
+   "blocks": 571,
+   "paths": 452682,
+   "segments": 636698,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 339250,
+    "CREASE": 297348,
+    "MATERIAL": 100
+   }
+  },
+  {
+   "id": "V03",
+   "scale": 225,
+   "blocks": 200,
+   "paths": 220045,
+   "segments": 394498,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 183104,
+    "CREASE": 211345,
+    "MATERIAL": 49
+   }
+  },
+  {
+   "id": "V04",
+   "scale": 225,
+   "blocks": 334,
+   "paths": 221676,
+   "segments": 392752,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 189125,
+    "CREASE": 203578,
+    "MATERIAL": 49
+   }
+  },
+  {
+   "id": "V05",
+   "scale": 300,
+   "blocks": 297,
+   "paths": 214880,
+   "segments": 400809,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 201139,
+    "CREASE": 199621,
+    "MATERIAL": 49
+   }
+  },
+  {
+   "id": "V06",
+   "scale": 300,
+   "blocks": 294,
+   "paths": 219816,
+   "segments": 411494,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 193237,
+    "CREASE": 218208,
+    "MATERIAL": 49
+   }
+  },
+  {
+   "id": "V07",
+   "scale": 300,
+   "blocks": 454,
+   "paths": 124886,
+   "segments": 247886,
+   "byClass": {
+    "CUT": 7300,
+    "PROFILE": 109052,
+    "CREASE": 131524,
+    "MATERIAL": 10
+   }
+  },
+  {
+   "id": "V08",
+   "scale": 125,
+   "blocks": 58,
+   "paths": 18055,
+   "segments": 37166,
+   "byClass": {
+    "CUT": 3062,
+    "PROFILE": 19472,
+    "CREASE": 14632,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V09",
+   "scale": 175,
+   "blocks": 140,
+   "paths": 59187,
+   "segments": 104865,
+   "byClass": {
+    "CUT": 6779,
+    "PROFILE": 43189,
+    "CREASE": 54872,
+    "MATERIAL": 25
+   }
+  },
+  {
+   "id": "V10",
+   "scale": 225,
+   "blocks": 137,
+   "paths": 78191,
+   "segments": 123920,
+   "byClass": {
+    "CUT": 12484,
+    "PROFILE": 58301,
+    "CREASE": 53135,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V11",
+   "scale": 75,
+   "blocks": 38,
+   "paths": 23034,
+   "segments": 36039,
+   "byClass": {
+    "CUT": 1902,
+    "PROFILE": 20519,
+    "CREASE": 13618,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V12",
+   "scale": 15,
+   "blocks": 3,
+   "paths": 580,
+   "segments": 953,
+   "byClass": {
+    "CUT": 216,
+    "PROFILE": 434,
+    "CREASE": 303,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V13",
+   "scale": 60,
+   "blocks": 2,
+   "paths": 428,
+   "segments": 595,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 525,
+    "CREASE": 70,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V14",
+   "scale": 60,
+   "blocks": 2,
+   "paths": 1076,
+   "segments": 1368,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 942,
+    "CREASE": 426,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V15",
+   "scale": 100,
+   "blocks": 5,
+   "paths": 5154,
+   "segments": 7596,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 4527,
+    "CREASE": 3069,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V16",
+   "scale": 100,
+   "blocks": 15,
+   "paths": 10447,
+   "segments": 17105,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 9563,
+    "CREASE": 7493,
+    "MATERIAL": 49
+   }
+  },
+  {
+   "id": "V17",
+   "scale": 300,
+   "blocks": 9,
+   "paths": 3643,
+   "segments": 8917,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 4482,
+    "CREASE": 4435,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V18",
+   "scale": 300,
+   "blocks": 135,
+   "paths": 55598,
+   "segments": 110697,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 56164,
+    "CREASE": 54533,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V19",
+   "scale": 300,
+   "blocks": 187,
+   "paths": 75591,
+   "segments": 147679,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 74663,
+    "CREASE": 73016,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V20",
+   "scale": 300,
+   "blocks": 194,
+   "paths": 82103,
+   "segments": 154937,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 79287,
+    "CREASE": 75650,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V21",
+   "scale": 300,
+   "blocks": 240,
+   "paths": 169436,
+   "segments": 321049,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 160995,
+    "CREASE": 160054,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V22",
+   "scale": 300,
+   "blocks": 267,
+   "paths": 204373,
+   "segments": 373835,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 189211,
+    "CREASE": 184624,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V23",
+   "scale": 300,
+   "blocks": 282,
+   "paths": 213006,
+   "segments": 398620,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 200056,
+    "CREASE": 198564,
+    "MATERIAL": 0
+   }
+  },
+  {
+   "id": "V24",
+   "scale": 300,
+   "blocks": 353,
+   "paths": 222097,
+   "segments": 411563,
+   "byClass": {
+    "CUT": 0,
+    "PROFILE": 207188,
+    "CREASE": 204375,
+    "MATERIAL": 0
+   }
+  }
+ ]
+}

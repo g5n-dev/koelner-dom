@@ -2,6 +2,8 @@
 
 [中文入口](../README.md) · [English](../README.en.md) · [Deutsch](../README.de.md) · [按工序定位源码](../docs/modelling.md)
 
+[可选的 Blender 侧栏](../navigator/README.md)可以直接查找年份、镜头、工序和物体。下列操作也可以只用 Blender 自带的场景菜单与时间轴完成。
+
 ## 三条不同的时间线
 
 打开 `Koelner_Dom_Master.blend`。到右上方选场景，在时间轴输入帧号。按数字小键盘 0 切换摄影机。两版都自带网格、材质和纹理，场景可以直接播放。编辑前请另存副本。

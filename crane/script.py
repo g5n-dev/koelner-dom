@@ -3,6 +3,9 @@ from pathlib import Path
 from views import CUES
 from motion import N,RATE
 
+# One representative frame for each of the fourteen cameras in views.py.
+PLATE_FRAMES=[1,137,345,457,579,797,973,683,101,264,311,398,631,201]
+
 # frame, topic in Chinese, English, German, short title for the detail plate
 SHOTS=[
     (1,'南塔木吊机','The south tower crane','Der Südturmkran','石料如何上塔'),

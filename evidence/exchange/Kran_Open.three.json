@@ -1,0 +1,38 @@
+{
+ "model": "Kran_Open",
+ "stats": {
+  "tracks": [
+   [
+    "Steinversatz · 石料落座",
+    227,
+    42,
+    null
+   ]
+  ],
+  "nodes": 98,
+  "default": 98
+ },
+ "pictures": [
+  {
+   "v": 0,
+   "t": 0,
+   "f": 141,
+   "visible": 98,
+   "triangles": 345172
+  },
+  {
+   "v": 1,
+   "t": 0,
+   "f": 415,
+   "visible": 98,
+   "triangles": 194872
+  },
+  {
+   "v": 2,
+   "t": 0,
+   "f": 946,
+   "visible": 98,
+   "triangles": 95836
+  }
+ ]
+}

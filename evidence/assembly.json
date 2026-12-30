@@ -1,0 +1,152 @@
+{
+  "file": "科隆大教堂_分步装配.mp4",
+  "bytes": 388546537,
+  "frames": 2688,
+  "width": 2560,
+  "height": 1440,
+  "fps": 24,
+  "audio_hz": 48000,
+  "sha256": "fef8eb5ada9ca548dd280f59957bc9dccbf4e7441811f5921b7115897aa4ce29",
+  "chapters": [
+    {
+      "title": "从基台到塔尖",
+      "start_seconds": 0.0,
+      "end_seconds": 4.0
+    },
+    {
+      "title": "01 · 场地与零标高",
+      "start_seconds": 4.0,
+      "end_seconds": 8.0
+    },
+    {
+      "title": "02 · 基台与石铺地",
+      "start_seconds": 8.0,
+      "end_seconds": 12.0
+    },
+    {
+      "title": "03 · 中殿及交叉墩",
+      "start_seconds": 12.0,
+      "end_seconds": 16.0
+    },
+    {
+      "title": "04 · 侧廊与回廊柱网",
+      "start_seconds": 16.0,
+      "end_seconds": 20.0
+    },
+    {
+      "title": "05 · 东端放射礼拜堂",
+      "start_seconds": 20.0,
+      "end_seconds": 24.0
+    },
+    {
+      "title": "06 · 侧廊窗墙与外墩",
+      "start_seconds": 24.0,
+      "end_seconds": 28.0
+    },
+    {
+      "title": "07 · 大拱廊及三拱廊",
+      "start_seconds": 28.0,
+      "end_seconds": 32.0
+    },
+    {
+      "title": "08 · 横厅基座与门廊",
+      "start_seconds": 32.0,
+      "end_seconds": 36.0
+    },
+    {
+      "title": "09 · 塔脚与西面三门",
+      "start_seconds": 36.0,
+      "end_seconds": 40.0
+    },
+    {
+      "title": "10 · 侧廊肋架与拱壳",
+      "start_seconds": 40.0,
+      "end_seconds": 44.0
+    },
+    {
+      "title": "11 · 高侧窗与竖肋",
+      "start_seconds": 44.0,
+      "end_seconds": 48.0
+    },
+    {
+      "title": "12 · 横厅山墙和角塔",
+      "start_seconds": 48.0,
+      "end_seconds": 52.0
+    },
+    {
+      "title": "13 · 侧廊及环廊屋面",
+      "start_seconds": 52.0,
+      "end_seconds": 56.0
+    },
+    {
+      "title": "14 · 高区铁屋架",
+      "start_seconds": 56.0,
+      "end_seconds": 60.0
+    },
+    {
+      "title": "15 · 双层飞扶壁",
+      "start_seconds": 60.0,
+      "end_seconds": 64.0
+    },
+    {
+      "title": "16 · 高区拱顶与拱心石",
+      "start_seconds": 64.0,
+      "end_seconds": 68.0
+    },
+    {
+      "title": "17 · 铅板与屋脊花饰",
+      "start_seconds": 68.0,
+      "end_seconds": 72.0
+    },
+    {
+      "title": "18 · 中央交叉塔",
+      "start_seconds": 72.0,
+      "end_seconds": 76.0
+    },
+    {
+      "title": "19 · 西立面第二层",
+      "start_seconds": 76.0,
+      "end_seconds": 80.0
+    },
+    {
+      "title": "20 · 第三层与钟室",
+      "start_seconds": 80.0,
+      "end_seconds": 84.0
+    },
+    {
+      "title": "21 · 八角层与扶壁塔簇",
+      "start_seconds": 84.0,
+      "end_seconds": 88.0
+    },
+    {
+      "title": "22 · 镂空石肋与花轮",
+      "start_seconds": 88.0,
+      "end_seconds": 92.0
+    },
+    {
+      "title": "23 · 十字花封顶",
+      "start_seconds": 92.0,
+      "end_seconds": 96.0
+    },
+    {
+      "title": "24 · 高祭坛与木雕座",
+      "start_seconds": 96.0,
+      "end_seconds": 100.0
+    },
+    {
+      "title": "25 · 彩雕与堂内陈设",
+      "start_seconds": 100.0,
+      "end_seconds": 104.0
+    },
+    {
+      "title": "26 · 管风琴与广场比例",
+      "start_seconds": 104.0,
+      "end_seconds": 108.0
+    },
+    {
+      "title": "装配完成",
+      "start_seconds": 108.0,
+      "end_seconds": 112.0
+    }
+  ]
+}

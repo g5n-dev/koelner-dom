@@ -6,6 +6,7 @@ P=Path(__file__).resolve().parent
 sys.path.insert(0,str(P))
 from motion import N
 from views import VIEWS
+from script import PLATE_FRAMES
 assert bpy.app.background and bpy.data.filepath
 cli=argparse.ArgumentParser(description=__doc__)
 cli.add_argument('--out',type=Path,required=True)
@@ -43,7 +44,8 @@ for s in scenes:
         sh.curvature_ridge_factor=1.23;sh.curvature_valley_factor=1.46
         sh.background_type='WORLD'
         s.display.render_aa='16'
-frames=[1,101,266,422,640,788,966,987,77,233,194,342,640,152]
+frames=PLATE_FRAMES
+assert len(frames)==len(VIEWS)
 for pair in a.views or [k+':'+str(f)for (k,*_),f in zip(VIEWS,frames)]:
     k,ix=pair.split(':');f=int(ix)
     if not 1<=f<=N:raise ValueError(ix)

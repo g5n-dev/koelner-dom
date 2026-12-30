@@ -1,0 +1,85 @@
+<!doctype html><meta charset="utf-8"><title>Interchange QA</title>
+<style>body{margin:0}</style><script type="importmap">{"imports":{"three":"./three/build/three.module.js","addons/":"./three/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three'
+import {GLTFLoader} from 'addons/loaders/GLTFLoader.js'
+import {RoomEnvironment} from 'addons/environments/RoomEnvironment.js'
+const p=new URL(location.href).searchParams
+const name=p.get('f')
+const w=window.innerWidth,h=window.innerHeight
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true})
+R.setSize(w,h)
+document.body.append(R.domElement)
+R.toneMapping=T.ACESFilmicToneMapping
+R.toneMappingExposure=1.015
+const scene=new T.Scene()
+scene.background=new T.Color(0xe0e4e7)
+const room=new RoomEnvironment()
+const map=new T.PMREMGenerator(R)
+scene.environment=map.fromScene(room,.04).texture
+scene.environmentIntensity=.60
+const sky=new T.HemisphereLight(0xe3f4ff,0xf6ecd9,1.43)
+const key=new T.DirectionalLight(0xfff0d6,2.64)
+key.position.set(-72,87,33)
+const rim=new T.DirectionalLight(0xc9deff,1.22)
+rim.position.set(81,47,-65)
+scene.add(key,rim,sky)
+const camera=new T.OrthographicCamera(-1,1,1,-1,.05,3000)
+const crane=name.startsWith('Kran')
+function view(i){
+ const views=crane?[
+ [5,9,0,20,14,46,32],[-1.45,2.35,.924,1.5,4.52,21.64,8],[11,5.5,.85,17,9.4,19,8]
+ ]:[
+ [66,58,0,-211,183,304,207],[72,44,0,68,293,1,172],
+ [1.2,83,0,-209,87,0,142],[106,38,-1,261,112,-179,118],[100,15,0,43,6,0,40]
+ ]
+ const [x,y,z,X,Y,Z,W]=views[i]
+ camera.position.set(X,Y,Z)
+ camera.lookAt(x,y,z)
+ const a=w/h
+ Object.assign(camera,{left:-W/2,right:W/2,top:W/(2*a),bottom:-W/(2*a)})
+ camera.updateProjectionMatrix()
+}
+async function go(){
+ const g=await new GLTFLoader().loadAsync('./glb/'+name+'.glb')
+ scene.add(g.scene)
+ const mixer=new T.AnimationMixer(g.scene)
+ const nodes=[]
+ g.scene.traverse(o=>{if(o.userData.id!==undefined)nodes.push(o)})
+ const C=g.animations
+ const animation=g.parser.json.animations
+ const actions=C.map(c=>mixer.clipAction(c))
+ const tracks=[]
+ function seek(track,frame){
+   mixer.stopAllAction()
+   if(track>=0){
+     const t=actions[track]
+     t.setLoop(T.LoopOnce,1)
+     t.clampWhenFinished=true
+     t.reset().play()
+     mixer.setTime((frame-1+.001)/24)
+   }
+   scene.updateMatrixWorld(true)
+   return nodes.filter(n=>n.scale.lengthSq()>.0000001).length
+ }
+ for(let i=0;i<C.length;i++){
+   const a=animation[i]
+   if(a.extras?.markers){
+     for(const m of a.extras.markers){
+       const n=seek(i,m.frame)
+       if(n!==m.objects)throw Error([i,m.frame,m.objects,n])
+     }
+   }
+   tracks.push([a.name,a.channels.length,C[i].duration,a.extras?.markers.length])
+ }
+ window.stats={tracks,nodes:nodes.length,default:seek(-1,1)}
+ window.capture=(v,t=-1,f=1)=>{
+    view(v)
+    const visible=seek(t,f)
+    R.render(scene,camera)
+    return {v,t,f,visible,triangles:R.info.render.triangles}
+ }
+ window.ready=true
+}
+go().catch(e=>{window.fail=e.message;console.error(e)})
+</script>

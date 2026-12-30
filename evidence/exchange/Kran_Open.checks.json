@@ -1,0 +1,12 @@
+{
+ "objects": 98,
+ "animated": 82,
+ "samples": 1009,
+ "hookMaxErrorMetres": 5.220092766933249e-07,
+ "stoneMaxErrorMetres": 5.098439022077628e-07,
+ "matricesChecked": 98882,
+ "maxMatrixError": 5.5526380720039015e-06,
+ "triangles": 345172,
+ "sha256": "0fb31082e43d909a378c677c58470d386df7995c4c074588a96992548c65e2c1",
+ "name": "Kran_Open.glb"
+}
