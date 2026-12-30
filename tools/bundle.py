@@ -17,7 +17,8 @@ PACKS = [
     ('base','标准工程 · Standard','Koelner_Dom.blend',['Koelner_Dom.blend']),
     ('master','精雕工程 · Master','Koelner_Dom_Master.blend',['Koelner_Dom_Master.blend']),
     ('navigator','Blender 侧栏 · Navigator',dl.NAVIGATOR,[dl.NAVIGATOR]),
-    ('H','营建史 · History','Koelner_Dom_History.mp4',['科隆大教堂_营建史.mp4']),
+    ('preview','营建史前 42 镜 · History preview','Koelner_Dom_History_Preview.mp4',['科隆大教堂_营建史_前42镜.mp4']),
+    ('timeline','营建年表 · Chronicle','Koelner_Dom_Chronicle.zip',['年表图版','科隆大教堂_营建年表.webp']),
     ('A','分步装配 · Assembly','Koelner_Dom_Assembly.mp4',['科隆大教堂_分步装配.mp4']),
     ('crane','南塔吊机 · A lift on the south tower','Koelner_Dom_Crane.zip',
         ['Koelner_Dom_Kran.blend','科隆大教堂_南塔吊运.mp4','科隆大教堂_南塔吊机.html']),
@@ -30,14 +31,13 @@ PACKS = [
     ('panorama','时光全景 · Panoramas','Koelner_Dom_Panorama.zip',['科隆大教堂_时光全景.html','全景数据']),
     ('cad','矢量图纸 · Drawings','Koelner_Dom_Drawings.zip',['矢量图纸']),
     ('plates','建筑及雕塑选图 · Stills','Koelner_Dom_Stills.zip',['建筑图像','精雕选图']),
-    ('edit','剪辑工程 · Film timelines','Koelner_Dom_Edit.zip',['Koelner_Dom_Edit.blend','剪辑素材']),
     ('index','重建与索引 · Scripts & indexes','Koelner_Dom_Index.zip',['重建与索引']),
     ('study','轻量动态模型 · Compact GLB','Koelner_Dom_Study.glb',['通用模型/Dom_Study.glb']),
     ('models','通用模型 · glTF 2.0','Koelner_Dom_glTF.zip',
         ['通用模型/Dom.glb','通用模型/Kran.glb','通用模型/Kran_Open.glb',
          '通用模型/README.txt','通用模型/时间标记.csv','通用模型/构件对照.csv'])
 ]
-NEEDS={'edit':['H','A']}
+NEEDS={}
 EXT={'.js','.json','.psv','.vtt','.txt','.py','.md','.svg','.dxf','.csv','.ttf',
      '.glb','.srt','.html','.webp','.woff2','.png','.blend','.pdf','.mp4','.jpg'}
 def members(src, groups):

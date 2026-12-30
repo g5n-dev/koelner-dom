@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科隆大教堂 · Kölner Dom · 313–2026</title>
+<meta name="description" content="Cologne Cathedral in Blender. 48 architectural studies spanning seventeen centuries, from the Old Cathedral to the present workshop.">
+<style>
+@font-face{font-family:Book;src:url('@@MEDIA@@/fonts/FolioGara.woff2');font-display:swap}
+@font-face{font-family:Song;src:url('@@MEDIA@@/fonts/FolioSong.woff2');font-display:swap}
+@font-face{font-family:Text;src:url('@@MEDIA@@/fonts/FolioSans.woff2');font-display:swap}
+@font-face{font-family:Mono;src:url('@@MEDIA@@/fonts/FolioMono.woff2');font-display:swap}
+*{box-sizing:border-box}
+:root{--gold:#f2ce93;--text:#fff7e8;--muted:#c0d1d6;--line:#b6c6cd40;--bg:#081c2b;color-scheme:dark}
+html:not([lang=zh]) span[lang=zh],html:not([lang=en]) span[lang=en],html:not([lang=de]) span[lang=de]{display:none}
+body{margin:0;color:var(--text);background:var(--bg);font:400 17px/1.74 Text,sans-serif;overflow-wrap:anywhere}
+header,main,nav,.bar{max-width:1250px;margin:auto;width:92%}
+.bar{display:flex;align-items:center;gap:18px;min-height:76px;letter-spacing:.055em;font:400 21px/1 Book}
+.bar svg{height:42px;width:31px;color:var(--gold)}
+.bar a{text-decoration:none}
+select{margin-left:auto;color:var(--text);background:var(--bg);padding:8px;border:1px solid var(--line);border-radius:4px;font-size:15px}
+a{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.25em;text-decoration-color:#c19d6877}
+a:hover,a:focus-visible{color:white;text-decoration-color:currentColor}
+:focus-visible{outline:2px solid #f1d296;outline-offset:5px}
+img{display:block;width:100%;max-width:100%}
+header{border:1px solid var(--line)}
+header img{aspect-ratio:2/1}
+.top{position:sticky;top:0;z-index:8;width:100%;background:#071927fb;border-bottom:1px solid var(--line)}
+nav,.dest,.choices{display:flex;gap:9px 28px;flex-wrap:wrap}
+nav,.dest{justify-content:center;align-items:center;padding:14px 0}
+nav a,.chapter,.choices a{text-decoration:none}
+nav a:hover,.chapter:hover,.choices a:hover{text-decoration:underline}
+.dest{width:100%;padding:22px 0;border-bottom:1px solid var(--line);font:400 23px/1.35 Book,Song;gap:16px 38px}
+section{margin-top:62px}
+h2,h3,h4{font:400 48px/1.22 Book,Song;margin:0 0 .45em}
+h3{font-size:33px;margin:2em 0 1em;color:var(--gold)}
+h4{font-size:31px}
+p{color:var(--muted);margin:.6em 0 .88em}
+small{display:block;font:400 15px/1.5 Mono,Text;letter-spacing:.048em;color:var(--gold);margin:.55em 0}
+.films,.filmgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.films a{font:400 24px/1.24 Book,Song;text-decoration:none}
+.films img,.filmgrid img{aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);margin-bottom:14px}
+.chapter{display:inline-block;padding:15px 24px 8px 0;font-size:15px}
+article{padding:28px 0;border-top:1px solid var(--line);position:relative}
+.event{display:grid;align-items:center;gap:6%;grid-template-columns:45% 49%;padding:32px 2.75%}
+.event:nth-child(2n){background:linear-gradient(90deg,transparent,#13314480,transparent)}
+.building{aspect-ratio:32/27;background:radial-gradient(ellipse,#273e4f,transparent 74%);filter:drop-shadow(0 11px 12px #00101e)}
+.event p{line-height:1.85}
+.choices{font-size:15px;margin:.6em 0}
+.choices strong{font:400 24px/1.2 Book,Song}
+.filmgrid article{font-size:15px}
+.filmgrid h4{font-size:23px}
+footer{padding:52px 0 74px;border-top:1px solid var(--line);margin-top:56px;text-align:center}
+[id]{scroll-margin-top:94px}
+article:target{outline:1px solid #d9b87599;outline-offset:5px;background:#213d4a55}
+@media(max-width:840px){
+body{font-size:16px} h2{font-size:37px} h4,h3{font-size:26px}
+.films,.filmgrid{gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}
+nav{gap:6px 17px;padding:10px 0;font-size:15px}.dest,.films a{font-size:20px}
+.dest{gap:12px 22px}.event{grid-template-columns:40% 56%;gap:4%}
+}
+@media(max-width:625px){
+section{margin-top:36px}.bar{gap:10px;font-size:18px;min-height:58px}
+.bar svg{height:29px;width:23px}.bar select{font-size:13px;padding:5px}.bar b{display:none}
+nav{font-size:14px;gap:6px 13px}h2{font-size:32px}
+.films,.filmgrid{grid-template-columns:1fr;gap:23px}
+.films small{font-size:13px;display:inline;margin-left:.8em}
+.dest a{flex:1 1 26%;text-align:center;font-size:17px}
+.event{display:block;padding:14px 3% 25px;border-left:1px solid #efc68277;border-top:0}
+.event:before{content:'';position:absolute;width:9px;height:9px;top:10%;left:-5px;background:var(--gold);transform:rotate(45deg)}
+.chapter{padding:5px 16px 5px 0}.choices{gap:6px 16px}
+}
+</style></head>
+<body id="top">
+<div class="bar">@@CREST@@ <a href="https://github.com/g5n-dev/koelner-dom">KÖLNER DOM</a> <b>·</b> v0.8 <select id="lang" aria-label="语言 · Language · Sprache"><option value="zh">简体中文</option><option value="en">English</option><option value="de">Deutsch</option></select></div>
+<header><img id="cover" src="@@MEDIA@@/cover-zh.jpg" alt="科隆大教堂 · Kölner Dom · 313–2026"></header>
+<div class="top"><nav>@@TOC@@</nav></div>
+<main>@@MAIN@@</main>
+<script>
+const language=document.getElementById('lang')
+function selectLanguage(q){
+ const lang=['en','de','zh'].includes(q)?q:'zh'
+ document.documentElement.lang=language.value=lang
+ document.getElementById('cover').src='@@MEDIA@@/cover-'+lang+'.jpg'
+}
+selectLanguage(new URLSearchParams(location.search).get('lang'))
+language.onchange=()=>{selectLanguage(language.value);const url=new URL(location);url.searchParams.set('lang',language.value);if(url.protocol!=='file:')history.replaceState(null,'',url)}
+</script>
+</body></html>

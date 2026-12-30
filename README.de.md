@@ -8,10 +8,7 @@
 
 Die goldenen Linien zeigen den Dom von 1880. Entlang der Zeitachse wächst zuerst der Chor im Osten. Auf dem halben Südturm bleibt der hölzerne Kran mehr als vier Jahrhunderte stehen.
 
-<a href="docs/history.md"><picture>
-  <source media="(max-width: 720px)" srcset="docs/img/timeline-de-mobile.webp">
-  <img src="docs/img/timeline-de.webp" width="1440" alt="Bauchronik 313–2026. Sechzehn Ansichten in gleichem Maßstab entlang einer senkrechten Zeitachse. Alle 48 Stationen öffnen.">
-</picture></a>
+<a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-de-mobile.webp"><img src="docs/img/timeline-de.webp" width="1440" alt="Bauchronik 313–2026. Sechzehn Ansichten in gleichem Maßstab entlang einer senkrechten Zeitachse. Alle 48 Stationen öffnen."></picture></a>
 
 **Wo stand die Mauer?** Blick nach Westen aus dem Hochchor. 1322 trennt eine Mauer den Chor von der Baustelle. 1449 trägt sie Gemälde. 1863 ist der Blick durch das Langhaus frei.
 

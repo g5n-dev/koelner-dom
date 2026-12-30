@@ -1,112 +1,11 @@
-KÖLNER DOM   /   313 — 2026                                         v1.0.0
-Eine Baugeschichte in Blender
-══════════════════════════════════════════════════════════════════════════
+Kölner Dom · 313–2026 · Vorschau v0.8.0
 
-Öffnen Sie 打开这里.html und wählen Sie oben Deutsch. Portal, Filmuntertitel,
-Kurzfassungen der Geschichte und Kranstudie stehen in drei Sprachen zur
-Verfügung. Die Bücher und die meisten Fachansichten sind auf Chinesisch.
-Das Bildregister 镜头档案/text.html lässt sich ohne JavaScript lesen.
-镜头档案/stages.webp zeigt 21 Bauzustände aus derselben Blickrichtung.
+Alle Dateien mit ihren ursprünglichen Namen im selben Ordner ablegen. Nach dem vollständigen Download 打开这里.html öffnen. Einzelne Pakete lassen sich direkt öffnen. Für Quellen und GitHub ist eine Internetverbindung erforderlich.
 
-Die vollständige Ausgabe lässt sich offline nutzen. Für verlinkte Quellen
-und GitHub ist eine Verbindung erforderlich. Bitte Dateinamen und Ordner
-beibehalten. Für die 3D-Ansichten empfiehlt sich ein Browser mit WebGL.
+In Blender 5.2 LTS Koelner_Dom_Master.blend oder Koelner_Dom.blend laden. In Szene 01 die Bilder 1441 und 2785 vergleichen. Szene 02 zeigt die Modellierung. Die Szenen 14–16 sind nur in der Detailfassung enthalten. Für die optionale Seitenleiste die ZIP-Datei Koelner_Dom_Navigator.zip ungeöffnet in Blender ziehen. Die Animationen in den GLB-Dateien einzeln abspielen.
 
-FILME
+Die Panorama-Datei benötigt den Ordner 全景数据. 阅览室/index.html enthält beide Bücher. Die Zeichnungen stehen unter 矢量图纸/index.html. Die 48 transparenten Ansichten in 年表图版 haben die gleiche Projektion.
 
-  04:15    科隆大教堂_营建史.mp4          55 Einstellungen · 14 Kapitel
-           Vom römischen Köln über den Alten Dom, die lange Baupause und
-           die Vollendung bis zu den Kriegsschäden und der heutigen Pflege.
-  01:52    科隆大教堂_分步装配.mp4        28 Einstellungen · 26 Arbeitsschritte
-           Aufbau des heutigen Doms im digitalen Modell.
-  00:42    科隆大教堂_南塔吊运.mp4        12 Einstellungen · ein Hebevorgang
-           Ein Stein wird angehoben, herangezogen und auf der Mauer abgesetzt.
+Die Vorschau endet 1939 nach 42 von 55 Einstellungen. Der Modellaufbau und der Kranfilm sind vollständig. Die Kamera K9 wurde nach dem Film korrigiert, weil eine Speiche angeschnitten war. Das Schnittprojekt und die Nahaufnahmen der Handwerker folgen später. Unabhängige Rekonstruktion. Lizenzen und Urheberangaben in 授权说明.
 
-Alle drei Filme haben 24 Bilder pro Sekunde, 2560 × 1440 Pixel, chinesische
-Titel und Instrumentalmusik. Sie kommen ohne gesprochene Erläuterungen aus.
-Deutsche und englische Untertitel liegen in 重建与索引. Im Filmatlas lassen
-sich die beiden längeren Filme mit untexturierten Ansichten aus identischer
-Kameraposition vergleichen. Beispiele sind H16, H20 und H34. Suchen Sie nach
-G1661 für den Dreikönigenschrein im Alten Dom, G1763 für das Arbeitsgerüst
-und K040 für den Stein am Kran. Eine G-Nummer bezeichnet ein Blender-Objekt,
-das aus vielen Steinen bestehen kann.
-
-DREI RUNDGÄNGE
-
-  Wählen Sie in 科隆大教堂_时光全景.html die Station C. Blicken Sie nach Westen.
-  Vergleichen Sie 1322, 1449 und 1863. Was geschah mit der Wand am Ende
-  des Chors? Die 76 Panoramen an 22 Stationen haben jeweils 8192 × 4096 Pixel.
-  Der Ordner 全景数据 gehört neben die HTML-Datei. Gemessen wird am Modell.
-  An schmalen Kanten kann das benachbarte Objekt ausgewählt werden.
-
-  Öffnen Sie den Rundgang 科隆大教堂_互动导览.html und die Zeichnungen in
-  矢量图纸/index.html. Vergleichen Sie die Südansicht von 1525 mit der von
-  1880. Zu den A1-Blättern gehören SVG- und DXF-Dateien.
-
-  Suchen Sie die Schlüssel des Petrus in 科隆大教堂_柱像图鉴.html. In der
-  Kranstudie 科隆大教堂_南塔吊机.html können Sie die Verkleidung öffnen und
-  den Weg des Seils verfolgen.
-
-BLENDER 5.2 LTS
-
-  Koelner_Dom_Master.blend    17 Szenen mit detaillierten Chorpfeilerfiguren
-  Koelner_Dom.blend           14 Szenen, Grundlage des Handbuchs
-  Koelner_Dom_Kran.blend      Eigenständiger Domkran, Ansicht und Schnitt
-  Koelner_Dom_Edit.blend      Videoschnitt für die beiden längeren Filme
-
-  Koelner_Dom_Navigator.zip  Optionale Offline-Erweiterung. Die ZIP-Datei
-     direkt in Blender ziehen und die Installation bestätigen. Im 3D-Fenster
-     N drücken, Dom und DE wählen. Erst 1525 und dann G1787 für das Notdach
-     eingeben. S14 und A15 zeigen das Dachwerk und die Filmaufnahme. Jahre
-     zwischen zwei Marken werden proportional auf Bilder abgebildet. K040
-     führt im Kranmodell zum Stein. Vor Szenenwechsel die lokale Ansicht verlassen.
-
-Wählen Sie oben im Fenster die Szene und unten in der Zeitleiste die
-Bildnummer. Die Null auf dem Ziffernblock schaltet zur Kamera um. Beginnen
-Sie mit der soliden Ansicht. Die Modelle brauchen keine Add-ons und keine
-automatische Skriptausführung. Eine Einheit entspricht einem Meter.
-+X zeigt nach Osten, +Y nach Norden, +Z nach oben.
-
-  00 Heutiger Dom ohne Gerüst. 01 Baugeschichte. 07 Details derselben Daten.
-     Bilder 193 (873), 673 (1248), 1057 (1322), 1441 (um 1525), 2017 (1842),
-     2785 (1880), 2817 (1883), 3457 (1945), 4513 (2026). Wechselnder Zeitmaßstab.
-  02 Modellaufbau. Bild 937 zeigt das eiserne Dachwerk nach Schritt 14.
-  03 Längsschnitt. 04 Grundriss. 05 Abendlicht. 06 Studie zum Fassadenriss F.
-  08 Baugeschichte, Bilder 1–6120. 09 Modellaufbau, Bilder 1–2688.
-  10 Bauphasen. 11 Explosionszeichnung. 12 Querschnitte und Turmaufstieg.
-  13 Dachwerk und Vierungsturm. Eiche, Tanne und Eisen in Bild 217, 289, 361.
-  14 Chorpfeilerfiguren. Petrus in Bild 505, Harfe in Bild 457. 15 Die Figur
-     des Petrus in zehn Gruppen. Zusammenbau von Bild 1 bis 321. Stein,
-     Vergoldung und Farbfassung in 361, 409 und 457. 16 Aufstellung im Hochchor.
-
-Im Schnittprojekt stehen 01 und 02 für die beiden Filme. Lassen Sie 剪辑素材
-und beide Filme mit den chinesischen Namen neben dem Projekt. Kanal 1 nutzt
-die Musik aus dem jeweiligen Film. Zeigen Sie genau einen der Kanäle 3–6 für
-die Originaltitel oder bearbeitbare Texte auf Chinesisch, Englisch oder
-Deutsch. Die Kranbewegung umfasst 1009 Stellungen. Der Film zeigt Bild 1–1008.
-
-OHNE BLENDER
-
-  通用模型/Dom_Study.glb ist die kleinere Fassung. Dom.glb enthält mehr Details.
-  Immer nur eine Animation starten. Die Baugeschichte dauert 190 Sekunden,
-  der Modellaufbau 77 Sekunden. Vergleichen Sie in der Baugeschichte Sekunde
-  60 und 116. In GLB weist +Y nach oben. Kran.glb und Kran_Open.glb zeigen
-  den Kran mit und ohne Verkleidung.
-
-  Der Lesesaal 阅览室/index.html umfasst beide Bücher. Zum Druck die PDF-Dateien
-  verwenden. 科隆大教堂_营建史与建模手册.pdf hat 235 Seiten. Baugeschichte ab
-  Seite 10, Modellierung ab Seite 144, Dachwerk Seiten 172–173. 95 Quellen.
-  科隆大教堂_建筑图集_A2.pdf enthält 24 Tafeln in A2. Abbildungen finden Sie
-  in 建筑图像 und 精雕选图. Skripte, Tabellen und Untertitel liegen in 重建与索引.
-
-  Quellcode      https://github.com/g5n-dev/koelner-dom
-  Online         https://g5n-dev.github.io/koelner-dom/?lang=de
-  Installation   python3 tools/download.py all
-  Prüfung        python3 tools/download.py all --check --out "Pfad-zum-Ordner"
-
-Das Hilfsprogramm stellt die ursprünglichen Dateinamen für lokale Links her.
-Jahreszahlen können für Bauphasen stehen. Frühe Bauten, Baustellen, Personen,
-Fenster, Muster und einige Schäden sind interpretierend dargestellt. Der
-Antrieb mit zwei Treträdern ist eine Hypothese. Für bauliche Entscheidungen
-sind ein Aufmaß und statische Untersuchungen erforderlich. Zu Lizenzen und
-Schriften siehe 授权说明.
+https://github.com/g5n-dev/koelner-dom

@@ -8,10 +8,7 @@
 
 金线是 1880 年双塔落成时的轮廓。沿中轴往下看，先出现的是东端唱诗班。西面那台木吊机，在半截南塔上留了四百多年。
 
-<a href="docs/history.md"><picture>
-  <source media="(max-width: 720px)" srcset="docs/img/timeline-zh-mobile.webp">
-  <img src="docs/img/timeline-zh.webp" width="1440" alt="313 至 2026 年的科隆大教堂。纵向时间轴以同一机位、同一比例呈现 16 个关键时点。点图阅读全部 48 个节点。">
-</picture></a>
+<a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-zh-mobile.webp"><img src="docs/img/timeline-zh.webp" width="1440" alt="313 至 2026 年的科隆大教堂。纵向时间轴以同一机位、同一比例呈现 16 个关键时点。点图阅读全部 48 个节点。"></picture></a>
 
 **沿同一视线，找那道消失的墙。** 在高唱诗班中央向西看。1322 年，隔墙把礼仪空间和工地分开。1449 年，墙上有了壁画。到 1863 年，目光已经可以穿过中殿。
 

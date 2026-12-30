@@ -8,10 +8,7 @@
 
 The gold outline shows the cathedral in 1880. Follow the dates down the centre. The choir rises in the east while a timber crane stays on the unfinished south tower for more than four centuries.
 
-<a href="docs/history.md"><picture>
-  <source media="(max-width: 720px)" srcset="docs/img/timeline-en-mobile.webp">
-  <img src="docs/img/timeline-en.webp" width="1440" alt="Vertical timeline of Cologne Cathedral, 313–2026. Sixteen views at one scale. Open the complete chronology of 48 entries.">
-</picture></a>
+<a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-en-mobile.webp"><img src="docs/img/timeline-en.webp" width="1440" alt="Vertical timeline of Cologne Cathedral, 313–2026. Sixteen views at one scale. Open the complete chronology of 48 entries."></picture></a>
 
 **Find the missing wall.** Look west from the high choir. In 1322 a wall separates worshippers from the building site. By 1449 it carries paintings. In 1863 you can see right down the nave.
 
