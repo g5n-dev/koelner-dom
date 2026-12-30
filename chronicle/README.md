@@ -12,6 +12,8 @@
 - [ribbon.py](ribbon.py) 排版 README 的 16 个节点。[typeset.py](typeset.py) 排版 48 个节点的动图。
 - [notes.psv](notes.psv) 含简体中文、英语和德语的逐年短注。
 
+在 [预览版](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0)中，`python3 tools/download.py timeline` 提供 48 张透明底图、节点数据与动图。`pack.py pictures` 用于准备图片。独立查看器的模板仍在制作中，`pack.py build` 暂不可用。当前可在[营建年表](https://g5n-dev.github.io/koelner-dom/#history)逐站查看图版、特写和手册页。
+
 The selected views use identical scale and orientation. The gold lines show the model of 1880. Dates refer to the events in the captions. The spacing is by event.
 
 Alle Hauptansichten verwenden dieselbe Projektion. Die goldenen Linien zeigen den Bauzustand 1880. Für die Datierung ist die jeweilige Bildunterschrift maßgeblich.

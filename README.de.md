@@ -4,9 +4,9 @@
 
 # Kölner Dom · Baugeschichte
 
-**[3D-Modell](https://g5n-dev.github.io/koelner-dom/guide/#year/1525)　·　[Alle 48 Stationen](docs/history.md)　·　[Zeitfolge](docs/img/chronology-zh.webp)　·　[26 Arbeitsschritte](docs/modelling.md)　·　[Vorschau laden](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0)**
+**[3D-Modell](https://g5n-dev.github.io/koelner-dom/guide/#year/1525)　·　[Alle 48 Stationen](https://g5n-dev.github.io/koelner-dom/?lang=de#history)　·　[Zeitfolge](docs/img/chronology-zh.webp)　·　[26 Arbeitsschritte](docs/modelling.md)　·　[Vorschau laden](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0)**
 
-Die goldenen Linien zeigen den Dom von 1880. Entlang der Zeitachse wächst zuerst der Chor im Osten. Auf dem halben Südturm bleibt der hölzerne Kran mehr als vier Jahrhunderte stehen.
+Die Zeitachse zeigt 16 der 48 historischen Ansichten aus Blender. Der Blickwinkel bleibt gleich. Die goldenen Linien zeigen den Dom von 1880. Entlang der Zeitachse wächst zuerst der Chor im Osten. Auf dem halben Südturm bleibt der hölzerne Kran mehr als vier Jahrhunderte stehen.
 
 <a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-de-mobile.webp"><img src="docs/img/timeline-de.webp" width="1440" alt="Bauchronik 313–2026. Sechzehn Ansichten in gleichem Maßstab entlang einer senkrechten Zeitachse. Alle 48 Stationen öffnen."></picture></a>
 
@@ -28,7 +28,7 @@ Die Detailfassung in Blender 5.2 LTS öffnen. In Szene **01** zeigt Bild **1441*
 | [24 Tafeln im Format A2](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Atlas.pdf) | [Längsschnitt](https://g5n-dev.github.io/koelner-dom/reader/#atlas/8) |
 | [SVG- und DXF-Pläne](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Drawings.zip) | [Südansichten vergleichen](https://g5n-dev.github.io/koelner-dom/drawing/#V19) |
 | [8K-Panoramen](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Panorama.zip) | [76 Ansichten, 22 Orte](https://g5n-dev.github.io/koelner-dom/panorama/) |
-| [48 transparente Ansichten](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Chronicle.zip) | [Zeitachse](docs/img/timeline-de.webp) |
+| [48 transparente Ansichten](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Chronicle.zip) | [Zeitachse](docs/img/timeline-de.webp) · [Mobil](docs/img/timeline-de-mobile.webp) |
 
 ## Filme · Vorschau 0.8
 

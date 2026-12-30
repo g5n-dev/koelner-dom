@@ -2,7 +2,15 @@
 
 [中文使用说明](README.zh.txt) · [English](README.en.txt) · [Deutsch](README.de.txt)
 
-[安装脚本](../tools/download.py)会把素材、项目和取声所需的两部原片放到同一个目录中。只下载 GitHub 上的 `Koelner_Dom_Edit.zip` 时，需要另取两部成片并恢复中文文件名。相对位置如下。
+> **v0.8.0**　[营建史预览](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_History_Preview.mp4)只含 H01–H42。完整剪辑工程需要全部 55 个镜头和两条原片音轨。本版提供剪辑脚本、[分镜与字幕](../index/分镜与字幕.csv)，不含 `Koelner_Dom_Edit.zip`。
+>
+> The preview includes the editing scripts and shot list. The editable film project needs all 55 history shots and both full soundtracks.
+>
+> Die Vorschau enthält die Schnittskripte und die Szenenliste. Für das Schnittprojekt werden alle 55 Szenen der Baugeschichte und beide vollständigen Tonspuren benötigt.
+
+## 全片工程目录
+
+以下步骤供已备齐全片素材的制作者使用。工程、原片和剪辑素材按下列相对位置存放。
 
 ```text
 downloads/
@@ -16,9 +24,7 @@ downloads/
     Fonts/
 ```
 
-```sh
-python3 tools/download.py edit
-```
+如需下载预览版的两部主片，可在仓库根目录运行 `python3 tools/download.py preview A`。请保留预览文件名，避免和全片混淆。
 
 打开工程，顶部场景下拉框选 01 营建史或 02 分步装配。每一镜切开了画面、题签和三套可改文字，横向拖动时要同时选中同一镜的全部条带，包括隐藏的其他语言。原片配乐按整部影片放置，改动剪辑点后请检查音乐的落点。
 

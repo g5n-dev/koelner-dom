@@ -4,9 +4,9 @@
 
 # Cologne Cathedral · Kölner Dom
 
-**[Explore in 3D](https://g5n-dev.github.io/koelner-dom/guide/#year/1525)　·　[All 48 dates](docs/history.md)　·　[Animated chronology](docs/img/chronology-zh.webp)　·　[26 building steps](docs/modelling.md)　·　[Preview downloads](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0)**
+**[Explore in 3D](https://g5n-dev.github.io/koelner-dom/guide/#year/1525)　·　[All 48 dates](https://g5n-dev.github.io/koelner-dom/?lang=en#history)　·　[Animated chronology](docs/img/chronology-zh.webp)　·　[26 building steps](docs/modelling.md)　·　[Preview downloads](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0)**
 
-The gold outline shows the cathedral in 1880. Follow the dates down the centre. The choir rises in the east while a timber crane stays on the unfinished south tower for more than four centuries.
+These 16 views come from a sequence of 48 historical studies made in Blender with a fixed camera. The gold outline shows the cathedral in 1880. The choir rises in the east while a timber crane stays on the unfinished south tower for more than four centuries.
 
 <a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-en-mobile.webp"><img src="docs/img/timeline-en.webp" width="1440" alt="Vertical timeline of Cologne Cathedral, 313–2026. Sixteen views at one scale. Open the complete chronology of 48 entries."></picture></a>
 
@@ -28,7 +28,7 @@ Open the Master file in Blender 5.2 LTS. In scene **01**, frame **1441** shows t
 | [24 A2 plates](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Atlas.pdf) | [Long section](https://g5n-dev.github.io/koelner-dom/reader/#atlas/8) |
 | [SVG and DXF drawings](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Drawings.zip) | [Compare south elevations](https://g5n-dev.github.io/koelner-dom/drawing/#V19) |
 | [8K panoramas](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Panorama.zip) | [76 views, 22 stations](https://g5n-dev.github.io/koelner-dom/panorama/) |
-| [48 transparent plates](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Chronicle.zip) | [Full timeline](docs/img/timeline-en.webp) |
+| [48 transparent plates](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Chronicle.zip) | [Desktop](docs/img/timeline-en.webp) · [Mobile](docs/img/timeline-en-mobile.webp) |
 
 ## Films · Preview 0.8
 

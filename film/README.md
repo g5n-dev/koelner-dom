@@ -2,7 +2,9 @@
 
 [首页](../README.md) · [剪辑台](../edit/README.md) · [吊机短片](../crane/README.md) · [English](#english) · [Deutsch](#deutsch)
 
-| 代号 | Blender 场景 | 镜数 | 全片 | 可直接打开的例子 |
+> **预览版 v0.8.0**　[营建史前 42 镜](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_History_Preview.mp4)共 4,788 帧，时长 3 分 19.5 秒，止于 1939 年的战时保护。H43–H55 可查分镜。分步装配与南塔吊运已收录全片。
+
+| 代号 | Blender 场景 | 镜数 | 全片规划 | 可直接打开的例子 |
 | --- | --- | --- | --- | --- |
 | H · 营建史 | 08 | 55 | 6,120 帧，04:15，14 章 | [H16 的柱像](https://g5n-dev.github.io/koelner-dom/#study/H16) · [H20 的塔顶](https://g5n-dev.github.io/koelner-dom/#study/H20) |
 | A · 分步装配 | 09 | 28 | 2,688 帧，01:52，28 章 | [A15 的桁架](https://g5n-dev.github.io/koelner-dom/#study/A15) · [A24 的十字花](https://g5n-dev.github.io/koelner-dom/#study/A24) |
@@ -95,8 +97,12 @@ python3 web/portal/stills.py --history rendered/H --assembly rendered/A --studie
 
 ## English
 
+Preview 0.8 includes H01–H42 (199.5 seconds, through 1939), the complete assembly film and the crane short. The 6,120-frame figure describes the planned history film.
+
 Run from the repository root. `frame.py` maps a date, camera and model state to each frame of the two main films. Use `--sequence` to render the whole film. Without it, the script renders the representative shot frames. Supply the standard project for A and for H except shots 14–16 and 33–46, which use the detailed edition. The PNG files are numbered from zero. Blender frames start at one. The final commands above reproduce the study projections and compare them with independent Blender rays.
 
 ## Deutsch
+
+Die Vorschau 0.8 enthält H01–H42 (199,5 Sekunden, bis 1939), den vollständigen Modellaufbau und den Kranfilm. Die 6.120 Bilder beziehen sich auf die geplante Gesamtlänge der Baugeschichte.
 
 Alle Befehle gehen vom Hauptverzeichnis aus. `frame.py` ordnet jedem Filmbild einen Zeitpunkt, eine Kamera und einen Modellzustand zu. Mit `--sequence` werden alle Bilder berechnet, sonst nur die ausgewählten Einzelbilder. Für A und den größten Teil von H wird die Standardfassung verwendet. H14–H16 und H33–H46 verwenden die Detailfassung. Die PNG-Dateien beginnen bei null, die Blender-Bilder bei eins. Die letzte Befehlsfolge erstellt und prüft die Projektionen zur Bauteilauswahl.

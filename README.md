@@ -6,7 +6,7 @@
 
 **[三维导览](https://g5n-dev.github.io/koelner-dom/guide/#year/1525)　·　[完整年表 · 48 站](docs/history.md)　·　[48 帧动图](docs/img/chronology-zh.webp)　·　[26 道工序](docs/modelling.md)　·　[预览版下载](https://github.com/g5n-dev/koelner-dom/releases/tag/v0.8.0)**
 
-金线是 1880 年双塔落成时的轮廓。沿中轴往下看，先出现的是东端唱诗班。西面那台木吊机，在半截南塔上留了四百多年。
+从公元 313 年科隆主教见载，到今天仍在修缮的双塔，我们在 Blender 里用同一机位记录了 48 个历史节点。下图选取其中 16 个，金线勾出 1880 年的轮廓。沿时间轴往下看，东端唱诗班先落成，西面的木吊机却在半截南塔上留了四百多年。
 
 <a href="docs/history.md"><picture><source media="(max-width: 720px)" srcset="https://raw.githubusercontent.com/g5n-dev/koelner-dom/main/docs/img/timeline-zh-mobile.webp"><img src="docs/img/timeline-zh.webp" width="1440" alt="313 至 2026 年的科隆大教堂。纵向时间轴以同一机位、同一比例呈现 16 个关键时点。点图阅读全部 48 个节点。"></picture></a>
 
@@ -28,7 +28,7 @@
 | [24 张 A2 图版](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Atlas.pdf) | [纵剖面](https://g5n-dev.github.io/koelner-dom/reader/#atlas/8) |
 | [SVG 与 DXF 图纸](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Drawings.zip) | [对比历年南立面](https://g5n-dev.github.io/koelner-dom/drawing/#V19) |
 | [8K 时光全景](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Panorama.zip) | [22 站，76 幅](https://g5n-dev.github.io/koelner-dom/panorama/) |
-| [年表 · 48 张透明图](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Chronicle.zip) | [纵轴图原图](docs/img/timeline-zh.webp) |
+| [年表 · 48 张透明图](https://github.com/g5n-dev/koelner-dom/releases/download/v0.8.0/Koelner_Dom_Chronicle.zip) | [桌面长图](docs/img/timeline-zh.webp) · [手机长图](docs/img/timeline-zh-mobile.webp) |
 
 ## 影片 · 预览版 0.8
 
@@ -47,7 +47,7 @@ python3 build.py --model base
 python3 tools/download.py master timeline handbook
 ```
 
-[建模](blender/README.md) · [工匠](people/README.md) · [吊机](crane/README.md) · [图纸](drawings/README.md) · [影片](film/README.md) · [出版](press/README.md) · [校验](tools/README.md)
+[建模](blender/README.md) · [工匠](people/README.md) · [吊机](crane/README.md) · [图纸](drawings/README.md) · [影片](film/README.md) · [出版](press/README.md) · [年表排版](chronicle/README.md) · [在线展览](web/README.md) · [下载与校验](tools/README.md)
 
 ## 史料与复原边界
 

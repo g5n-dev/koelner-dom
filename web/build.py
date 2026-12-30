@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Build a publishable static site from the installed edition and the web source.
 
-    python3 tools/download.py archive guide figures panorama cad H A crane
-    python3 web/build.py --out site
+    python3 tools/download.py archive guide figures panorama cad crane A
+    python3 web/build.py --out site --only guide panorama figures drawing crane reader
+    python3 web/preview.py --media downloads/镜头档案 --out site --online
+    # See web/README.md for the two preview videos. A full build needs H01–H55.
     python3 web/build.py --out build/reader-test --only reader
     python3 web/build.py --out build/site --videos-from build/web-video
     python3 -m http.server 8000 -d site --bind 127.0.0.1
