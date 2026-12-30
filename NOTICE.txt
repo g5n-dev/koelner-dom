@@ -1,0 +1,64 @@
+科隆大教堂   /   Cologne Cathedral   /   Kölner Dom
+g5n-dev/koelner-dom     v1.0.0
+https://github.com/g5n-dev/koelner-dom
+
+中文
+
+这是独立的建筑史与三维建模研究，未经科隆主教座堂或其营造工坊认证。
+项目中的原创程序、脚本和网页代码按 GNU 通用公共许可证第 3 版或任何后续版本
+（GPL-3.0-or-later）提供。副本见 LICENSE。程序包含的建模规则与内嵌程序数据
+适用同一许可。以其他形式分发时代码部分的许可不变。
+
+工程、通用模型、图纸、影像、书稿与录音作为研究材料公开供人下载、阅读和学习。
+本说明未为这些独立作品另授通用的商业使用或再发行许可。请保留来源及作品内的说明。
+器乐配乐随影片提供，未单独发布或另行授权。人物、纹样、设色与施工过程包含推演，
+请勿将图像当作现场照片、实测成果或施工依据。
+
+使用的字体来自 Cormorant Garamond、IBM Plex Mono、Noto Sans SC 和 Noto Serif SC。
+随附的实例、子集与改名字体沿用 SIL Open Font License 1.1。四份许可和署名与此说明
+一同提供。外部链接用于查证来源，相关材料的权利归各自权利人所有。
+
+English
+
+An independent architectural study, without endorsement by Cologne Cathedral
+or its workshop. Original programs, scripts and web code are distributed under
+the GNU General Public License, version 3 or any later version
+(GPL-3.0-or-later). See LICENSE. This includes procedural modelling rules
+and data integral to those programs. The same terms continue to apply to
+the code when distributed in other forms.
+
+Project files, exchange models, drawings, images, films, publications and
+sound recordings are available for download and study. This notice grants
+no additional blanket commercial or redistribution licence for those
+separate works. Please keep their attribution and notices. The instrumental
+score is provided within the films, with no separate music release or licence.
+Figures, patterns, colours and work sequences involve interpretation. The
+images cannot serve as documentary photographs, surveys or construction plans.
+
+Font instances and subsets derived from Cormorant Garamond, IBM Plex Mono,
+Noto Sans SC and Noto Serif SC retain the SIL Open Font License 1.1.
+The four notices are included. External references support historical claims.
+Rights in linked material remain with the respective rights holders.
+
+Deutsch
+
+Dies ist eine unabhängige Studie zur Baugeschichte und Modellierung. Sie ist
+weder vom Kölner Dom noch von der Dombauhütte autorisiert. Eigene Programme,
+Skripte und der Code der Webseiten stehen unter der GNU General Public License,
+Version 3 oder einer späteren Version (GPL-3.0-or-later). Siehe LICENSE.
+Das umfasst auch die Modellierungsregeln und die in die Programme integrierten
+Daten. Die Lizenz gilt für den Code auch in anderen Verbreitungsformen.
+
+Projektdateien, Austauschmodelle, Zeichnungen, Bilder, Filme, Publikationen
+und Tonaufnahmen stehen zum Herunterladen und zum Studium bereit. Diese
+Erklärung erteilt für solche eigenständigen Werke keine zusätzliche pauschale
+Lizenz zur kommerziellen Nutzung oder Weiterverbreitung. Bitte Quellen und
+Hinweise beibehalten. Die Instrumentalmusik wird als Teil der Filme angeboten,
+ohne eigene Veröffentlichung oder separate Musiklizenz. Figuren, Muster,
+Farben und Arbeitsabläufe enthalten Annahmen. Die Darstellungen eignen sich
+nicht als dokumentarische Fotos, Aufmaß oder Baupläne.
+
+Schriftschnitte und Zeichensätze aus Cormorant Garamond, IBM Plex Mono,
+Noto Sans SC und Noto Serif SC stehen unter der SIL Open Font License 1.1.
+Alle vier Lizenztexte und Urheberangaben liegen bei. Die Rechte an den als
+Quellen verlinkten Werken verbleiben bei den jeweiligen Rechteinhabern.

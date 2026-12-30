@@ -1,0 +1,16 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.cpp text eol=lf
+*.json text eol=lf
+*.csv -text
+*.srt -text
+*.vtt text eol=lf
+*.woff2 binary
+*.ttf binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+
